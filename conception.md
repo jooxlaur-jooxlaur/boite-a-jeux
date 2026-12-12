@@ -2,6 +2,8 @@
 
 Lu à l'étape 3, **après** l'étape 1 (on conçoit pour un joueur déjà décrit dans `jeu.md`). Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
 
+**Ce fichier est le carrefour de l'étape 3.** Lis-le en entier, puis, **pour tout jeu**, `mecaniques.md` (verbes, but, règles, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes), avant la section 5 ci-dessous.
+
 ## 0. Commencer par le tableau de bord (avant toute idée)
 
 Méthode de Yu-kai Chou, le Strategy Dashboard (⚪ / 🟡 ; fiche : `livres/yukai-chou-octalysis.md`, section 1). 5 cases, dans l'ordre, **avant** d'inventer quoi que ce soit :
@@ -60,13 +62,13 @@ Aucune liste n'est complète. À cette étape (pour concevoir) et à l'étape 7 
 ## 4. L'aide de Jesse Schell (fiche `livres/schell-art-of-game-design.md`)
 
 - **Jeu éducatif** : écrire **un seul** changement visé, précisément ; le jeu est l'**outil de l'adulte**, pas son remplaçant ; décider d'avance comment on saura que ça marche (fiche, section 3).
-- **Énigmes** : ses 10 principes (fiche, section 2) : but compris d'un coup d'œil, progrès visible, plusieurs défis en parallèle, indices, la réponse si on est bloqué ; pas d'énigme « à déclic ».
+- **Mécaniques, équilibre, énigmes** (chapitres 10 à 14) : dans `mecaniques.md` (fiche `livres/schell-mecaniques.md`).
 - **Courbe d'intérêt** : un début qui accroche, une montée avec des pauses, une fin plus forte que tout.
 - **Lentilles** : pour chaque décision qui coince, 3 à 5 lentilles du catalogue (jamais toutes). Celles marquées ⚠️ : doucement avec un joueur fragile (fiche, section 4).
 
 ## 5. La sortie de l'étape 3
 
-Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis, puis :
+Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis (avec les réponses de `mecaniques.md`), puis :
 1. Relire la section « Vérifier une idée » de `joueur.md` sur cette conception.
 2. Raconter à la personne **une partie de 2 minutes**, vue par le joueur (ce qu'il voit, touche, ressent), pas une liste de fonctions.
 3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée ; même conseil chez Schell : la règle de la boucle et ses conseils pour les prototypes, fiche section 2 : 🟡). Chaque prototype répond à **une question**, écrite avant. Pas trop beau trop tôt : on s'y attache et on n'ose plus tout changer (Hodent, `livres/hodent-what-ux.md`, section 4).

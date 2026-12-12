@@ -2,7 +2,7 @@
 
 Source : *The Art of Game Design: A Book of Lenses*, 3e édition (« 10e anniversaire »), CRC Press, 2019 ; lu sur l'exemplaire de la personne, **pas dans ce dépôt** (livre payant). Tout est **dans mes mots**, avec la page du livre (pXX). Lu et résumé le 12 décembre 2026.
 Niveau de preuve : 🟡 (concepteur et enseignant reconnu, Carnegie Mellon ; un livre de métier, pas une étude ; Schell cite parfois des études, sans les détailler).
-Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`.
+Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapitres 10 à 14 (tête du joueur, motivation, mécaniques, équilibre, énigmes), en détail : `schell-mecaniques.md`.
 
 ## 1. L'idée du livre
 
@@ -23,9 +23,7 @@ Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`.
 - **8 filtres** à passer avant de dire « fini » (lentille 15, p97-99) : ça sonne juste, le public l'aimera, bien conçu, assez neuf, (vendable), faisable, conforme aux buts sociaux qu'on s'est fixés, les joueurs d'essai s'amusent. **Jeu éducatif : un filtre de plus**, « apprend-il ce qu'il doit ? » (p99).
 - **Commencer par les risques** (lentille 16, p108) : lister ce qui pourrait rater, et faire d'abord le prototype qui répond au plus gros.
 - **10 conseils pour les prototypes** (p109-114), les plus utiles ici : chaque prototype répond à **une question** ; oublier la qualité ; ne pas s'y attacher ; le plus gros risque d'abord ; **pas forcément numérique** (papier), pas forcément interactif (un dessin, une animation) ; **faire le jouet d'abord** (un objet amusant à manipuler, avant les règles, lentille 17).
-- **Équilibrer** (p212-250, 12 sortes) : équité, défi et réussite, vrais choix, adresse et hasard, tête et mains, contre ou ensemble, court et long, récompenses, punitions, liberté et parcours guidé, simple et complexe, détail et imagination.
-- **Récompense plutôt que punition** (p236) : la psychologie montre que récompenser marche mieux que punir. Exemple du livre : se nourrir était une corvée punie, changé en petit bonus, et les joueurs l'ont aimé.
-- **10 principes des énigmes** (p255-264) : but compris d'un coup d'œil ; facile de commencer ; **progrès visible** ; on sent que c'est faisable ; difficulté qui monte doucement ; **plusieurs défis en parallèle** (on se repose de l'un en faisant l'autre) ; petits défis qui mènent à un grand (pyramide) ; **des indices** prolongent l'envie ; **donner la réponse** si le joueur est vraiment bloqué (le « ah oui ! » vient aussi en la voyant) ; les énigmes « à déclic » (on trouve ou rien) sont à éviter.
+- **Équilibrer, récompenser plutôt que punir, les 10 principes des énigmes** (p211-265) : résumés dans `schell-mecaniques.md` (sections 4 et 5).
 - **La courbe d'intérêt** (p299-305) : un début qui accroche, une montée avec des pauses, une fin plus forte que tout. Elle se dessine à partir des **moments forts** (lentille 68).
 - **Amener sans forcer** (contrôle indirect, p343-354) : contraintes, buts, interface, dessin, personnages, musique font faire au joueur ce qu'il faut, en le laissant se sentir libre.
 

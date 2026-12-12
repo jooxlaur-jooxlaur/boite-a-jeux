@@ -21,7 +21,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | AGENTS.md, Agent Skills (SKILL.md) | 🟡 | Formats ouverts de consignes pour IA, confiés à l'Agentic AI Foundation (Linux Foundation). | 12/12/2026 |
 | GameFlow (Sweetser et Wyeth, 2005) | 🟡 | Modèle du plaisir de jouer tiré du Flow ; très utilisé en recherche ; validé d'abord sur 2 jeux de stratégie par des experts ; complété en 2012 (165 critères). Sert à relire un jeu, ne remplace pas un test avec des joueurs. | 12/12/2026 |
 | PLAY (Desurvire et Wiberg, 2009) | 🟡 | Critères de jouabilité, tirés de 54 joueurs notant des jeux bien et mal notés ; à adapter au jeu (sauter ce qui ne le concerne pas). | 12/12/2026 |
-| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; 116 lentilles ; pas une étude. Fiches : `livres/schell-art-of-game-design.md`, `livres/schell-lentilles.md`. | 12/12/2026 |
+| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; 116 lentilles ; pas une étude. Fiches : `livres/schell-art-of-game-design.md`, `livres/schell-mecaniques.md` (ch. 10-14), `livres/schell-lentilles.md`. | 12/12/2026 |
 | 6 questions après la partie (Shawn Patton, dans Schell p493) | 🟡 | Pratique d'un studio (Schell Games), pas une étude. | 12/12/2026 |
 | Grille « Envie » (étape 7) | ⚪ | Grille maison, née des essais de ces projets ; jamais confrontée à une étude. | 12/12/2026 |
 | Styles d'apprentissage, VAK / VAKOG (« apprendre selon son profil visuel, auditif, kinesthésique ») | ❌ | Mythe selon les grandes revues (Pashler et al., 2008) ; une méta-analyse de 2025 relance le débat. Donner un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). | 12/12/2026 |
@@ -47,6 +47,10 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Long texte et IA, « perdu au milieu » (Liu et al., 2023) | 🟢 | Les modèles de langage utilisent moins bien ce qui est au milieu d'un long texte. Mesuré sur les modèles de 2023 : à revérifier sur les plus récents. Raison des fichiers courts de cette boîte. | 12/12/2026 |
 | Types de joueurs de Bartle (1996) | ⚪ / 🟡 | Le plus cité des modèles de types de joueurs ; pensé pour les jeux en ligne à plusieurs (MUD) ; valeur de mesure critiquée (Kirchner-Krath et al., 2024) ; Bartle lui-même en a reconnu des limites. Pour en parler, pas pour classer un joueur. | 12/12/2026 |
 | Strategy Dashboard (Yu-kai Chou) | ⚪ / 🟡 | Méthode de praticien : 5 cases (but classé, joueurs, actions désirées par phase, retours, récompenses) avant toute idée. Lue dans les notes de son cours ; aucune étude ne la teste. Fiche : `livres/yukai-chou-octalysis.md`. | 12/12/2026 |
+| Hiérarchie des besoins (Maslow, 1943 ; « pyramide ») | ⚪ | Très connue ; la revue de Wahba et Bridwell (1976) ne trouve pas de soutien constant à une hiérarchie ; Hodent la dit critiquée. Schell s'en sert pour parler du jeu à plusieurs (`livres/schell-mecaniques.md`). Pour en parler, pas pour décider. | 12/12/2026 |
+| Peur de perdre, théorie des perspectives (Kahneman et Tversky, 1979) | 🟢 | Retrouvée en 2020 (Ruggeri et al., 4 098 personnes, 19 pays : 12 contrastes sur 13, effets un peu plus faibles). Perdre pèse plus que gagner : on prend des risques pour éviter une perte. Citée par Schell (p205) et Hodent (p89). | 12/12/2026 |
+| Récompense variable (rythmes de renforcement, Ferster et Skinner, 1957) | 🟢 chez l'animal | Une récompense imprévisible fait répondre plus et plus longtemps qu'une fixe : résultat classique des laboratoires (livre de référence ; chiffres de l'original non relus). C'est aussi la mécanique des machines à sous : prudence avec un enfant (`livres/hodent-gamers-brain.md`). | 12/12/2026 |
+| Principe du progrès (Amabile et Kramer, 2011) | 🟡 | Journaux de bord de 238 employés (26 équipes, 7 entreprises, près de 12 000 journées) : les meilleures journées sont d'abord celles où l'on avance. Un lien, pas une cause prouvée. Schell le cite sans le nommer (p258). | 12/12/2026 |
 
 ## 2. Sources
 
@@ -94,3 +98,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Simons et Chabris : https://journals.sagepub.com/doi/10.1068/p281059
 - Grille d'observation du flow : https://hal.archives-ouvertes.fr/hal-03155873
 - Coffres au hasard : https://eprints.whiterose.ac.uk/139116 ; réplication 2019 : https://pure.york.ac.uk/portal/en/publications/loot-boxes-are-again-linked-to-problem-gambling-results-of-a-repl/
+- Maslow, revue de Wahba et Bridwell (1976) : https://doi.org/10.1016/0030-5073(76)90038-6
+- Théorie des perspectives retrouvée (Ruggeri et al., 2020) : https://doi.org/10.1038/s41562-020-0886-x
+- Rythmes de renforcement (Ferster et Skinner, 1957) : https://search.worldcat.org/oclc/4596140
+- Principe du progrès (Amabile et Kramer) : https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity

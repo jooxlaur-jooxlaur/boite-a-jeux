@@ -56,7 +56,7 @@ En mots simples, à la personne :
 
 **À vérifier avant de s'en servir (⏳)** : rien pour l'instant (une idée nouvelle sans source vérifiée va ici, `ajouter.md`).
 
-**Lu** : *The Art of Game Design* (Jesse Schell, 3e éd., 2019 : 🟡), fiche `livres/schell-art-of-game-design.md`. Pour le joueur : penser à lui et surtout **le regarder jouer** ; les 8 plaisirs de LeBlanc (sensation, rêve, récit, défi, être ensemble, découvrir, s'exprimer, quitter le monde réel) ; un jeu peut changer le joueur en mieux **et en pire** (lentille 110).
+**Lu** : *The Art of Game Design* (Jesse Schell, 3e éd., 2019 : 🟡), fiches `livres/schell-art-of-game-design.md` et `livres/schell-mecaniques.md` (motivation : envie ou obligation, nouveauté, être jugé justement). Pour le joueur : penser à lui et surtout **le regarder jouer** ; les 8 plaisirs de LeBlanc (sensation, rêve, récit, défi, être ensemble, découvrir, s'exprimer, quitter le monde réel) ; un jeu peut changer le joueur en mieux **et en pire** (lentille 110).
 
 **Lu** : *The Gamer's Brain* (Celia Hodent, 2e éd., 2026 : 🟡) et *What UX Is Really About* (2022) : 6 fiches, `livres/hodent-gamers-brain.md` (le cerveau, les mythes), `livres/hodent-utilisabilite.md` (7 piliers, plan d'apprentissage), `livres/hodent-engagement.md` (motivation, émotion, flow), `livres/hodent-methodes-ethique.md` (tester, chiffres, pièges), `livres/hodent-apprendre-ia.md` (jeux pour apprendre, IA), `livres/hodent-what-ux.md` (le 2e livre). Idée centrale : décider **où le joueur doit faire un effort** (la notion) et où il ne doit rien lui coûter (menus, commandes, chemin).
 

@@ -10,6 +10,7 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 |---|---|
 | la tête du joueur : motivation, attention, mémoire, émotions, apprendre, idées reçues | `joueur.md` |
 | le jeu lui-même : boucles, phases, choix, difficulté, histoire, ennui | `conception.md` |
+| les règles : verbes, but, hasard, équilibre, récompenses et punitions, économie, énigmes | `mecaniques.md` |
 | un outil, un moteur, du code, le hors ligne | `technique.md` |
 | l'apparence, les images, les sons, les mouvements | `style.md` |
 | construire, tester, vérifier | `verifier.md` |
@@ -46,3 +47,18 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 
 - Mettre à jour la date « Vérifié le » en tête du fichier touché.
 - Si un fichier ou une étape change : mettre à jour le tableau de `SKILL.md` **et sa liste d'adresses** (une IA n'ouvre que les adresses écrites).
+
+## 6. Chantier en cours (pour reprendre dans une autre conversation)
+
+Demande de la personne (12 décembre 2026) : que **tous** les enseignements importants de Schell, Yu-kai Chou et Hodent soient dans la boîte, pour les **jeux** (pas les autres outils), rangés par sujet et branchés (`SKILL.md`). Fait en plusieurs passes ; chaque passe relit le texte du livre (la personne le renvoie : il n'est jamais dans le dépôt), écrit une fiche dans `livres/` avec les pages, range les règles dans le fichier d'étape, branche, vérifie.
+
+| Passe | Contenu | Fichiers | État |
+|---|---|---|---|
+| 1 | Schell ch. 10-14 : tête du joueur, motivation, mécaniques, équilibre, énigmes | `livres/schell-mecaniques.md`, `mecaniques.md` | fait (12/12/2026) |
+| 2 | Schell ch. 15-23 : interface, courbe d'intérêt, histoire, contrôle indirect, monde, personnages, espaces, esthétique | `livres/schell-histoire-monde.md`, `histoire-monde.md` | à faire |
+| 3 | Schell ch. 24-35 : jouer à plusieurs, communauté, équipe, essais, technique, jeux qui transforment, responsabilité (client, argent, pitch : laissés de côté, raison écrite) | `livres/schell-ensemble-metier.md`, `ensemble.md` | à faire |
+| 4 | Yu-kai Chou : les 8 moteurs un par un, quadrants, cultures | `livres/yukai-chou-moteurs.md` | à faire |
+| 5 | Yu-kai Chou : économie du jeu, études de cas | `livres/yukai-chou-economie-cas.md` (+ `economie.md` si `mecaniques.md` section 5 ne suffit plus) | à faire |
+| 6 | Couverture (chaque chapitre ou leçon → où il est rangé, ou pourquoi il est laissé) pour les 3 auteurs ; Hodent ch. 1-13 relu si besoin ; test à froid avec 2 demandes de jeux | `livres/couverture-*.md` | à faire |
+
+Règles de la passe : pages vérifiées sur le texte (le numéro de page d'un PDF est souvent en **bas** de page : le texte qui précède le numéro est sur cette page) ; une idée vit à un seul endroit ; chaque nouveau fichier entre dans le tableau de `SKILL.md` **et** sa liste d'adresses ; ce tableau se met à jour à la fin de chaque passe.

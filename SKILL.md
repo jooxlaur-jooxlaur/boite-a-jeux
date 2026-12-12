@@ -18,7 +18,8 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 |---|---|---|
 | `modele-jeu.md` | le modèle de la fiche du jeu (`jeu.md`) | au début |
 | `joueur.md` | l'humain : motivation, attention, mémoire, apprendre, joueur fragile, idées reçues (avec Schell et Hodent) | 1, puis relu en 3 et 7 |
-| `conception.md` | le jeu lui-même : boucles, phases, choix, difficulté, ennui | 3 |
+| `conception.md` | le jeu lui-même : boucles, phases, choix, difficulté, ennui ; le carrefour de l'étape 3 | 3 |
+| `mecaniques.md` | les règles : verbes, but, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes | 3 (après `conception.md`), relu en 7 |
 | `technique.md` | moteurs, outils, hors ligne | 4 |
 | `style.md` | style visuel, images, sons, mouvements | 5 |
 | `lecons.md` | les erreurs déjà faites (seulement les familles utiles) | 6 |
@@ -32,6 +33,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/modele-jeu.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/joueur.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/conception.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/mecaniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/technique.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/style.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/lecons.md
@@ -41,6 +43,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-octalysis.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-techniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-art-of-game-design.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-mecaniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-lentilles.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-gamers-brain.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-utilisabilite.md
@@ -85,11 +88,11 @@ Chaque étape : lire → proposer → la personne dit oui ou corrige → écrire
 |---|---|---|
 | **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime (et pourquoi), quel genre de joueur, ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
 | **2. Ça existe déjà ?** | ce fichier (juste en dessous) | les jeux proches trouvés et la décision : tel quel, adapter, s'inspirer, créer |
-| **3. Concevoir le jeu** | `conception.md`, puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir |
+| **3. Concevoir le jeu** | `conception.md`, puis `mecaniques.md`, puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir ; les règles (verbes, but, hasard, équilibres, récompenses, énigmes) |
 | **4. La technique** | `technique.md` | 2 ou 3 options comparées, le choix et sa raison |
 | **5. Le style et les ressources** | `style.md` | 3 planches, le style choisi, la liste des ressources, `CREDITS.md` |
 | **6. Construire par petits morceaux** | `verifier.md` section 1, puis `lecons.md` (familles utiles) | le journal : ce qui est fait, ce qui reste |
-| **7. Vérifier** | `verifier.md`, puis `joueur.md` | ce qui a été vu, les réponses du joueur, a-t-il appris, ce qui est corrigé, ce qui reste |
+| **7. Vérifier** | `verifier.md`, puis `joueur.md` (et `mecaniques.md` si le jeu ennuie, frustre ou se « résout ») | ce qui a été vu, les réponses du joueur, a-t-il appris, ce qui est corrigé, ce qui reste |
 
 **Étape 2. Ça existe déjà ?**
 - Chercher des jeux du même genre : itch.io, magasins d'applications, Steam, sites de jeux éducatifs, Game UI Database (captures et vidéos d'écrans de vrais jeux).

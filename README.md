@@ -13,7 +13,7 @@ Une IA qui n'ouvre pas les liens : lui coller `SKILL.md`, puis le fichier de cha
 | Fichier | Rôle |
 |---|---|
 | `SKILL.md` | le sommaire : règles d'or, 7 étapes, quoi lire et quoi produire à chaque étape |
-| `joueur.md`, `conception.md`, `technique.md`, `style.md`, `verifier.md` | le contenu, un fichier par sujet |
+| `joueur.md`, `conception.md`, `mecaniques.md`, `technique.md`, `style.md`, `verifier.md` | le contenu, un fichier par sujet |
 | `lecons.md` | les erreurs déjà faites, avec leur test |
 | `grilles.md` | le niveau de preuve et la source de chaque grille |
 | `modele-jeu.md` | la fiche à remplir pour chaque jeu |

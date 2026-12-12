@@ -25,7 +25,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Décision : tel quel / adapter / s'inspirer / créer, parce que …
 - Accord :
 
-## 3. La conception                      (lu : conception.md, joueur.md « Vérifier une idée »)
+## 3. La conception                      (lu : conception.md, mecaniques.md, joueur.md « Vérifier une idée »)
 - Tableau de bord : 1. ce que le jeu doit changer (classé) · 2. les joueurs (moteurs, ce qui les retient) · 3. actions désirées par phase · 4. retours · 5. récompenses
 - Idées gardées (force × facilité) :
 - Boucle courte (le geste répété) :
@@ -33,6 +33,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Les 4 phases : découverte · prise en main · parcours régulier · fin de jeu
 - Les vrais choix du joueur :
 - Difficulté et échec : ce qui se passe quand il échoue
+- Les règles (mecaniques.md) : verbes · le but en une ligne · comment il apprend les règles · place du hasard · les 12 équilibres (une ligne chacun) · récompenses et échecs · économie (s'il y en a une) · énigmes et leurs indices
 - Si éducatif : l'apprentissage visé (un seul, écrit précisément) · plan d'apprentissage (une ligne par chose à apprendre : priorité, difficulté, pourquoi pour lui, comment) · où est la notion dans le geste du jeu · comment on saura qu'il a appris (niveau de preuve visé, `verifier.md` section 3)
 - Prototype moche joué ? par qui, ce qui a changé :
 - Les grilles passées et ce qu'elles ont trouvé :
