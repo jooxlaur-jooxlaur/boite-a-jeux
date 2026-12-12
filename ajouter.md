@@ -37,7 +37,7 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 
 - **Le livre ou le cours lui-même n'entre jamais dans la boîte** (droits d'auteur ; le dépôt est public), ni les notes qu'on en a prises. Ni copie, ni longs passages.
 - Une fiche par livre : `livres/<auteur>-<titre-court>.md` : titre, auteur, édition, année ; puis les idées **dites avec ses propres mots**, chacune avec son numéro de page ou de chapitre.
-- Chaque idée utile est **rangée dans le bon fichier** (section 1), en une ou 2 lignes, avec un renvoi à la fiche (« Schell, p. 112 ; fiche : `livres/schell-art-of-game-design.md` »).
+- Chaque idée utile est **rangée dans le bon fichier** (section 1), en une ou 2 lignes, avec un renvoi à la fiche (exemple, pour une fiche qui n'existe pas encore : « Schell, p. 112 ; fiche : livres/schell-art-of-game-design.md »).
 - Un livre n'est pas une étude : niveau 🟡 (pratique de pros) en général, sauf si l'auteur cite une étude qu'on a vérifiée.
 - Un fichier protégé contre la copie (DRM) ne peut pas être lu ; ne jamais enlever la protection.
 
