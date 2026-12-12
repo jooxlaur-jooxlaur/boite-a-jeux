@@ -68,6 +68,8 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/brown-make-it-stick.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/dehaene-apprendre.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/dehaene-apprendre-2.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/cymes-olicard-memoire.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/cymes-olicard-memoire-2.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/couverture.md (seulement pour enrichir la boîte : ce que chaque source a donné, et où)
 - **Donner la boîte à une IA** : le lien de ce fichier suffit à une IA qui ouvre les liens. Une IA qui n'ouvre pas les liens : lui coller ce fichier, puis le fichier de chaque étape au moment de l'étape. Une IA qui code dans un dossier : cloner https://github.com/jooxlaur-jooxlaur/boite-a-jeux. Pour reprendre un jeu : donner aussi sa fiche `jeu.md`.
 - **Un fichier ne s'ouvre pas** : le dire à la personne et lui demander de le coller ; ne jamais faire comme si on l'avait lu.

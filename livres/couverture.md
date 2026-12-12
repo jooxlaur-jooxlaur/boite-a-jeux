@@ -55,6 +55,19 @@ Non lu (cité par la personne, 12/12/2026) : *Les mathématiques au collège : d
 | Ch. 10 (consolidation, sommeil) | `dehaene-apprendre-2.md` 6 | `apprendre.md` 3 | bandeaux et odeurs pendant le sommeil, heure d'entrée au lycée |
 | Conclusion (13 maximes) et note 202 (jeux) | `dehaene-apprendre-2.md` 7 et 8 | `apprendre.md` 3 | les classements PISA (débat sur l'école) |
 
-## 6. Les études citées
+## 6. Cymes et Olicard, *Mémoire : vous avez le pouvoir !* (2022) : 3 parties, 13 astuces, conclusion
+
+| Pages | Fiche | Fichiers d'étape | Laissé de côté (raison) |
+|---|---|---|---|
+| p5-29 (avant-propos, mémoire de travail, astuce 1, les 5 mémoires, mythes) | `cymes-olicard-memoire.md` 2-3 | `joueur.md` 3, `apprendre.md` 3 (2 sens) | le détail des aires du cerveau |
+| p30-73 (cerveau, astuces 2 à 4 : prénoms, cartes et Leitner, palais de mémoire) | `cymes-olicard-memoire.md` 4 | `apprendre.md` 3 | la légende de Simonide, la neurologie détaillée |
+| p75-101 (émotions, encoder, attention, astuces 5 et 6) | `cymes-olicard-memoire.md` 5-6, `cymes-olicard-memoire-2.md` 7 | `apprendre.md` 3 et 5, `joueur.md` 3 | — |
+| p102-136 (sommeil, astuce 7, retrouver, faux souvenirs, traumatismes, oublier, astuces 8 et 9) | `cymes-olicard-memoire-2.md` 8 | `apprendre.md` 6 | les rêves (astuce 7), la PNL, « Data Mémoire » (théorie de l'auteur) |
+| p137-173 (plasticité, astuce 10 carte mentale, l'enfant, l'adulte, astuces 11 et 12) | `cymes-olicard-memoire.md` 4, `cymes-olicard-memoire-2.md` 7 et 9 | `apprendre.md` 3, `ensemble.md` 2 et 3 | — |
+| p175-187 (maladies de la mémoire) | — | — | du médical, pas du jeu |
+| p189-233 (sommeil, loisirs, sport, alimentation, toxiques, stress, écrans) | `cymes-olicard-memoire-2.md` 10 | `apprendre.md` 3, `joueur.md` 1 et 3, `ensemble.md` 2 | alimentation en détail, alcool et drogues, implants et Neuralink |
+| p234-239 (astuce 13, conclusion) | `cymes-olicard-memoire.md` 1 et 4 | `modele-jeu.md` (« Si éducatif ») | — |
+
+## 7. Les études citées
 
 Chaque étude ou grille citée par ces sources et utilisée dans la boîte a sa ligne (niveau de preuve, date, lien) dans `grilles.md`. Une étude citée par un auteur sans ligne dans `grilles.md` = citée, pas revérifiée par la boîte.

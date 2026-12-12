@@ -91,3 +91,24 @@ Un lien par grille, méthode ou étude de `grilles.md` (section 1). Trouvés par
 - Cours actif (Freeman et al., 2014) : https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/
 - 4 piliers (Dehaene), résumé d'académie : https://prim27.ac-normandie.fr/IMG/pdf/les-4-piliers-de-lapprentissage.pdf ; cours : https://www.college-de-france.fr/fr/agenda/cours/fondements-cognitifs-des-apprentissages-scolaires/attention-et-le-controle-executif
 - Repères annuels de progression (Éduscol) : https://eduscol.education.gouv.fr/6910/reperes-annuels-de-progression-et-attendus-de-fin-d-annee-du-cp-la-troisieme
+- *Mémoire : vous avez le pouvoir !* (Cymes et Olicard, First / Solar, 2022, ISBN 978-2-263-18154-2) : livre lu sur l'exemplaire de la personne, pas de lien
+- Mémoire de travail, 4 paquets (Cowan, 2001) : https://pubmed.ncbi.nlm.nih.gov/11515286/
+- Palais de mémoire (Twomey et Kroneisen, 2021) : https://doi.org/10.1177/1747021821993457
+- Effet de génération (Bertsch et al., 2007) : https://pubmed.ncbi.nlm.nih.gov/17645161/
+- Images bizarres (McDaniel et Einstein, 1986) : https://profiles.wustl.edu/en/publications/bizarre-imagery-as-an-effective-memory-aid-the-importance-of-dist/
+- Effet de l'action (Roberts et al., 2022) : https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/enact22.pdf
+- Apprendre en enseignant (Kobayashi, 2024) : https://doi.org/10.1007/s10648-024-09871-4
+- Lieu et mémoire (Smith et Vela, 2001) : https://doi.org/10.3758/BF03196157
+- Raconter ensemble (Wu et Jobson, 2019) : https://doi.org/10.1037/dev0000821
+- Cartes de notions (Nesbit et Adesope, 2006) : https://www.sfu.ca/~jcnesbit/articles/nesbitadesope2006.htm ; (Schroeder et al., 2017) : https://link.springer.com/doi/10.1007/s10648-017-9403-9
+- Interruption, 23 minutes (Gloria Mark, entretien) : https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx ; présentation 2008 : https://isr.uci.edu/events/KM-Forum-2008/presentations/Mark-KM-Forum08.pdf
+- Plusieurs médias et mémoire (Madore et al., 2020) : https://pmc.ncbi.nlm.nih.gov/articles/PMC7644608
+- Activité physique et démence (Hamer et Chida, 2009) : https://www.cambridge.org/core/journals/psychological-medicine/article/physical-activity-and-risk-of-neurodegenerative-disease-a-systematic-review-of-prospective-evidence/5FB109E05E85CF701F11FB6DBA9AE9B3
+- Sport avant d'apprendre (Blomstrand et Engvall) : https://doi.org/10.1002/tsm2.190
+- Main ou clavier, l'étude refaite (Morehead et al., 2019) : https://www.doi.org/10.1007/s10648-019-09468-2
+- GPS (Dahmani et Bohbot, 2020) : https://pmc.ncbi.nlm.nih.gov/articles/PMC7156656/
+- « Effet Google » et sa reprise : https://forrt.org/flora-replication-atlas/doi/10.1126/science.1207745/
+- Écrans et tout-petits (OMS, 2019) : https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+- Écran le matin (Collet et al., 2019) : https://doi.org/10.1111/apa.14639 ; texte : https://hal-univ-rennes1.archives-ouvertes.fr/hal-01954032
+- Appli de rappel (Scullin et al., 2022) : https://pubmed.ncbi.nlm.nih.gov/34786698/
+- Nouveaux neurones : non (Sorrells et al., 2018) https://pubmed.ncbi.nlm.nih.gov/29513649/ ; oui (Moreno-Jiménez et al., 2019) https://pubmed.ncbi.nlm.nih.gov/30911133/
