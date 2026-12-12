@@ -20,7 +20,7 @@ Aucune couche ne voit tout ; empilées, elles laissent passer très peu. L'IA fa
 | 2. Tests automatiques | textes coupés ou qui se chevauchent, boutons trop petits, écran qui déborde, hors ligne | l'IA écrit et lance les tests : captures à plusieurs tailles d'écran (petit téléphone, tablette debout et couchée, PC), gestes au doigt simulés |
 | 3. Regard à froid | ce que le créateur ne voit plus | une 2e IA relit sans connaître le projet |
 | 4. Vrais appareils | ce que les tests sur ordinateur ne voient pas (Safari sur iPhone et iPad, vieille tablette, doigt réel) | la personne ouvre le jeu sur les appareils du joueur |
-| 5. Test humain de 2 minutes | ennui, confusion, envie | grille « Envie » (ci-dessous) |
+| 5. Test humain de 2 minutes | ennui, confusion, envie | grille « Envie » (ci-dessous), puis les 6 questions après la partie (section 3) |
 | 6. Carnet des leçons | les erreurs déjà faites dans ces projets | `lecons.md` ; toute erreur nouvelle y est ajoutée (`ajouter.md`) |
 
 **Les tests passent ≠ le jeu est bon** : regarder les captures, et les décrire par écrit.
@@ -33,6 +33,10 @@ Grille maison (⚪, `grilles.md`). La personne, en 2 minutes de jeu :
 3. Ai-je eu envie de refaire, ou de voir la suite ?
 4. Ai-je eu un peu peur de rater ? (le suspense du jeu, pas la peur d'être jugé)
 5. Qu'est-ce qui est à moi à la fin ?
+
+**Après la partie, au joueur, dans cet ordre** (Shawn Patton, repris par Schell : 🟡, fiche `livres/schell-art-of-game-design.md`) : le moment le plus agaçant ? le moment préféré ? ce que tu voulais faire et ne pouvais pas ? avec une baguette magique, tu changerais quoi ? tu faisais quoi ? comment tu raconterais ce jeu à tes proches ?
+
+**Jeu éducatif : a-t-il appris ?** Du plus faible au plus solide (Schell) : « on dirait que ça marche », quelques anecdotes, l'avis d'un expert (l'enseignant), un petit test avant / après, une étude. Écrire dans `jeu.md` le niveau atteint, sans l'enjoliver.
 
 ## 4. La sortie de l'étape 7
 

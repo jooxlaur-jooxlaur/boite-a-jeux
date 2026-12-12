@@ -44,7 +44,8 @@ En mots simples, à la personne :
 
 **À lire et résumer** (fiches de lecture à faire, voir `ajouter.md`)
 - *The Gamer's Brain* (Celia Hodent, 2017 ; 2e édition annoncée) : perception, mémoire, attention, motivation, émotion, apprentissage, idées reçues sur le cerveau. Livre de praticienne (docteure en psychologie, UX chez Ubisoft, LucasArts, Epic Games) : 🟡.
-- *The Art of Game Design* (Jesse Schell) : en partie sur le joueur (expérience, émotions, motivation), en partie sur la conception (`conception.md`).
+
+**Lu** : *The Art of Game Design* (Jesse Schell, 3e éd., 2019 : 🟡), fiche `livres/schell-art-of-game-design.md`. Pour le joueur : penser à lui et surtout **le regarder jouer** ; les 8 plaisirs de LeBlanc (sensation, rêve, récit, défi, être ensemble, découvrir, s'exprimer, quitter le monde réel) ; un jeu peut changer le joueur en mieux **et en pire** (lentille 110).
 
 ## 4. Vérifier une idée (étapes 3 et 7)
 

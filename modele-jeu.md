@@ -54,6 +54,8 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 
 ## 7. Vérification                       (lu : verifier.md, joueur.md)
 - Couches passées (1 à 6) et ce qu'elles ont trouvé :
+- Réponses du joueur aux 6 questions après la partie :
+- Jeu éducatif, a-t-il appris ? niveau de preuve atteint :
 - Corrigé :
 - Reste :
 ```

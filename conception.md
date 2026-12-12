@@ -47,21 +47,24 @@ Pour chaque phase, l'IA propose des idées, dit d'où elles viennent et leur niv
 Aucune liste n'est complète. À cette étape (pour concevoir) et à l'étape 7 (pour vérifier), passer le jeu dans ces grilles reconnues :
 - **GameFlow** (8 éléments : concentration, défi, compétences, contrôle, buts clairs, retour, immersion, les autres) ;
 - **PLAY** (jouabilité : jeu, histoire, mécanique, utilisation) ;
-- les **« lentilles » de Jesse Schell** (plus de 100 questions à se poser sur un jeu) ;
+- les **« lentilles » de Jesse Schell** (116 points de vue, chacun quelques questions : catalogue `livres/schell-lentilles.md`, colonne « Étape » = 3 ou 7) ;
 - l'**autodétermination** (`joueur.md`).
 
 **Chercher plus loin en ligne est permis**, à 2 conditions : chaque idée reçoit son niveau de preuve ; un article « 10 raisons pour lesquelles ton jeu ennuie », sans étude ni pratique reconnue derrière, = ⚪.
 
 **Erreurs déjà faites** (conception) : `lecons.md`, section 8. Liste plus longue, avec la question qui attrape chaque piège : les 22 pièges de https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/source/jeu/methode.md (section 2 ; écrits pour un jeu de maths, la plupart valent pour tous).
 
-## 4. À venir
+## 4. L'aide de Jesse Schell (fiche `livres/schell-art-of-game-design.md`)
 
-- La lentille de Schell qui sert à chaque décision : à tirer de la fiche de lecture du livre (`ajouter.md`).
+- **Jeu éducatif** : écrire **un seul** changement visé, précisément ; le jeu est l'**outil de l'adulte**, pas son remplaçant ; décider d'avance comment on saura que ça marche (fiche, section 3).
+- **Énigmes** : ses 10 principes (fiche, section 2) : but compris d'un coup d'œil, progrès visible, plusieurs défis en parallèle, indices, la réponse si on est bloqué ; pas d'énigme « à déclic ».
+- **Courbe d'intérêt** : un début qui accroche, une montée avec des pauses, une fin plus forte que tout.
+- **Lentilles** : pour chaque décision qui coince, 3 à 5 lentilles du catalogue (jamais toutes). Celles marquées ⚠️ : doucement avec un joueur fragile (fiche, section 4).
 
 ## 5. La sortie de l'étape 3
 
 Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis, puis :
 1. Relire la section « Vérifier une idée » de `joueur.md` sur cette conception.
 2. Raconter à la personne **une partie de 2 minutes**, vue par le joueur (ce qu'il voit, touche, ressent), pas une liste de fonctions.
-3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée : ⚪ / 🟡).
+3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée ; même conseil chez Schell : la règle de la boucle et ses conseils pour les prototypes, fiche section 2 : 🟡). Chaque prototype répond à **une question**, écrite avant.
 4. Elle dit oui ou corrige. Ensuite seulement : la technique.

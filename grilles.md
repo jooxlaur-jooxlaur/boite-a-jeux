@@ -21,7 +21,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | AGENTS.md, Agent Skills (SKILL.md) | 🟡 | Formats ouverts de consignes pour IA, confiés à l'Agentic AI Foundation (Linux Foundation). | 12/12/2026 |
 | GameFlow (Sweetser et Wyeth, 2005) | 🟡 | Modèle du plaisir de jouer tiré du Flow ; très utilisé en recherche ; validé d'abord sur 2 jeux de stratégie par des experts ; complété en 2012 (165 critères). Sert à relire un jeu, ne remplace pas un test avec des joueurs. | 12/12/2026 |
 | PLAY (Desurvire et Wiberg, 2009) | 🟡 | Critères de jouabilité, tirés de 54 joueurs notant des jeux bien et mal notés ; à adapter au jeu (sauter ce qui ne le concerne pas). | 12/12/2026 |
-| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; plus de 100 questions ; pas une étude. | 12/12/2026 |
+| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; 116 lentilles ; pas une étude. Fiches : `livres/schell-art-of-game-design.md`, `livres/schell-lentilles.md`. | 12/12/2026 |
+| 6 questions après la partie (Shawn Patton, dans Schell p493) | 🟡 | Pratique d'un studio (Schell Games), pas une étude. | 12/12/2026 |
 | Grille « Envie » (étape 7) | ⚪ | Grille maison, née des essais de ces projets ; jamais confrontée à une étude. | 12/12/2026 |
 | Styles d'apprentissage, VAK / VAKOG (« apprendre selon son profil visuel, auditif, kinesthésique ») | ❌ | Mythe selon les grandes revues (Pashler et al., 2008) ; une méta-analyse de 2025 relance le débat. Donner un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). | 12/12/2026 |
 | « Règle des 30 premières secondes » | ❓ | Introuvable comme règle reconnue. Simplification. | 12/12/2026 |
