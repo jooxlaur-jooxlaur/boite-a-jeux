@@ -69,5 +69,5 @@ Ce sont des **réglages et des choix de conception**, jamais une étiquette sur 
 ## 7. La sortie
 
 - Étape 1, partie 1 de `jeu.md`, ligne « La notion » : les réponses de la section 1 (ou « à confirmer »).
-- Étape 3, partie 3, ligne « Si éducatif » : les étapes de la notion, les erreurs typiques et leur retour, ce qui revient et quand (rappel, espacement, mélange), exemple puis aide qui s'efface, les adaptations (section 5), comment on saura qu'il a appris.
+- Étape 3, partie 3, ligne « Si éducatif » : les étapes de la notion, les erreurs typiques et leur retour, essayer d'abord ou exemple d'abord, ce qui revient et quand (rappel, espacement, mélange, boîtes de Leitner), quand il revoit ses erreurs, la phrase dite avant l'effort, exemple puis aide qui s'efface, le moment où il réfléchit avec l'adulte après la partie, les adaptations (section 5), comment on saura qu'il a appris.
 - Ensuite : `mecaniques.md`.

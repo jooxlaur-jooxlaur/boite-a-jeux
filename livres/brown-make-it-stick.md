@@ -26,7 +26,7 @@ Fait le 12 décembre 2026. Les règles qui servent à un jeu sont rangées dans 
 - Le progrès rapide pendant la répétition d'un bloc est une **force du moment**, pas une **habitude solide** : espacer, mélanger et varier ralentissent le progrès visible mais font durer.
 - **Quel écart ?** Assez pour avoir un peu oublié, pas au point de tout réapprendre ; au moins un jour entre 2 séances (le sommeil aide à fixer).
 - **La boîte de Leitner** : des cartes en plusieurs boîtes ; ce qu'on rate revient souvent, ce qu'on sait revient de moins en moins souvent, **sans jamais disparaître** (ch. 3 ; ch. 5 : « ne retirez pas une notion parce qu'elle a été réussie 2 fois »).
-- **Mélanger** apprend à reconnaître de quel genre est un problème et à choisir le bon outil ; **varier** (lancer à 2 et 4 pieds au lieu de 3) aide à s'adapter. Le joueur se sent moins bon pendant l'entraînement mélangé, et il est meilleur ensuite (le hockeyeur frustré, ch. 3).
+- **Mélanger** apprend à reconnaître de quel genre est un problème et à choisir le bon outil ; **varier** aide à s'adapter (des enfants de 8 ans entraînés à lancer dans des seaux à 2 et 4 pieds ont mieux réussi à 3 pieds que ceux entraînés seulement à 3 pieds ; ch. 3, début). Le joueur se sent moins bon pendant l'entraînement mélangé, et il est meilleur ensuite (le hockeyeur frustré, ch. 3).
 - **Questions qui reviennent en arrière** (tests cumulés, Andy Sobel) : chaque série reprend aussi des notions d'avant.
 - **Réfléchir après** : qu'est-ce qui s'est passé ? qu'ai-je fait ? que ferais-je autrement ? (c'est se rappeler + relier).
 
@@ -53,7 +53,7 @@ Fait le 12 décembre 2026. Les règles qui servent à un jeu sont rangées dans 
 ## 7. Augmenter ses capacités (ch. 7)
 
 - Le cerveau change quand on apprend avec effort (« Neuroplasticity »).
-- **Louer l'effort et la façon de faire, pas l'intelligence** (Dweck : des enfants félicités d'être « intelligents » choisissent ensuite des tâches faciles ; « Growth Mindset »). ⚠️ Les programmes « état d'esprit de croissance » ont des effets faibles sur les résultats scolaires (méta-analyses de 2018 et 2022, `grilles.md`) : retenir la façon de féliciter, pas une promesse.
+- **Louer l'effort et la façon de faire, pas l'intelligence** (Dweck : la plupart des enfants de CM2 félicités d'être « intelligents » choisissent ensuite le puzzle facile ; 90 % de ceux félicités pour leur effort prennent le difficile ; « Growth Mindset »). ⚠️ Les programmes « état d'esprit de croissance » ont des effets faibles sur les résultats scolaires (méta-analyses de 2018 et 2022, `grilles.md`) : retenir la façon de féliciter, pas une promesse.
 - **Pratique délibérée** (Ericsson) : viser juste au-dessus de son niveau, avec un entraîneur qui montre quoi corriger ; rarement agréable.
 - **Aides-mémoire** : acronymes, images, palais de la mémoire (lieux connus où l'on « pose » les images) ; on retient mieux une image qu'un mot.
 
