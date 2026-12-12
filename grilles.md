@@ -42,6 +42,10 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Lettres plus espacées (Zorzi et al., 2012 ; Galliussi et al., 2020) | 🟡 | Effet trouvé, reproduit en partie (surtout moins d'erreurs) ; critiqué ; espacer aussi les mots. `apprendre.md` 5. | 12/12/2026 |
 | Lecture à voix haute, synthèse vocale (Wood et al., 2018) | 🟢 | 22 études, élèves en difficulté de lecture, g = 0,35 pour comprendre. `apprendre.md` 5. | 12/12/2026 |
 | Aides à l'école pour le TDAH (DuPaul, Eckert et Vilardo, 2012) | 🟡 | Méta-analyse 1996-2010 : aides au travail (ordinateur, tutorat) les plus efficaces sur les apprentissages ; effets plus faibles ou nuls avec groupe témoin. `apprendre.md` 5. | 12/12/2026 |
+| *Make It Stick* (Brown, Roediger et McDaniel, 2014) | 🟡 | Vulgarisation par 2 chercheurs du domaine ; s'appuie sur des études (effet test, espacement, mélange : 🟢 ci-dessus) ; « difficultés utiles » (Bjork) : idée solide, limite (difficulté surmontable) pas encore mesurée. Fiche `livres/brown-make-it-stick.md`. | 12/12/2026 |
+| Dire que la difficulté est normale (Autin et Croizet, 2012) | 🟢 | 3 expériences tirées au sort, 310 élèves de 6e en France ; 10 minutes ; mémoire de travail et compréhension de lecture meilleures. Une équipe. `apprendre.md` 3. | 12/12/2026 |
+| « État d'esprit de croissance » (Dweck) | ⚪ / 🟡 | Lien avec les résultats faible ; programmes à effets faibles (Sisk et al., 2018, 2 méta-analyses) ; effets apparents surtout dus aux défauts des études (Macnamara et Burgoyne, 2022). Garder : féliciter la façon de faire, pas l'intelligence. | 12/12/2026 |
+| 4 piliers de l'apprentissage (Dehaene, Collège de France ; *Apprendre !*, 2018) | 🟡 | Synthèse d'un chercheur reconnu (attention, engagement actif, retour sur l'erreur, consolidation) ; livre non lu par la boîte : résumés publics. Cadre de lecture, pas une étude. | 12/12/2026 |
 | « Brocoli trempé dans le chocolat » (Bruckman, 1999, « Can Educational Be Fun? ») | 🟡 | Exposé d'une chercheuse, très repris : le jeu posé comme un enrobage sur l'exercice. Image, pas une étude ; l'étude, c'est l'intégration intrinsèque. | 12/12/2026 |
 | Placement des étiquettes (Christensen, Marks et Shieber, 1995) | 🟢 | Comparaison mesurée de méthodes pour placer des textes sans chevauchement (ACM Transactions on Graphics). Utilisé dans `lecons.md`, section 2. | 12/12/2026 |
 | *The Art of Failure* (Juul, 2013) | 🟡 | Essai d'un chercheur en jeu vidéo, pas une étude. | 12/12/2026 |
@@ -144,3 +148,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Lettres espacées (Zorzi et al., 2012) : https://pubmed.ncbi.nlm.nih.gov/22665803/ ; Galliussi et al., 2020 : https://link.springer.com/10.1007/s11881-020-00194-x
 - Synthèse vocale (Wood et al., 2018) : https://pmc.ncbi.nlm.nih.gov/articles/PMC5494021
 - TDAH à l'école (DuPaul et al., 2012) : https://informahealthcare.com/doi/full/10.1080/02796015.2012.12087496
+- *Make It Stick* : Belknap Press of Harvard University Press, 2014, ISBN 978-0-674-72901-8 (lu sur l'exemplaire de la personne)
+- Difficulté normale (Autin et Croizet, 2012) : https://hal.archives-ouvertes.fr/hal-02098079/
+- État d'esprit (Sisk et al., 2018) : https://pubmed.ncbi.nlm.nih.gov/29505339/ ; Macnamara et Burgoyne, 2022 : https://pubmed.ncbi.nlm.nih.gov/36326645/
+- 4 piliers (Dehaene), résumé d'académie : https://prim27.ac-normandie.fr/IMG/pdf/les-4-piliers-de-lapprentissage.pdf ; cours : https://www.college-de-france.fr/fr/agenda/cours/fondements-cognitifs-des-apprentissages-scolaires/attention-et-le-controle-executif
+- Repères annuels de progression (Éduscol) : https://eduscol.education.gouv.fr/6910/reperes-annuels-de-progression-et-attendus-de-fin-d-annee-du-cp-la-troisieme

@@ -35,6 +35,14 @@ Les livres et les notes de cours ne sont **pas** dans ce dépôt (payants) : la 
 
 **Laissé de côté** (raison) : L2 (anecdote sur des patrons de la tech), L13 et L33 (accueil et fin du cours : ils redisent le reste) ; dans chaque leçon, les exemples de vente, de marketing, d'entreprise, de cryptomonnaie et d'argent réel (la boîte fait des jeux) ; les applications personnelles écrites dans les notes de la personne (jamais dans ce dépôt). Pas lu : les vidéos de la carte que les notes ne traitent pas (persuasion, économie comportementale).
 
-## 4. Les études citées
+## 4. Brown, Roediger et McDaniel, *Make It Stick* (2014) : 8 chapitres
 
-Chaque étude ou grille citée par ces 3 sources et utilisée dans la boîte a sa ligne (niveau de preuve, date, lien) dans `grilles.md`. Une étude citée par un auteur sans ligne dans `grilles.md` = citée, pas revérifiée par la boîte.
+| Chapitres | Fiche | Fichiers d'étape | Laissé de côté (raison) |
+|---|---|---|---|
+| 1-8 (se rappeler, espacer et mélanger, difficultés utiles, illusions de savoir, styles, capacités, conseils) | `brown-make-it-stick.md` | `apprendre.md` 3, 4 et 6 | les longues histoires ; les conseils aux formateurs d'entreprise ; le détail neurologique (fiche, section 10) |
+
+Non lus (cités par la personne, 12/12/2026) : *Apprendre !* (Dehaene) : seulement ses 4 piliers, par des résumés publics (`apprendre.md` 3) ; *Les mathématiques au collège : démontrer pour comprendre* (Ellipses) : rien de pris.
+
+## 5. Les études citées
+
+Chaque étude ou grille citée par ces sources et utilisée dans la boîte a sa ligne (niveau de preuve, date, lien) dans `grilles.md`. Une étude citée par un auteur sans ligne dans `grilles.md` = citée, pas revérifiée par la boîte.
