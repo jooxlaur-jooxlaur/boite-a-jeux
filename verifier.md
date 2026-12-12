@@ -36,7 +36,7 @@ Grille maison (⚪, `grilles.md`). La personne, en 2 minutes de jeu :
 
 **Après la partie, au joueur, dans cet ordre** (Shawn Patton, repris par Schell : 🟡, fiche `livres/schell-art-of-game-design.md`) : le moment le plus agaçant ? le moment préféré ? ce que tu voulais faire et ne pouvais pas ? avec une baguette magique, tu changerais quoi ? tu faisais quoi ? comment tu raconterais ce jeu à tes proches ?
 
-**La courbe d'intérêt** (Schell, 🟡, `histoire-monde.md` section 1) : faire dessiner au joueur (ou à l'adulte qui l'a regardé) une ligne « intéressant / pas intéressant » au fil de la partie, puis la comparer à la courbe voulue (`jeu.md` partie 3). Un creux trop long = le moment à changer.
+**La courbe d'intérêt** (Schell, 🟡, `histoire-monde.md` section 1) : faire dessiner au joueur (ou à l'adulte qui l'a regardé) une ligne « intéressant / pas intéressant » au fil de la partie, puis la comparer à la courbe voulue (`jeu.md` partie 3). Un creux trop long : le couper ou offrir un raccourci (`histoire-monde.md` section 1).
 
 ## 3 bis. Faire passer un test à un joueur
 

@@ -52,6 +52,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Récompense variable (rythmes de renforcement, Ferster et Skinner, 1957) | 🟢 chez l'animal | Une récompense imprévisible fait répondre plus et plus longtemps qu'une fixe : résultat classique des laboratoires (livre de référence ; chiffres de l'original non relus). C'est aussi la mécanique des machines à sous : prudence avec un enfant (`livres/hodent-gamers-brain.md`). | 12/12/2026 |
 | Cerveau en 3 couches, « cerveau reptilien » (MacLean, années 1960-1990) | ❌ | Abandonné par les neurosciences : le cerveau ne s'est pas construit en couches empilées (Cesario, Johnson et Eisthen, 2020). Schell s'en sert pour expliquer les jeux « primitifs » (p281-282, `livres/schell-histoire-monde.md`) : garder l'idée (un geste simple accroche vite), pas l'explication. | 12/12/2026 |
 | Vallée de l'étrange (Mori, 1970) | 🟡 | Hypothèse d'un roboticien ; la revue de Kätsyri et al. (2015) ne trouve pas de soutien constant à la version simple (« plus humain = plus de malaise »), mais un soutien net quand des indices se contredisent (peau réaliste, yeux de dessin animé). Schell (p392-393) : rester du côté du dessin. | 12/12/2026 |
+| Temps de réponse : 0,1 s, 1 s, 10 s (Miller, 1968 ; Nielsen, 1993) | 🟡 | Règle d'ergonomie reconnue, tirée de la perception : sous 0,1 s, le geste semble agir directement ; jusqu'à 1 s, on garde le fil ; au-delà de 10 s, l'attention part. Schell dit la même chose (p279). | 12/12/2026 |
+| Voyage du héros (Campbell, 1949 ; Vogler, 1992) | ⚪ | Très utilisé par les scénaristes ; les folkloristes contestent qu'il soit universel ; critiqué comme formule. Schell : un testeur sur une histoire déjà écrite, pas une recette (p331-333). | 12/12/2026 |
 | Principe du progrès (Amabile et Kramer, 2011) | 🟡 | Journaux de bord de 238 employés (26 équipes, 7 entreprises, près de 12 000 journées) : les meilleures journées sont d'abord celles où l'on avance. Un lien, pas une cause prouvée. Schell le cite sans le nommer (p258). | 12/12/2026 |
 
 ## 2. Sources
@@ -75,6 +77,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Agent Skills : https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
 - Styles d'apprentissage : https://pubmed.ncbi.nlm.nih.gov/26162104/ et https://link.springer.com/article/10.1007/s10648-025-10002-w
 - Long texte et IA (Liu et al., 2023) : https://arxiv.org/abs/2307.03172
+- Temps de réponse (Nielsen) : https://www.nngroup.com/videos/3-response-time-limits-interaction-design/
+- Voyage du héros : https://en.wikipedia.org/wiki/Hero%27s_journey
 - Vallée de l'étrange, revue (Kätsyri et al., 2015) : https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00390/full
 - Cerveau reptilien, critique (Cesario et al., 2020) : https://www.psychologicalscience.org/journals/current-directions/0963721420917687/
 - Phaser, modèles officiels : https://github.com/phaserjs/create-game

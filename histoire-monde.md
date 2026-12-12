@@ -7,11 +7,11 @@ Source : Schell (🟡, fiche `livres/schell-histoire-monde.md`, pages entre pare
 
 ## 1. La courbe d'intérêt (Schell p297-313)
 
-- **Penser en moments**, pas en minutes : lister les moments forts de la partie (lentille 68, p300).
-- **Dessiner la courbe** d'une séance (p300-302) : un **début qui accroche** dans la 1re minute ; une montée avec des **creux pour souffler** ; un **sommet juste avant la fin** ; une fin courte. Courbe plate, ou forte au début puis molle = le joueur part.
+- **Penser en moments**, pas en minutes : lister les moments forts de la partie (lentille 68, p300). **Leur ordre compte autant qu'eux** : les mêmes moments, mieux rangés, accrochent 2 fois plus (p298-299).
+- **Dessiner la courbe** d'une séance (p300-302) : ne pas trop promettre ; un **début qui accroche** tout de suite ; une montée avec des **creux** qui préparent la suite ; un **sommet final** ; finir en **en voulant encore**. Courbe plate, ou forte au début puis molle = le joueur part. Si 2 sortes de joueurs : une courbe chacun (p302).
 - **Même forme à chaque échelle** : une manche, un niveau, une séance, le jeu entier (p304-305). Avec les buts proches, moyens, lointains de `mecaniques.md` section 1.
 - **D'où vient l'intérêt** (p306-312) : ce qui accroche en soi (un changement fort, du jamais vu), la beauté, et la **projection** (le joueur s'imagine dedans). **Une seule contradiction casse la projection** : un détail qui jure avec le monde, une consigne qui sort du jeu.
-- **Étape 7** : faire dessiner sa courbe au joueur d'essai (ou à l'adulte qui l'a regardé) et la comparer à la courbe voulue (lentille 69, p305-306). Le creux trop long = le moment à changer.
+- **Étape 7** : faire dessiner sa courbe au joueur d'essai (ou à l'adulte qui l'a regardé) et la comparer à la courbe voulue (lentille 69, p305-306). Un creux trop long : le **couper** ou offrir un **raccourci** ; y entasser des moments forts vole l'intérêt de la suite (p303-304).
 - Lien : la courbe en dents de scie de Hodent (`livres/hodent-engagement.md`) dit la même chose pour la difficulté.
 
 ## 2. Amener sans forcer (le contrôle indirect, p341-359)
@@ -20,7 +20,7 @@ But : le joueur fait ce qu'il faut **en se sentant libre** (lentille 79, p343). 
 - **Contraintes** : 2 ou 3 choix proposés plutôt qu'un choix ouvert (« rouge, bleu ou vert ? ») (p344-345).
 - **But clair** : un but net mène là où il faut ; plus il est clair, plus le reste marche (p345-346).
 - **Interface et avatar** : ce qu'on touche et qui on dirige font naître les idées d'actions (et en écartent d'autres) (p346).
-- **Dessin** : l'œil mène le doigt ; un repère visible au loin, une ligne, une lumière, une couleur qui ressort (la ligne rouge au sol, suivie 9 fois sur 10, p349-351).
+- **Dessin** : l'œil mène le doigt ; un repère visible au loin, une ligne, une lumière, une couleur qui ressort (la ligne rouge au sol, suivie plus de 9 fois sur 10, p349-351).
 - **Personnages** : le joueur aide volontiers ceux auxquels il tient (lentille 80, p351-352).
 - **Son et musique** : le rythme de la musique règle celui du joueur (p353).
 - **Complicité** : un personnage (un ennemi, un animal) qui joue son rôle **et** emmène le joueur vers le prochain endroit intéressant ; le moment fort vient au joueur, où qu'il soit (lentille 82, p354-359).
@@ -30,9 +30,9 @@ But : le joueur fait ce qu'il faut **en se sentant libre** (lentille 79, p343). 
 ## 3. L'histoire, s'il y en a une (p315-339)
 
 - **D'abord** : le jeu a-t-il besoin d'une histoire ? (lentille 78, p339). Beaucoup de bons jeux n'en ont pas.
-- **L'ordre de la pile** (Vandenberghe, p325-327), à écrire dans cet ordre : 1) le **rêve** du joueur (ce qu'il rêve d'être ou de faire, pris dans `jeu.md` partie 1) → 2) les **actions** qui le réalisent **en jouant** (pas en cinématique) → 3) l'**économie** qui récompense ces actions-là → 4) le **monde** qui explique l'économie → 5) l'**histoire**. Ne jamais commencer par écrire l'histoire (p325) ; « l'histoire l'interdit » = l'histoire a pris le pouvoir, revenir au rêve.
+- **L'ordre de la pile** (Vandenberghe, p325-327), à écrire dans cet ordre : 1) le **rêve** du joueur (« ce qu'il rêve d'être ou de faire », `jeu.md` partie 1) → 2) les **actions** qui le réalisent **en jouant** (pas en cinématique) → 3) l'**économie** qui récompense ces actions-là → 4) le **monde** qui explique l'économie → 5) l'**histoire**. Ne jamais commencer par écrire l'histoire (p325) ; « l'histoire l'interdit » = l'histoire a pris le pouvoir, revenir au rêve.
 - **Le but du héros = le but du joueur** ; ses obstacles = les défis du jeu, qui grandissent (lentille 74, p328-329).
-- **Forme** : un collier de perles (moments libres + passages fixes) ou une machine à histoires (les règles créent des histoires qu'il racontera) ; « à qui racontera-t-il sa partie ? » (lentille 73, p318-320). Éviter les embranchements nombreux (p321-324).
+- **Forme** : un collier de perles (moments libres + passages fixes) ou une machine à histoires (les règles créent des histoires qu'il racontera) ; « à qui racontera-t-il sa partie ? » ; plus on écrit d'avance, moins les règles en créent (lentille 73, p318-320). Éviter les embranchements nombreux (p321-324).
 - **Monde plus simple que le vrai, joueur plus fort qu'en vrai** (lentille 75, p330-331).
 - **Cohérence** : lister les règles du monde ; aucune trahie (p334). **Crédible pour ce joueur** plutôt que vrai ; **annoncer d'avance la chose la plus bizarre** (lentille 77, p334-337).
 - Du connu + une touche neuve (p337-338) ; une carte aide à raconter (p338) ; histoire terne = manque de surprise ou d'émotion (p338).

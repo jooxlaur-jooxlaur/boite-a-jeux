@@ -15,6 +15,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Où et comment : appareils, doigt / souris / clavier, seul ou à plusieurs, maison / classe, minutes par séance
 - Le but : apprendre quoi, ou s'amuser
 - Ce qu'il doit ressentir :
+- Ce qu'il rêve d'être ou de faire :
 - Hors ligne : oui / non (demandé le …)
 - Vie privée : ce qui peut quitter l'appareil (demandé le …)
 - Budget :

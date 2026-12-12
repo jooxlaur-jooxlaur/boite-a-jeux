@@ -89,7 +89,7 @@ Chaque étape : lire → proposer → la personne dit oui ou corrige → écrire
 
 | Étape | Lire | Produire (dans `jeu.md`) |
 |---|---|---|
-| **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime (et pourquoi), quel genre de joueur, ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
+| **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime (et pourquoi), ce qu'il rêve d'être ou de faire, quel genre de joueur, ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
 | **2. Ça existe déjà ?** | ce fichier (juste en dessous) | les jeux proches trouvés et la décision : tel quel, adapter, s'inspirer, créer |
 | **3. Concevoir le jeu** | `conception.md`, puis `mecaniques.md`, puis `histoire-monde.md`, puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir ; les règles (verbes, but, hasard, équilibres, récompenses, énigmes) ; la courbe d'intérêt, comment on amène le joueur, histoire, monde, personnages, lieux |
 | **4. La technique** | `technique.md` | 2 ou 3 options comparées, le choix et sa raison |

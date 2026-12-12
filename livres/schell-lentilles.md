@@ -67,11 +67,11 @@ Source : *The Art of Game Design: A Book of Lenses*, 3e édition (« 10e anniver
 | 56 | En parallèle | Un défi bloque-t-il tout ? Peut-on en proposer un autre en même temps ? | 3 | | 261 |
 | 57 | Pyramide | Les petits défis mènent-ils à un grand défi final clair ? | 3 | | 262 |
 | 58 | Énigme | Quelles énigmes, combien, lesquels des 10 principes respectent-elles ? | 3, 7 | | 265 |
-| 59 | Contrôle | L'interface fait-elle ce qu'on attend ? Le joueur sent-il qu'il pèse sur la partie ? | 4, 7 | | 268 |
-| 60 | Interface physique | Que touche-t-on (doigt, souris, manette), et le geste colle-t-il à l'action du jeu ? | 4 | | 272 |
+| 59 | Contrôle | L'interface fait-elle ce qu'on attend ? Le joueur sent-il qu'il pèse sur la partie ? | 4, 5, 7 | | 268 |
+| 60 | Interface physique | Que touche-t-on (doigt, souris, manette), et le geste colle-t-il à l'action du jeu ? | 4, 5 | | 272 |
 | 61 | Interface à l'écran | Quelle information faut-il montrer, quand, sans gêner le jeu ? | 4, 5 | | 273 |
 | 62 | Transparence | L'interface se fait-elle oublier ? Est-elle claire pour un nouveau joueur ? | 5, 7 | | 274 |
-| 63 | Retour | À chaque instant : que doit savoir le joueur, que veut-il savoir, que doit-il ressentir ? | 3, 7 | | 277 |
+| 63 | Retour | À chaque instant : que doit savoir le joueur, que veut-il savoir, que doit-il ressentir ? | 3, 5, 7 | | 277 |
 | 64 | Jus | Chaque action a-t-elle une réponse vivante (mouvement, son) ? Combien de retours à la fois ? | 5 | | 280 |
 | 65 | Primitif | Qu'est-ce qui est si simple qu'un animal pourrait le faire ? | 3 | | 282 |
 | 66 | Canaux | Quelles informations, par quel canal (couleur, son, place, taille) ? | 5 | | 287 |
