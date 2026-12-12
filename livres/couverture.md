@@ -41,8 +41,20 @@ Les livres et les notes de cours ne sont **pas** dans ce dépôt (payants) : la 
 |---|---|---|---|
 | 1-8 (se rappeler, espacer et mélanger, difficultés utiles, illusions de savoir, styles, capacités, conseils) | `brown-make-it-stick.md` | `apprendre.md` 3, 4 et 6 | les longues histoires ; les conseils aux formateurs d'entreprise ; le détail neurologique (fiche, section 10) |
 
-Non lus (cités par la personne, 12/12/2026) : *Apprendre !* (Dehaene) : seulement ses 4 piliers, par des résumés publics (`apprendre.md` 3) ; *Les mathématiques au collège : démontrer pour comprendre* (Ellipses) : rien de pris.
+Non lu (cité par la personne, 12/12/2026) : *Les mathématiques au collège : démontrer pour comprendre* (Ellipses) : rien de pris.
 
-## 5. Les études citées
+## 5. Dehaene, *Apprendre !* (2018) : 3 parties, 10 chapitres, conclusion
+
+| Chapitres | Fiche | Fichiers d'étape | Laissé de côté (raison) |
+|---|---|---|---|
+| Introduction, ch. 1-2 (apprendre = ajuster un modèle ; ce que l'humain fait mieux que les machines) | `dehaene-apprendre.md` 1 | — | l'intelligence artificielle, le cerveau statisticien (expliquent, ne disent pas quoi faire) |
+| Ch. 3-6 (le savoir du bébé, la naissance du cerveau, l'acquis, le recyclage) | `dehaene-apprendre.md` 2 | `apprendre.md` 2 | le détail anatomique, les histoires (orphelinats, Felipe, Nico) |
+| Ch. 7 (attention) | `dehaene-apprendre.md` 3 | `apprendre.md` 2 et 3, `ensemble.md` 2 | musique et QI, jeux d'action violents |
+| Ch. 8 (engagement actif) | `dehaene-apprendre.md` 4 | `apprendre.md` 3 | — |
+| Ch. 9 (retour sur l'erreur) | `dehaene-apprendre-2.md` 5 | `apprendre.md` 3 et 4 | — |
+| Ch. 10 (consolidation, sommeil) | `dehaene-apprendre-2.md` 6 | `apprendre.md` 3 | bandeaux et odeurs pendant le sommeil, heure d'entrée au lycée |
+| Conclusion (13 maximes) et note 202 (jeux) | `dehaene-apprendre-2.md` 7 et 8 | `apprendre.md` 3 | les classements PISA (débat sur l'école) |
+
+## 6. Les études citées
 
 Chaque étude ou grille citée par ces sources et utilisée dans la boîte a sa ligne (niveau de preuve, date, lien) dans `grilles.md`. Une étude citée par un auteur sans ligne dans `grilles.md` = citée, pas revérifiée par la boîte.

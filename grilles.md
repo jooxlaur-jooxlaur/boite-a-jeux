@@ -45,7 +45,22 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | *Make It Stick* (Brown, Roediger et McDaniel, 2014) | 🟡 | Vulgarisation par 2 chercheurs du domaine ; s'appuie sur des études (effet test, espacement, mélange : 🟢 ci-dessus) ; « difficultés utiles » (Bjork) : idée solide, limite (difficulté surmontable) pas encore mesurée. Fiche `livres/brown-make-it-stick.md`. | 12/12/2026 |
 | Dire que la difficulté est normale (Autin et Croizet, 2012) | 🟢 | 3 expériences tirées au sort, 310 élèves de 6e en France ; 10 minutes ; mémoire de travail et compréhension de lecture meilleures. Une équipe. `apprendre.md` 3. | 12/12/2026 |
 | « État d'esprit de croissance » (Dweck) | ⚪ / 🟡 | Lien avec les résultats faible ; programmes à effets faibles (Sisk et al., 2018, 2 méta-analyses) ; effets apparents surtout dus aux défauts des études (Macnamara et Burgoyne, 2022). Garder : féliciter la façon de faire, pas l'intelligence. | 12/12/2026 |
-| 4 piliers de l'apprentissage (Dehaene, Collège de France ; *Apprendre !*, 2018) | 🟡 | Synthèse d'un chercheur reconnu (attention, engagement actif, retour sur l'erreur, consolidation) ; livre non lu par la boîte : résumés publics. Cadre de lecture, pas une étude. | 12/12/2026 |
+| *Apprendre !* et ses 4 piliers (Dehaene, 2018) | 🟡 | Synthèse grand public d'un chercheur reconnu (attention, engagement actif, retour sur l'erreur, consolidation) ; beaucoup d'études sur des bébés et des animaux ; avec ses opinions (contre la découverte seule). Livre lu : `livres/dehaene-apprendre.md` et `livres/dehaene-apprendre-2.md`. Cadre de lecture, pas une étude. | 12/12/2026 |
+| Découverte seule ou guidée (Alfieri et al., 2011) | 🟢 | 2 méta-analyses, 164 études : la découverte sans aide fait moins bien que l'explication (d = −0,38) ; la découverte guidée fait mieux que les autres façons (d = 0,30) ; effets les plus petits en sciences et en maths. Chiffres lus dans des résumés. `apprendre.md` 3. | 12/12/2026 |
+| Curiosité et mémoire (Gruber, Gelman et Ranganath, 2014) | 🟡 | Une étude en IRM (adultes, questions de culture) : on retient mieux la réponse quand on était curieux, et même ce qu'on voit en attendant. `apprendre.md` 3. | 12/12/2026 |
+| Effet « Boucle d'or » (Kidd, Piantadosi et Aslin, 2012) | 🟡 | 72 bébés de 7-8 mois : ils détournent le plus le regard des scènes très simples ou très compliquées. Bébés seulement ; l'appliquer à un jeu = extrapolation. `apprendre.md` 3. | 12/12/2026 |
+| Montrer limite l'exploration (Bonawitz et al., 2011) | 🟡 | 2 expériences, enfants de maternelle : après qu'on leur a montré une fonction d'un jouet, ils explorent moins le reste. `apprendre.md` 3. | 12/12/2026 |
+| Surprise et apprentissage (Stahl et Feigenson, 2015) | 🟡 | 110 bébés de 11 mois : après un événement impossible, ils apprennent mieux sur cet objet et l'explorent plus. Bébés seulement. `apprendre.md` 3. | 12/12/2026 |
+| Retour sur une réponse juste mais pas sûre (Butler, Karpicke et Roediger, 2008) | 🟡 | Expériences d'adultes : le retour double ce qu'on retient des réponses justes données sans confiance. `apprendre.md` 4. | 12/12/2026 |
+| Écart idéal entre 2 révisions (Cepeda et al., 2008) | 🟢 | Plus de 1 350 personnes, test jusqu'à 1 an après : l'écart idéal grandit avec le temps pendant lequel il faut retenir (environ 20 à 40 % pour 1 semaine, 5 à 10 % pour 1 an). Faits à mémoriser seulement. `apprendre.md` 3. | 12/12/2026 |
+| Sommeil et mémoire (revue de Rasch et Born, 2013) | 🟢 | Grande revue : le sommeil, surtout profond, renforce activement ce qu'on a appris. `apprendre.md` 3. | 12/12/2026 |
+| Le sommeil fait trouver une règle cachée (Wagner et al., 2004) | 🟡 | Une étude (*Nature*) : 59 % trouvent le raccourci caché après une nuit, 23 % sans dormir ; pas d'effet sans entraînement d'abord ; pas retrouvé sur d'autres sortes d'énigmes (2014). `apprendre.md` 3. | 12/12/2026 |
+| Classe très décorée (Fisher, Godwin et Seltman, 2014) | 🟡 | Une expérience, enfants de maternelle, 6 leçons : murs très décorés = plus de distraction, moins de progrès ; même tendance dans une suite. `apprendre.md` 3. | 12/12/2026 |
+| Les adolescents et la punition (Palminteri et al., 2016) | 🟡 | Petite étude (18 adolescents, 20 adultes) : les adolescents apprennent aussi bien à chercher une récompense, moins bien à éviter une punition. `apprendre.md` 4. | 12/12/2026 |
+| *GraphoGame* (revue de McTigue et al., 2020) | 🟢 | 28 études, 19 dans la méta-analyse : effet presque nul sur la lecture des mots (g = −0,02) ; avec beaucoup d'échanges avec un adulte, g = 0,48. `apprendre.md` 3, `ensemble.md` 2. | 12/12/2026 |
+| Apprendre une langue avec une personne ou une vidéo (Kuhl, Tsao et Liu, 2003) | 🟡 | Bébés de 9 mois : moins de 5 heures avec une personne qui parle chinois suffisent à garder les sons du chinois ; la même chose en vidéo ou en son seul, rien. Étude classique, bébés seulement. `ensemble.md` 2. | 12/12/2026 |
+| Regarder les lettres ou le mot entier (Yoncheva et al., 2010) | 🟡 | Adultes, écriture inventée : regarder les lettres et leurs sons installe la lecture du côté gauche du cerveau, regarder le mot entier non ; retrouvé en 2015. Dehaene en donne les scores (78 % de mots nouveaux lus contre 0). `apprendre.md` 2. | 12/12/2026 |
+| Cours actif ou magistral (Freeman et al., 2014) | 🟢 | 225 études, sciences à l'université : examens meilleurs (0,47 écart-type), 1,5 fois plus d'échecs en cours magistral. Cité dans `livres/dehaene-apprendre.md`. | 12/12/2026 |
 | « Brocoli trempé dans le chocolat » (Bruckman, 1999, « Can Educational Be Fun? ») | 🟡 | Exposé d'une chercheuse, très repris : le jeu posé comme un enrobage sur l'exercice. Image, pas une étude ; l'étude, c'est l'intégration intrinsèque. | 12/12/2026 |
 | Placement des étiquettes (Christensen, Marks et Shieber, 1995) | 🟢 | Comparaison mesurée de méthodes pour placer des textes sans chevauchement (ACM Transactions on Graphics). Utilisé dans `lecons.md`, section 2. | 12/12/2026 |
 | *The Art of Failure* (Juul, 2013) | 🟡 | Essai d'un chercheur en jeu vidéo, pas une étude. | 12/12/2026 |
@@ -79,77 +94,4 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 
 ## 2. Sources
 
-- MDA, critiques : https://en.wikipedia.org/wiki/MDA_framework
-- DDE : https://link.springer.com/10.1007/978-3-319-53088-8_3
-- Autodétermination et jeux, revue critique 2024 : https://arxiv.org/html/2405.12639v1
-- PENS : https://selfdeterminationtheory.org/player-experience-of-needs-satisfaction-pens/
-- Octalysis, étude 2023 : https://link.springer.com/article/10.1057/s41599-023-02243-3
-- Octalysis, les 4 phases : https://yukaichou.com/gamification-examples/experience-phases-game/
-- GameFlow : https://api.crossref.org/works/10.1145%2F1077246.1077253 et (2012) https://ojs.aut.ac.nz/journal-of-creative-technologies/article/view/16
-- PLAY : https://link.springer.com/doi/10.1007/978-3-642-02774-1_60
-- Schell, 3e édition : https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059
-- Juice, Hicks et al. 2019 : https://unpaywall.org/10.1145%2F3311350.3347171
-- Juice, 1re étude et suite : https://arxiv.org/pdf/2506.17011
-- Game Accessibility Guidelines (présentées par Microsoft) : https://learn.microsoft.com/gaming/accessibility/developer-resources
-- Guides Xbox : https://devdocs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines
-- Nielsen : https://www.nngroup.com/articles/ten-usability-heuristics/
-- Style Tiles : https://alistapart.com/article/style-tiles-and-how-they-work
-- Pyramide de Miller (1990) : https://pubmed.ncbi.nlm.nih.gov/2400509/
-- Cycle de l'engouement, critiques : https://en.wikipedia.org/wiki/Gartner_hype_cycle
-- Design tokens 2025.10 : https://www.designtokens.org/tr/2025.10/
-- Agent Skills : https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
-- Styles d'apprentissage : https://pubmed.ncbi.nlm.nih.gov/26162104/ et https://link.springer.com/article/10.1007/s10648-025-10002-w
-- Long texte et IA (Liu et al., 2023) : https://arxiv.org/abs/2307.03172
-- Temps de réponse (Nielsen) : https://www.nngroup.com/videos/3-response-time-limits-interaction-design/
-- Voyage du héros : https://en.wikipedia.org/wiki/Hero%27s_journey
-- Vallée de l'étrange, revue (Kätsyri et al., 2015) : https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00390/full
-- Cerveau reptilien, critique (Cesario et al., 2020) : https://www.psychologicalscience.org/journals/current-directions/0963721420917687/
-- Phaser, modèles officiels : https://github.com/phaserjs/create-game
-- GDevelop : https://gdevelop.io/features
-- GodotPrompter : https://jame581.itch.io/godotprompter
-- Onboarding : https://developer.apple.com/app-store/onboarding-for-games/ et https://create.roblox.com/docs/production/game-design/onboarding
-- Kenney, licence : https://kenney.nl/support
-- Quaternius, licence (exemple de pack) : https://quaternius.com/packs/scifiessentialskit.html
-- jsfxr : https://sfxr.me
-- Récompenses (Deci, Koestner et Ryan, 1999) : https://pubmed.ncbi.nlm.nih.gov/10589297/ ; résumé de 2001 : https://www.selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf
-- Tutoriels (Andersen et al., 2012) : https://grail.cs.washington.edu/projects/game-abtesting/chi2012/
-- Intégration intrinsèque : https://shura.shu.ac.uk/3556 et https://eprints.whiterose.ac.uk/189921/
-- Mélanger les exercices : https://ies.ed.gov/use-work/awards/efficacy-study-interleaved-mathematics-practice
-- Flow, revue 2022 citant Fong et al. 2015 : https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.815665/pdf
-- Transfert : https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf
-- Variation : https://kb.edu.hku.hk/approaches_variation_theory/
-- Juul : https://jesperjuul.net/artoffailure/about.html
-- Lazzaro : https://killscreen.com/content/files/xeodesign_whyweplaygames.pdf
-- Juice, Kao et al. 2024 : https://dl.acm.org/doi/full/10.1145/3613904.3642656
-- Bruckman : https://www.toontalk.com/English/easydoit.htm (le titre et l'image ; exposé original non lu)
-- Placement des étiquettes : https://dash.harvard.edu/entities/publication/73120378-7f0c-6bd4-e053-0100007fdf3b
-- Bartle : https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types ; critique 2024 : https://fis.uni-bamberg.de/bitstreams/09856d06-f57b-4b91-8afc-fff28ae1de63/download
-- *The Gamer's Brain*, 2e éd. (DOI 10.1201/9781003199519) : https://doi.org/10.1201/9781003199519 ; *What UX Is Really About* : https://doi.org/10.1201/9781003215370
-- Craik et Tulving : https://www.simplypsychology.org/craik-tulving-study.html (résumé) ; critique 2024 : https://link.springer.com/article/10.3758/s13421-024-01599-4
-- Simons et Chabris : https://journals.sagepub.com/doi/10.1068/p281059
-- Grille d'observation du flow : https://hal.archives-ouvertes.fr/hal-03155873
-- Coffres au hasard : https://eprints.whiterose.ac.uk/139116 ; réplication 2019 : https://pure.york.ac.uk/portal/en/publications/loot-boxes-are-again-linked-to-problem-gambling-results-of-a-repl/
-- Maslow, revue de Wahba et Bridwell (1976) : https://doi.org/10.1016/0030-5073(76)90038-6
-- Théorie des perspectives retrouvée (Ruggeri et al., 2020) : https://doi.org/10.1038/s41562-020-0886-x
-- Rythmes de renforcement (Ferster et Skinner, 1957) : https://search.worldcat.org/oclc/4596140
-- Principe du progrès (Amabile et Kramer) : https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity
-- Norme sociale, bois pétrifié (Cialdini et al., 2006) : https://research.fs.usda.gov/treesearch/45277
-- Prix zéro (Shampanier, Mazar et Ariely, 2007) : https://econpapers.repec.org/RePEc:inm:ormksc:v:26:y:2007:i:6:p:742-757
-- Modèle de Fogg (2009) : https://www.doi.org/10.1145/1541948.1541999
-- Problème de la bougie : https://en.wikipedia.org/wiki/Candle_problem ; essai de 2014 : https://bora.uib.no/handle/1956/6340
-- Effet test en classe (Yang et al., 2021) : https://scholars.hkbu.edu.hk/en/publications/testing-quizzing-boosts-classroom-learning-a-systematic-and-meta-/ ; Adesope et al., 2017 : https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/ ; Dunlosky et al., 2013 : https://www.psychologicalscience.org/journals/pspi/1529100612453266/
-- Espacer (Cepeda et al., 2006) : https://pubmed.ncbi.nlm.nih.gov/16719566/
-- Exemple résolu (Barbieri et al., 2023) : https://link.springer.com/content/pdf/10.1007/s10648-023-09745-1.pdf ; inversion par l'expertise (Kalyuga, revue 2007) : https://link.springer.com/article/10.1007%2Fs10648-007-9054-3
-- Retour (Wisniewski et al., 2020) : https://www.frontiersin.org/articles/10.3389/fpsyg.2019.03087/full ; Kluger et DeNisi, 1996 : https://cris.huji.ac.il/en/publications/the-effects-of-feedback-interventions-on-performance-a-historical/ ; Shute, 2008 : https://myweb.fsu.edu/vshute/pdf/shute%202008_b.pdf
-- Jeux pour apprendre (Wouters et al., 2013) : https://research-portal.uu.nl/en/publications/a-meta-analysis-of-the-cognitive-and-motivational-effects-of-seri/ ; Clark et al., 2016 : https://www.sri.com/publication/education-learning-pubs/digital-learning-pubs/digital-games-design-and-learning-a-systematic-review-and-meta-analysis-brief/ ; aide dans le jeu (Wouters et van Oostendorp, 2013) : https://dblp.uni-trier.de/rec/journals/ce/WoutersO13.html
-- Aides sur écran en maths (Benavides-Varela et al., 2020) : https://research.unipd.it/handle/11577/3345422
-- Jeu de plateau numéroté (Siegler et Ramani, 2008) : https://pubmed.ncbi.nlm.nih.gov/18801120/
-- Polices dyslexie (Wery et Diliberto, 2017) : https://pmc.ncbi.nlm.nih.gov/articles/PMC5629233 ; méta-analyse 2026 (Azzarello et al.) : https://strathprints.strath.ac.uk/97732/1/Azzarello-etal-AD-2026-Does-font-improve-reading-in-dyslexic-children-meta-analysis.pdf
-- Lettres espacées (Zorzi et al., 2012) : https://pubmed.ncbi.nlm.nih.gov/22665803/ ; Galliussi et al., 2020 : https://link.springer.com/10.1007/s11881-020-00194-x
-- Synthèse vocale (Wood et al., 2018) : https://pmc.ncbi.nlm.nih.gov/articles/PMC5494021
-- TDAH à l'école (DuPaul et al., 2012) : https://informahealthcare.com/doi/full/10.1080/02796015.2012.12087496
-- *Make It Stick* : Belknap Press of Harvard University Press, 2014, ISBN 978-0-674-72901-8 (lu sur l'exemplaire de la personne)
-- Difficulté normale (Autin et Croizet, 2012) : https://hal.archives-ouvertes.fr/hal-02098079/
-- État d'esprit (Sisk et al., 2018) : https://pubmed.ncbi.nlm.nih.gov/29505339/ ; Macnamara et Burgoyne, 2022 : https://pubmed.ncbi.nlm.nih.gov/36326645/
-- 4 piliers (Dehaene), résumé d'académie : https://prim27.ac-normandie.fr/IMG/pdf/les-4-piliers-de-lapprentissage.pdf ; cours : https://www.college-de-france.fr/fr/agenda/cours/fondements-cognitifs-des-apprentissages-scolaires/attention-et-le-controle-executif
-- Repères annuels de progression (Éduscol) : https://eduscol.education.gouv.fr/6910/reperes-annuels-de-progression-et-attendus-de-fin-d-annee-du-cp-la-troisieme
+Le lien de chaque fiche est dans **`grilles-sources.md`** (même ordre à peu près ; à ouvrir pour revérifier une fiche ou en ajouter une).

@@ -15,7 +15,8 @@ Une IA qui n'ouvre pas les liens : lui coller `SKILL.md`, puis le fichier de cha
 | `SKILL.md` | le sommaire : règles d'or, 7 étapes, quoi lire et quoi produire à chaque étape |
 | `joueur.md`, `conception.md`, `apprendre.md`, `mecaniques.md`, `economie.md`, `histoire-monde.md`, `ensemble.md`, `technique.md`, `style.md`, `verifier.md` | le contenu, un fichier par sujet |
 | `lecons.md` | les erreurs déjà faites, avec leur test |
-| `grilles.md` | le niveau de preuve et la source de chaque grille |
+| `grilles.md` | le niveau de preuve de chaque grille |
+| `grilles-sources.md` | le lien de chaque grille |
 | `modele-jeu.md` | la fiche à remplir pour chaque jeu |
 | `ajouter.md` | comment enrichir la boîte |
 | `livres/` | les fiches de lecture (jamais les livres eux-mêmes) |

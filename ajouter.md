@@ -22,13 +22,13 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 | construire, tester, vérifier | `verifier.md` |
 | une technique de jeu toute prête (boss, série, boîte mystère…) | le catalogue de sa source dans `livres/` (avec la colonne « Fragile ») ; une ligne dans `conception.md` seulement si elle sert à presque tous les jeux |
 | une erreur déjà faite, qui peut revenir dans un autre jeu | `lecons.md` |
-| une grille, une méthode ou une étude citée | une fiche dans `grilles.md` (en plus du fichier où elle sert) |
+| une grille, une méthode ou une étude citée | une fiche dans `grilles.md` et son lien dans `grilles-sources.md` (en plus du fichier où elle sert) |
 | ce qu'il faut faire à chaque étape | `SKILL.md` (le sommaire : y toucher le moins possible) |
 
 ## 2. Les règles pour chaque ajout
 
 1. **Vérifier d'abord** : la source ouverte ou trouvée par une vraie recherche. Sinon, elle va dans « À vérifier avant de s'en servir (⏳) » du fichier, jamais dans le reste.
-2. **Le niveau de preuve** (🟢 🟡 ⚪ ❌ ❓ ⏳) et la **date** de vérification ; sa fiche dans `grilles.md`.
+2. **Le niveau de preuve** (🟢 🟡 ⚪ ❌ ❓ ⏳) et la **date** de vérification ; sa fiche dans `grilles.md`, son lien dans `grilles-sources.md`.
 3. **Ce que ça change dans le jeu**, en une phrase (« Dans le jeu : … »). Une idée qui ne change rien à ce qu'on fait n'a pas sa place.
 4. **Court** : un fichier ne dépasse pas environ 150 lignes (sauf `lecons.md`, dont on ne lit que les familles utiles : au-delà de 300 lignes, un fichier par famille). Au-delà, le couper en 2 fichiers par sujet, et ajouter le nouveau fichier au tableau de `SKILL.md` (section 0) avec l'étape où il se lit.
 5. **Pas de doublon** : chercher le mot dans tous les fichiers avant d'écrire. Une idée vit à un seul endroit ; les autres fichiers renvoient vers elle.
@@ -46,7 +46,7 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 - **Le livre ou le cours lui-même n'entre jamais dans la boîte** (droits d'auteur ; le dépôt est public), ni les notes qu'on en a prises. Ni copie, ni longs passages.
 - Une fiche par livre : `livres/<auteur>-<titre-court>.md` : titre, auteur, édition, année ; puis les idées **dites avec ses propres mots**, chacune avec son numéro de page, de chapitre ou de leçon.
 - Chaque idée utile est **rangée dans le bon fichier** (section 1), en une ou 2 lignes, avec un renvoi à la fiche (exemple, pour une fiche qui n'existe pas encore : « Hodent, p. 40 ; fiche : livres/hodent-gamers-brain.md »).
-- **Avant de relire une source déjà lue** (Schell, Hodent, Yu-kai Chou, *Make It Stick*) : ouvrir `livres/couverture.md` (ce qui est déjà pris, où, et ce qui est laissé de côté avec la raison) ; on complète, on ne refait pas. Une nouvelle source = ses lignes dans ce fichier.
+- **Avant de relire une source déjà lue** (Schell, Hodent, Yu-kai Chou, *Make It Stick*, Dehaene) : ouvrir `livres/couverture.md` (ce qui est déjà pris, où, et ce qui est laissé de côté avec la raison) ; on complète, on ne refait pas. Une nouvelle source = ses lignes dans ce fichier.
 - Un livre n'est pas une étude : niveau 🟡 (pratique de pros) en général, sauf si l'auteur cite une étude qu'on a vérifiée.
 - Un fichier protégé contre la copie (DRM) ne peut pas être lu ; ne jamais enlever la protection.
 
@@ -73,5 +73,7 @@ Demande de la personne (12 décembre 2026) : que **tous** les enseignements impo
 **Passe 7** (12/12/2026, demande de la personne : « les fichiers suffisent-ils pour des jeux qui font apprendre ? ») : `apprendre.md` (la notion demandée à l'adulte, découpage, recherche sur apprendre et retenir, erreurs, dys et TDAH, mesurer) ; 11 lignes dans `grilles.md`. Choix de la personne : tous les âges ; les règles de l'Atelier des angles sur l'erreur (aide en 3 temps, question ratée qui revient…) **pour le joueur fragile seulement** (`apprendre.md` section 4). Pas encore : retours de terrain de la personne (à ajouter s'ils viennent, notés « terrain »).
 
 **Passe 8** (12/12/2026) : *Make It Stick* lu → `livres/brown-make-it-stick.md` ; règles dans `apprendre.md` (sections 1, 3, 4, 6) ; Dehaene (4 piliers, résumés publics), Éduscol, IREM, APMEP dans `apprendre.md` ; 4 lignes dans `grilles.md`. Erreurs typiques d'une notion précise (ex. les angles en 5e) : dans le dossier du jeu, pas dans la boîte.
+
+**Passe 9** (12/12/2026) : *Apprendre !* (Dehaene) lu en entier → `livres/dehaene-apprendre.md` et `livres/dehaene-apprendre-2.md` (fiche coupée en 2 : plus de 150 lignes) ; règles dans `apprendre.md` (sections 2, 3, 4, 7), `ensemble.md` (section 2), `modele-jeu.md` (« Si éducatif ») ; 15 études revérifiées dans `grilles.md` ; `livres/couverture.md` section 5. Liens de `grilles.md` sortis dans `grilles-sources.md` (plus de 150 lignes).
 
 Règles de la passe : pages vérifiées sur le texte (le numéro de page d'un PDF est souvent en **bas** de page : le texte qui précède le numéro est sur cette page) ; une idée vit à un seul endroit ; chaque nouveau fichier entre dans le tableau de `SKILL.md` **et** sa liste d'adresses ; ce tableau se met à jour à la fin de chaque passe.

@@ -28,7 +28,8 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | `style.md` | l'interface (gestes, informations, retours, modes), le style visuel, images, sons, mouvements | 5 (section 0 relue en 6) |
 | `lecons.md` | les erreurs déjà faites (seulement les familles utiles) | 6 |
 | `verifier.md` | construire par petits morceaux, les 6 couches de vérification | 6 (section 1) et 7 |
-| `grilles.md` | niveau de preuve et source de chaque grille | dès qu'on cite une grille |
+| `grilles.md` | niveau de preuve de chaque grille | dès qu'on cite une grille |
+| `grilles-sources.md` | le lien de chaque grille | pour revérifier ou ajouter une grille |
 | `livres/` | les fiches de lecture (livres, cours) : jamais le livre lui-même | quand un fichier y renvoie |
 | `ajouter.md` | comment enrichir la boîte | seulement pour l'enrichir |
 
@@ -47,6 +48,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/lecons.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/verifier.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/grilles.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/grilles-sources.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/ajouter.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-octalysis.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-moteurs.md
@@ -64,6 +66,8 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-apprendre-ia.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-what-ux.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/brown-make-it-stick.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/dehaene-apprendre.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/dehaene-apprendre-2.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/couverture.md (seulement pour enrichir la boîte : ce que chaque source a donné, et où)
 - **Donner la boîte à une IA** : le lien de ce fichier suffit à une IA qui ouvre les liens. Une IA qui n'ouvre pas les liens : lui coller ce fichier, puis le fichier de chaque étape au moment de l'étape. Une IA qui code dans un dossier : cloner https://github.com/jooxlaur-jooxlaur/boite-a-jeux. Pour reprendre un jeu : donner aussi sa fiche `jeu.md`.
 - **Un fichier ne s'ouvre pas** : le dire à la personne et lui demander de le coller ; ne jamais faire comme si on l'avait lu.

@@ -51,7 +51,7 @@ En mots simples, à la personne :
 - ❌ **Styles d'apprentissage** (« il est visuel », VAK) : mythe selon les grandes revues. Un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). (Fiche dans `grilles.md`.)
 
 **Jouer et apprendre** (vérifié le 12/12/2026 ; pour faire apprendre une notion, tout est dans `apprendre.md`)
-- Ce qui fait apprendre (la notion dans le geste, se rappeler, espacer, mélanger, exemple résolu, retour, transfert, variation ; dys et TDAH) : **`apprendre.md`**, section 3.
+- Ce qui fait apprendre (la notion dans le geste, se rappeler, espacer, mélanger, découverte guidée, curiosité, exemple résolu, retour, une seule chose difficile, sommeil, transfert, variation ; dys et TDAH) : **`apprendre.md`**, section 3.
 - 🟢 **Le flow** (absorbé, le temps passe vite) a besoin d'un défi à la hauteur des compétences, de buts clairs et du sentiment de contrôle : conditions confirmées par une méta-analyse (Fong et al., 2015, lue à travers une revue de 2022).
 - 🟡 **L'échec dans un jeu** (Juul, *The Art of Failure*, 2013, un essai) : rater dans un jeu touche le joueur lui-même, pas son personnage, et pousse à rejouer pour effacer ce sentiment. Pour un joueur fragile : un échec léger, court et réparable (section 2).
 - ⚪ / 🟡 **Les 4 sortes de plaisir** (Lazzaro, 2004, étude d'une entreprise sur des joueurs, échantillon non vérifié) : vaincre un défi ; la curiosité (explorer, créer) ; le sérieux (se sentir changé, faire quelque chose de vrai) ; être avec les autres.

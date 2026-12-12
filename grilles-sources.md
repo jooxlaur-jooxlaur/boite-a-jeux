@@ -1,0 +1,93 @@
+# Sources des fiches de `grilles.md`
+
+Un lien par grille, méthode ou étude de `grilles.md` (section 1). Trouvés par une vraie recherche et vérifiés le jour noté dans la fiche. Une fiche sans lien ici n'est pas vérifiée.
+
+- MDA, critiques : https://en.wikipedia.org/wiki/MDA_framework
+- DDE : https://link.springer.com/10.1007/978-3-319-53088-8_3
+- Autodétermination et jeux, revue critique 2024 : https://arxiv.org/html/2405.12639v1
+- PENS : https://selfdeterminationtheory.org/player-experience-of-needs-satisfaction-pens/
+- Octalysis, étude 2023 : https://link.springer.com/article/10.1057/s41599-023-02243-3
+- Octalysis, les 4 phases : https://yukaichou.com/gamification-examples/experience-phases-game/
+- GameFlow : https://api.crossref.org/works/10.1145%2F1077246.1077253 et (2012) https://ojs.aut.ac.nz/journal-of-creative-technologies/article/view/16
+- PLAY : https://link.springer.com/doi/10.1007/978-3-642-02774-1_60
+- Schell, 3e édition : https://www.routledge.com/The-Art-of-Game-Design-A-Book-of-Lenses-Third-Edition/Schell/p/book/9781138632059
+- Juice, Hicks et al. 2019 : https://unpaywall.org/10.1145%2F3311350.3347171
+- Juice, 1re étude et suite : https://arxiv.org/pdf/2506.17011
+- Game Accessibility Guidelines (présentées par Microsoft) : https://learn.microsoft.com/gaming/accessibility/developer-resources
+- Guides Xbox : https://devdocs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines
+- Nielsen : https://www.nngroup.com/articles/ten-usability-heuristics/
+- Style Tiles : https://alistapart.com/article/style-tiles-and-how-they-work
+- Pyramide de Miller (1990) : https://pubmed.ncbi.nlm.nih.gov/2400509/
+- Cycle de l'engouement, critiques : https://en.wikipedia.org/wiki/Gartner_hype_cycle
+- Design tokens 2025.10 : https://www.designtokens.org/tr/2025.10/
+- Agent Skills : https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
+- Styles d'apprentissage : https://pubmed.ncbi.nlm.nih.gov/26162104/ et https://link.springer.com/article/10.1007/s10648-025-10002-w
+- Long texte et IA (Liu et al., 2023) : https://arxiv.org/abs/2307.03172
+- Temps de réponse (Nielsen) : https://www.nngroup.com/videos/3-response-time-limits-interaction-design/
+- Voyage du héros : https://en.wikipedia.org/wiki/Hero%27s_journey
+- Vallée de l'étrange, revue (Kätsyri et al., 2015) : https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00390/full
+- Cerveau reptilien, critique (Cesario et al., 2020) : https://www.psychologicalscience.org/journals/current-directions/0963721420917687/
+- Phaser, modèles officiels : https://github.com/phaserjs/create-game
+- GDevelop : https://gdevelop.io/features
+- GodotPrompter : https://jame581.itch.io/godotprompter
+- Onboarding : https://developer.apple.com/app-store/onboarding-for-games/ et https://create.roblox.com/docs/production/game-design/onboarding
+- Kenney, licence : https://kenney.nl/support
+- Quaternius, licence (exemple de pack) : https://quaternius.com/packs/scifiessentialskit.html
+- jsfxr : https://sfxr.me
+- Récompenses (Deci, Koestner et Ryan, 1999) : https://pubmed.ncbi.nlm.nih.gov/10589297/ ; résumé de 2001 : https://www.selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf
+- Tutoriels (Andersen et al., 2012) : https://grail.cs.washington.edu/projects/game-abtesting/chi2012/
+- Intégration intrinsèque : https://shura.shu.ac.uk/3556 et https://eprints.whiterose.ac.uk/189921/
+- Mélanger les exercices : https://ies.ed.gov/use-work/awards/efficacy-study-interleaved-mathematics-practice
+- Flow, revue 2022 citant Fong et al. 2015 : https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.815665/pdf
+- Transfert : https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf
+- Variation : https://kb.edu.hku.hk/approaches_variation_theory/
+- Juul : https://jesperjuul.net/artoffailure/about.html
+- Lazzaro : https://killscreen.com/content/files/xeodesign_whyweplaygames.pdf
+- Juice, Kao et al. 2024 : https://dl.acm.org/doi/full/10.1145/3613904.3642656
+- Bruckman : https://www.toontalk.com/English/easydoit.htm (le titre et l'image ; exposé original non lu)
+- Placement des étiquettes : https://dash.harvard.edu/entities/publication/73120378-7f0c-6bd4-e053-0100007fdf3b
+- Bartle : https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types ; critique 2024 : https://fis.uni-bamberg.de/bitstreams/09856d06-f57b-4b91-8afc-fff28ae1de63/download
+- *The Gamer's Brain*, 2e éd. (DOI 10.1201/9781003199519) : https://doi.org/10.1201/9781003199519 ; *What UX Is Really About* : https://doi.org/10.1201/9781003215370
+- Craik et Tulving : https://www.simplypsychology.org/craik-tulving-study.html (résumé) ; critique 2024 : https://link.springer.com/article/10.3758/s13421-024-01599-4
+- Simons et Chabris : https://journals.sagepub.com/doi/10.1068/p281059
+- Grille d'observation du flow : https://hal.archives-ouvertes.fr/hal-03155873
+- Coffres au hasard : https://eprints.whiterose.ac.uk/139116 ; réplication 2019 : https://pure.york.ac.uk/portal/en/publications/loot-boxes-are-again-linked-to-problem-gambling-results-of-a-repl/
+- Maslow, revue de Wahba et Bridwell (1976) : https://doi.org/10.1016/0030-5073(76)90038-6
+- Théorie des perspectives retrouvée (Ruggeri et al., 2020) : https://doi.org/10.1038/s41562-020-0886-x
+- Rythmes de renforcement (Ferster et Skinner, 1957) : https://search.worldcat.org/oclc/4596140
+- Principe du progrès (Amabile et Kramer) : https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity
+- Norme sociale, bois pétrifié (Cialdini et al., 2006) : https://research.fs.usda.gov/treesearch/45277
+- Prix zéro (Shampanier, Mazar et Ariely, 2007) : https://econpapers.repec.org/RePEc:inm:ormksc:v:26:y:2007:i:6:p:742-757
+- Modèle de Fogg (2009) : https://www.doi.org/10.1145/1541948.1541999
+- Problème de la bougie : https://en.wikipedia.org/wiki/Candle_problem ; essai de 2014 : https://bora.uib.no/handle/1956/6340
+- Effet test en classe (Yang et al., 2021) : https://scholars.hkbu.edu.hk/en/publications/testing-quizzing-boosts-classroom-learning-a-systematic-and-meta-/ ; Adesope et al., 2017 : https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/ ; Dunlosky et al., 2013 : https://www.psychologicalscience.org/journals/pspi/1529100612453266/
+- Espacer (Cepeda et al., 2006) : https://pubmed.ncbi.nlm.nih.gov/16719566/
+- Exemple résolu (Barbieri et al., 2023) : https://link.springer.com/content/pdf/10.1007/s10648-023-09745-1.pdf ; inversion par l'expertise (Kalyuga, revue 2007) : https://link.springer.com/article/10.1007%2Fs10648-007-9054-3
+- Retour (Wisniewski et al., 2020) : https://www.frontiersin.org/articles/10.3389/fpsyg.2019.03087/full ; Kluger et DeNisi, 1996 : https://cris.huji.ac.il/en/publications/the-effects-of-feedback-interventions-on-performance-a-historical/ ; Shute, 2008 : https://myweb.fsu.edu/vshute/pdf/shute%202008_b.pdf
+- Jeux pour apprendre (Wouters et al., 2013) : https://research-portal.uu.nl/en/publications/a-meta-analysis-of-the-cognitive-and-motivational-effects-of-seri/ ; Clark et al., 2016 : https://www.sri.com/publication/education-learning-pubs/digital-learning-pubs/digital-games-design-and-learning-a-systematic-review-and-meta-analysis-brief/ ; aide dans le jeu (Wouters et van Oostendorp, 2013) : https://dblp.uni-trier.de/rec/journals/ce/WoutersO13.html
+- Aides sur écran en maths (Benavides-Varela et al., 2020) : https://research.unipd.it/handle/11577/3345422
+- Jeu de plateau numéroté (Siegler et Ramani, 2008) : https://pubmed.ncbi.nlm.nih.gov/18801120/
+- Polices dyslexie (Wery et Diliberto, 2017) : https://pmc.ncbi.nlm.nih.gov/articles/PMC5629233 ; méta-analyse 2026 (Azzarello et al.) : https://strathprints.strath.ac.uk/97732/1/Azzarello-etal-AD-2026-Does-font-improve-reading-in-dyslexic-children-meta-analysis.pdf
+- Lettres espacées (Zorzi et al., 2012) : https://pubmed.ncbi.nlm.nih.gov/22665803/ ; Galliussi et al., 2020 : https://link.springer.com/10.1007/s11881-020-00194-x
+- Synthèse vocale (Wood et al., 2018) : https://pmc.ncbi.nlm.nih.gov/articles/PMC5494021
+- TDAH à l'école (DuPaul et al., 2012) : https://informahealthcare.com/doi/full/10.1080/02796015.2012.12087496
+- *Make It Stick* : Belknap Press of Harvard University Press, 2014, ISBN 978-0-674-72901-8 (lu sur l'exemplaire de la personne)
+- Difficulté normale (Autin et Croizet, 2012) : https://hal.archives-ouvertes.fr/hal-02098079/
+- État d'esprit (Sisk et al., 2018) : https://pubmed.ncbi.nlm.nih.gov/29505339/ ; Macnamara et Burgoyne, 2022 : https://pubmed.ncbi.nlm.nih.gov/36326645/
+- *Apprendre !* (Dehaene) : Odile Jacob, 2018, ISBN 978-2-7381-4543-7 (lu sur l'exemplaire de la personne)
+- Découverte guidée (Alfieri et al., 2011) : https://www.fisme.science.uu.nl/publicaties/literatuur/2011_alfieri_discovery_learning.pdf
+- Curiosité (Gruber et al., 2014) : https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494
+- Boucle d'or (Kidd et al., 2012) : https://pmc.ncbi.nlm.nih.gov/articles/PMC3359326
+- Montrer limite l'exploration (Bonawitz et al., 2011) : https://dspace.mit.edu/handle/1721.1/60992
+- Surprise (Stahl et Feigenson, 2015) : https://pubmed.ncbi.nlm.nih.gov/25838378/
+- Retour sur une réponse pas sûre (Butler et al., 2008) : https://pcllab.github.io/downloads/2008/2008_Butler_Karpicke_Roediger_JEPLMC.pdf
+- Écart idéal (Cepeda et al., 2008) : https://pubmed.ncbi.nlm.nih.gov/19076480/
+- Sommeil (Rasch et Born, 2013) : https://pmc.ncbi.nlm.nih.gov/articles/3768102 ; règle cachée (Wagner et al., 2004) : https://pubmed.ncbi.nlm.nih.gov/14737168/
+- Classe décorée (Fisher et al., 2014) : https://pubmed.ncbi.nlm.nih.gov/24855019/
+- Adolescents (Palminteri et al., 2016) : https://pmc.ncbi.nlm.nih.gov/articles/PMC4920542
+- *GraphoGame* (McTigue et al., 2020) : https://zendy.io/title/10.1002/rrq.256
+- Langue avec une personne (Kuhl et al., 2003) : https://pubmed.ncbi.nlm.nih.gov/12861072/
+- Lettres ou mot entier (Yoncheva et al., 2010) : https://pmc.ncbi.nlm.nih.gov/articles/PMC4365954
+- Cours actif (Freeman et al., 2014) : https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/
+- 4 piliers (Dehaene), résumé d'académie : https://prim27.ac-normandie.fr/IMG/pdf/les-4-piliers-de-lapprentissage.pdf ; cours : https://www.college-de-france.fr/fr/agenda/cours/fondements-cognitifs-des-apprentissages-scolaires/attention-et-le-controle-executif
+- Repères annuels de progression (Éduscol) : https://eduscol.education.gouv.fr/6910/reperes-annuels-de-progression-et-attendus-de-fin-d-annee-du-cp-la-troisieme
