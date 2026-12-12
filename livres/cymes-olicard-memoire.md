@@ -2,7 +2,7 @@
 
 Source : Michel Cymes et Fabien Olicard, *Mémoire : vous avez le pouvoir !*, Éditions First / Solar, 2022 (ISBN 978-2-263-18154-2). Lu sur l'exemplaire numérique de la personne, **pas dans ce dépôt** (livre payant). Le fichier a les numéros de page du livre imprimé : on cite **la page** (« p. 52 »).
 Niveau de preuve : ⚪ / 🟡 pour le livre. C'est un livre **grand public** écrit par un médecin présentateur de télévision et un mentaliste (artiste de scène qui fait des tours de mémoire) : beaucoup d'astuces de pratique, peu d'études citées avec leur référence, quelques chiffres sans source. Chaque idée gardée dans un fichier d'étape a été **revérifiée** (ligne dans `grilles.md`) ; le reste garde son niveau ici.
-Fait le 12 décembre 2026. Les règles qui servent à un jeu sont rangées dans `apprendre.md` (sections 3, 5 et 6), `joueur.md` (sections 1 et 3), `ensemble.md` (sections 2 et 3) et `modele-jeu.md` (« Si éducatif ») ; cette fiche garde le détail.
+Fait le 12 décembre 2026. Les règles qui servent à un jeu sont rangées dans `apprendre.md` (sections 2, 3, 5, 6 et 7), `joueur.md` (sections 1, 3 et 4), `ensemble.md` (sections 2 et 3), `conception.md` (« Ce qui fait revenir ») et `modele-jeu.md` (« Si éducatif ») ; cette fiche garde le détail.
 **Fiche en 2 fichiers** : sections 1 à 6, 11 et 12 ici ; sections 7 à 10 (apprendre par cœur, carte mentale, langues, sommeil, retrouver et oublier, âge, corps, écrans) dans **`livres/cymes-olicard-memoire-2.md`**.
 
 ## 1. L'idée du livre
@@ -72,9 +72,11 @@ Fait le 12 décembre 2026. Les règles qui servent à un jeu sont rangées dans 
   - faire le geste ; expliquer à quelqu'un ; construire une carte des notions ;
   - bouger avant d'apprendre ;
   - ce qu'on entraîne reste là où on l'entraîne (transfert).
+- `apprendre.md` section 2 : une langue (les mots utiles d'abord, parler tout de suite).
 - `apprendre.md` section 5 : vue et ouïe vérifiées d'abord ; TDAH : listes, se dire ce qu'on fait.
 - `apprendre.md` section 6 : les 3 causes d'un oubli.
-- `joueur.md` section 1 : **quand** jouer (pas avant de dormir ; tout-petit : pas le matin avant l'école).
+- `joueur.md` section 1 : **quand** jouer (pas avant de dormir ; tout-petit : pas le matin avant l'école) ; moins de 2 ans : pas d'écran. Section 4 : « peut-il lui nuire ? » le demande aussi.
+- `conception.md`, « Ce qui fait revenir » : ni notification, ni défilement sans fin.
 - `joueur.md` section 3 : une interruption coûte cher ; ni notification qui rappelle, ni défilement sans fin.
 - `ensemble.md` section 2 : raconter la journée ou la partie avec l'enfant ; écrans et tout-petits. Section 3 : apprendre pour l'expliquer.
 - `modele-jeu.md`, « Si éducatif » : ce qu'il doit savoir par cœur et l'aide de mémoire choisie.

@@ -19,6 +19,7 @@ L'IA ne sait pas comment **ce** joueur apprend **cette** notion (mots de la clas
 - **Brancher chaque signe sur ce qu'il sent déjà** (🟡, Dehaene, `livres/dehaene-apprendre.md` section 2, `livres/dehaene-apprendre-2.md` section 7) : un chiffre sur une quantité ou une place sur une ligne, une fraction sur un partage, un angle sur « plus ou moins ouvert » (exemple de la boîte). Le joueur voit et manipule la chose **avant** le signe.
 - **Écrire ce qu'il doit regarder** à chaque étape (le détail qui compte : les lettres une à une, l'ouverture de l'angle, le bas de la fraction) : on apprend ce que le jeu fait regarder (🟡, Dehaene ch. 7 ; Yoncheva et al., 2010). Le geste oblige à le regarder.
 - La forme du tableau : le plan d'apprentissage de Hodent (`conception.md` section 1) ; une ligne par étape.
+- **Une langue** (⚪ / 🟡, pratique : Cymes et Olicard, astuce 11, `livres/cymes-olicard-memoire-2.md` section 7) : les mots **les plus utiles** d'abord ; **parler** tout de suite, même mal ; le texte écrit **avec** sa voix.
 - **Chaque erreur typique** (section 1, point 4 ; souvent un indice voyant qu'il faut ignorer : la rangée la plus longue n'a pas plus de billes, « 5 **de plus** » demande une soustraction, un angle aux côtés plus longs n'est pas plus grand ; Dehaene ch. 7) a : la situation du jeu où elle se voit (elle mène à un résultat visible, pas seulement à « faux »), et le retour qui l'explique (section 4).
 - On ne réussit pas sans comprendre : ni au hasard, ni à l'œil, ni en recopiant (`lecons.md` famille 8, avec le test qui l'attrape).
 

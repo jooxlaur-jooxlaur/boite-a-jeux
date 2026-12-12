@@ -7,6 +7,7 @@ Lu à l'étape 1 (comprendre le joueur), relu à l'étape 3 (section « Vérifie
 En mots simples, à la personne :
 - **Qui joue, qui choisit** : souvent l'élève joue et l'adulte (ou le parent) choisit ; leurs besoins diffèrent (Hodent, `livres/hodent-what-ux.md` section 1).
 - **Pour qui** : âge, ce qu'il aime (jeux, sports, séries), ses besoins (dys, TDAH, malvoyance…), **ce qui le fait décrocher**.
+  - **Moins de 2 ans** : pas d'écran (🟡 OMS, 2019) ; dire à l'adulte qu'un jeu sur écran n'est pas fait pour cet âge. Jusqu'à 6 ans : un jeu joué **avec** l'adulte, et on en parle après (`ensemble.md` section 2).
   - **L'âge change le jeu** (Schell, 🟡, p125-126) : 4-6 ans, des jeux très simples, joués avec un adulte qui plie les règles pour que ça reste amusant ; 7-9 ans, il lit, réfléchit, résout de vrais problèmes et choisit lui-même ses jeux ; 10-13 ans, il pense plus finement et se passionne (« l'âge des passions »). Parler la langue des jeux et des thèmes de **son** enfance, pas de la nôtre (p126).
   - **Filles, garçons** : Schell (p126-130) décrit des tendances de groupe (⚪, stéréotypes, jamais vrais pour une personne). Boîte : ne jamais décider par le genre ; s'en servir pour **inclure** : plusieurs façons de réussir et de compter (dans son jeu de tir familial, les points **et** la précision, p127).
 - **Joueur fragile ?** (peur d'échouer, élève en difficulté, a déjà lâché après un échec) → section 2.
@@ -75,7 +76,7 @@ Pour chaque idée de jeu, et sur le jeu construit :
 5. Joueur fragile : les 2 règles de la section 2 tiennent-elles **à chaque écran** ?
 6. Ce qu'il doit retenir reste-t-il **à l'écran** ? Une consigne à la fois ?
 7. Besoins particuliers : la partie « cognitif » des Game Accessibility Guidelines (`verifier.md`, couche 1) est-elle passée ?
-8. **Ce jeu aide-t-il ce joueur, et comment ? Peut-il lui nuire** (temps pris sur autre chose, stress, comparaison, inconnus) ? Ce que les joueurs aiment, c'est sentir qu'on se soucie de ce qu'ils deviennent ; un jeu « bon pour lui » qu'il n'aime pas ne l'aide pas (Schell, lentilles 110 et 111, p565-572 ; fiche `livres/schell-ensemble-metier.md` section 11).
+8. **Ce jeu aide-t-il ce joueur, et comment ? Peut-il lui nuire** (temps pris sur autre chose, stress, comparaison, inconnus, notification qui le rappelle, partie sans fin, écran au mauvais moment : le soir, ou le matin avant l'école pour un petit ; sections 1 et 3) ? Ce que les joueurs aiment, c'est sentir qu'on se soucie de ce qu'ils deviennent ; un jeu « bon pour lui » qu'il n'aime pas ne l'aide pas (Schell, lentilles 110 et 111, p565-572 ; fiche `livres/schell-ensemble-metier.md` section 11).
 
 9. **Quels moteurs** tiennent le jeu, dans chaque phase ? Un ou deux très forts ? Un moteur absent qu'un peu d'ajout réveillerait ? Rien qui ne tienne que par la peur de perdre ou la rareté ? Un effet non voulu (le chrono pousse à bâcler) ? (Yu-kai Chou, `livres/yukai-chou-moteurs.md` sections 7 et 8.)
 

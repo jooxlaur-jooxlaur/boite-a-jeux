@@ -63,9 +63,9 @@ Non lu (cité par la personne, 12/12/2026) : *Les mathématiques au collège : d
 | p30-73 (cerveau, astuces 2 à 4 : prénoms, cartes et Leitner, palais de mémoire) | `cymes-olicard-memoire.md` 4 | `apprendre.md` 3 | la légende de Simonide, la neurologie détaillée |
 | p75-101 (émotions, encoder, attention, astuces 5 et 6) | `cymes-olicard-memoire.md` 5-6, `cymes-olicard-memoire-2.md` 7 | `apprendre.md` 3 et 5, `joueur.md` 3 | — |
 | p102-136 (sommeil, astuce 7, retrouver, faux souvenirs, traumatismes, oublier, astuces 8 et 9) | `cymes-olicard-memoire-2.md` 8 | `apprendre.md` 6 | les rêves (astuce 7), la PNL, « Data Mémoire » (théorie de l'auteur) |
-| p137-173 (plasticité, astuce 10 carte mentale, l'enfant, l'adulte, astuces 11 et 12) | `cymes-olicard-memoire.md` 4, `cymes-olicard-memoire-2.md` 7 et 9 | `apprendre.md` 3, `ensemble.md` 2 et 3 | — |
+| p137-173 (plasticité, astuce 10 carte mentale, l'enfant, l'adulte, astuces 11 et 12) | `cymes-olicard-memoire.md` 4, `cymes-olicard-memoire-2.md` 7 et 9 | `apprendre.md` 2 et 3, `ensemble.md` 2 et 3 | — |
 | p175-187 (maladies de la mémoire) | — | — | du médical, pas du jeu |
-| p189-233 (sommeil, loisirs, sport, alimentation, toxiques, stress, écrans) | `cymes-olicard-memoire-2.md` 10 | `apprendre.md` 3, `joueur.md` 1 et 3, `ensemble.md` 2 | alimentation en détail, alcool et drogues, implants et Neuralink |
+| p189-233 (sommeil, loisirs, sport, alimentation, toxiques, stress, écrans) | `cymes-olicard-memoire-2.md` 10 | `apprendre.md` 3, `joueur.md` 1, 3 et 4, `ensemble.md` 2, `conception.md` 1 | alimentation en détail, alcool et drogues, implants et Neuralink |
 | p234-239 (astuce 13, conclusion) | `cymes-olicard-memoire.md` 1 et 4 | `modele-jeu.md` (« Si éducatif ») | — |
 
 ## 7. Les études citées
