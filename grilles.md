@@ -11,7 +11,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | MDA (Hunicke, LeBlanc, Zubek, 2004) : règles → ce qui se passe en jeu → ce qu'on ressent | 🟡 | La plus utilisée ; critiquée (oublie l'histoire et l'expérience vécue). | 12/12/2026 |
 | DDE (Walk, Görlich, Barrett, 2017) | 🟡 | Version améliorée de MDA ; moins répandue. | 12/12/2026 |
 | Autodétermination (se sentir capable, libre, relié aux autres) ; mesure PENS (2006) | 🟢 | Solide ; une revue de 2024 (Tyack et Mekler) critique la façon dont la recherche sur les jeux s'en sert. | 12/12/2026 |
-| Octalysis (Yu-kai Chou) et ses 4 phases | ⚪ / 🟡 | Très utilisée ; aucune étude contrôlée ne prouve qu'elle marche (étude de 2023 : efficacité à démontrer). Liste d'idées seulement. | 12/12/2026 |
+| Octalysis (Yu-kai Chou) et ses 4 phases | ⚪ / 🟡 | Très utilisée ; aucune étude contrôlée ne prouve qu'elle marche (étude de 2023 : efficacité à démontrer). Liste d'idées seulement. Fiches : `livres/yukai-chou-octalysis.md`, `livres/yukai-chou-moteurs.md`. | 12/12/2026 |
 | « Juice » / game feel (Swink 2008 ; Jonasson et Purho 2012) | 🟡 | 1re étude : rien de net (Juul et Begy, 2016). Hicks et al. (2019, 3 jeux) : le jeu paraît plus beau, mais le sentiment d'être capable ne monte que dans un seul jeu. Kao et al. (2024, 3 018 joueurs) : **sans jus ou avec trop de jus, on joue moins longtemps et moins bien** qu'avec une dose moyenne ou forte. À doser et tester, pas à empiler. | 12/12/2026 |
 | Game Accessibility Guidelines | 🟡 | Référence du métier, 3 niveaux (base, intermédiaire, avancé). | 12/12/2026 |
 | Guides d'accessibilité Xbox (XAG) | 🟡 | Version publiée : 3.2 (juin 2023). | 12/12/2026 |
@@ -57,6 +57,9 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Pyramide de Miller (1990) : sait, sait comment, montre, fait | 🟡 | Cadre d'évaluation de la médecine (Academic Medicine), très utilisé, pas une mesure ; d'autres ont proposé de le compléter. Schell (p554) : un jeu fait **faire**, le haut de la pyramide. | 12/12/2026 |
 | Cycle de l'engouement (« hype cycle », Gartner) | ⚪ | Modèle d'un cabinet de conseil ; des analyses trouvent que peu de techniques le suivent vraiment. Schell (p503-504) : garder seulement « ne pas miser sur une technique qu'on n'a pas vue marcher ». | 12/12/2026 |
 | Principe du progrès (Amabile et Kramer, 2011) | 🟡 | Journaux de bord de 238 employés (26 équipes, 7 entreprises, près de 12 000 journées) : les meilleures journées sont d'abord celles où l'on avance. Un lien, pas une cause prouvée. Schell le cite sans le nommer (p258). | 12/12/2026 |
+| Norme sociale qui se retourne (Cialdini et al., 2006) | 🟢 | Une expérience de terrain (parc national, Arizona) : le panneau « beaucoup de visiteurs ont pris du bois pétrifié » a fait voler plus (7,9 %) que « merci de ne pas en prendre » (1,7 %). Montrer le bon geste des autres, jamais le mauvais. Cité par Yu-kai Chou (`livres/yukai-chou-moteurs.md`). | 12/12/2026 |
+| Effet du prix zéro (Shampanier, Mazar et Ariely, 2007) | 🟢 | Expériences (choix entre 2 chocolats) : quand le moins bon devient gratuit, on le choisit beaucoup plus, même écart de prix. Cité par Yu-kai Chou (L93). | 12/12/2026 |
+| Modèle du comportement de Fogg (2009) | ⚪ / 🟡 | Article de conférence d'un chercheur en persuasion : un geste arrive quand l'envie, la facilité et un déclencheur sont là ensemble. Très utilisé en design ; un modèle, pas un résultat d'étude. Cité par Yu-kai Chou (L93). | 12/12/2026 |
 
 ## 2. Sources
 
@@ -114,3 +117,6 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Théorie des perspectives retrouvée (Ruggeri et al., 2020) : https://doi.org/10.1038/s41562-020-0886-x
 - Rythmes de renforcement (Ferster et Skinner, 1957) : https://search.worldcat.org/oclc/4596140
 - Principe du progrès (Amabile et Kramer) : https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity
+- Norme sociale, bois pétrifié (Cialdini et al., 2006) : https://research.fs.usda.gov/treesearch/45277
+- Prix zéro (Shampanier, Mazar et Ariely, 2007) : https://econpapers.repec.org/RePEc:inm:ormksc:v:26:y:2007:i:6:p:742-757
+- Modèle de Fogg (2009) : https://www.doi.org/10.1145/1541948.1541999

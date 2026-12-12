@@ -20,6 +20,8 @@ Les 5 raisons de Schell (p439-440) :
 - **Avoir besoin des autres** : une action que seul l'autre peut faire (dans *Toontown*, on ne peut soigner que les autres, p452). Dans le jeu : chacun a un rôle que l'autre n'a pas.
 - **Un conflit au cœur**, de préférence **tous contre le jeu** (p448) : une énigme, un monstre, le temps qui passe dans l'histoire (boîte : pas de chrono imposé, `mecaniques.md` section 1 bis).
 - **3 niveaux dans le même jeu** (p450-452) : le débutant apprend, le joueur joue, l'ancien **enseigne** (la chasse aux œufs : les grands cachent les œufs et donnent des indices aux petits). Dans le jeu : un élève qui sait peut devenir celui qui prépare le défi de l'autre.
+- **Quête de groupe** (Yu-kai Chou, ⚪ / 🟡, `livres/yukai-chou-moteurs.md` moteur 5) : un but qu'on n'atteint que si assez de joueurs y participent (une classe qui remplit ensemble une jauge).
+- **Montrer ce que les autres font de bien**, jamais « beaucoup ratent ici » : une norme négative pousse au mauvais geste (🟢, Cialdini et al., 2006, `grilles.md`).
 - **S'exprimer** (lentille 97, p449) : sa couleur, son pion, son nom de personnage.
 - **Sur le même appareil** (boîte) : chacun voit ce qu'il doit voir ; pas de tour où l'autre attend longtemps sans rien faire.
 - **Triche** : si on ne peut pas savoir si l'autre triche, l'honnête arrête (p441). Dans le jeu : les règles se vérifient par le jeu, pas par la parole.

@@ -10,7 +10,7 @@ En mots simples, à la personne :
 - **Joueur fragile ?** (peur d'échouer, élève en difficulté, a déjà lâché après un échec) → section 2.
 - **Où et comment** : appareils, doigt / souris / clavier, maison ou classe, combien de minutes ; **seul, à plusieurs, ou avec un adulte à côté** (qui regarde, aide ou joue) : dans les 2 derniers cas, `ensemble.md` sera lu à l'étape 3.
 - **Le but** : apprendre quoi, ou seulement s'amuser.
-- **Ce qu'il doit ressentir** : défi, création, découverte, être avec les autres…
+- **Ce qu'il doit ressentir** : défi, création, découverte, être avec les autres… Pour nommer ce qui le fait bouger : les 8 moteurs de Yu-kai Chou (⚪ / 🟡, `livres/yukai-chou-moteurs.md`, sections 2 et 4) ; ce qu'il aime déjà sert au début, ce qu'il désire sans le dire plus tard ; jamais une étiquette (« tu es quelqu'un qui… ») : elle donne envie de prouver le contraire.
 - **Ce qu'il rêve d'être ou de faire** (voler, construire, soigner, commander un bateau…) : le jeu se construit à partir de ce rêve (Schell, lentille 83 ; `histoire-monde.md` section 3).
 - **Ce qu'il aime, et pourquoi** : demander **pourquoi** il aime un jeu, pas seulement lequel (on copie sinon le décor, pas le plaisir).
 - **Quel genre de joueur** : ⚪ / 🟡 les 4 types de Bartle (accomplir, explorer, être avec les autres, l'emporter sur les autres) aident à en parler. Pensés en 1996 pour les jeux en ligne à plusieurs (MUD) ; leur valeur de mesure est critiquée (Kirchner-Krath et al., 2024). Une piste à discuter, jamais une étiquette sur le joueur.
@@ -28,7 +28,7 @@ En mots simples, à la personne :
 - 🟢 **Autodétermination** : on a envie de continuer quand on se sent **capable**, **libre** (de vrais choix) et **relié** aux autres. Un jeu qui empêche l'un des 3 fait souvent décrocher. (Fiche dans `grilles.md`.)
 - 🟢 **Une récompense matérielle attendue** (cadeau, argent, bonbon), donnée pour avoir participé, fini ou réussi, **baisse l'envie de recommencer pour le plaisir** une fois la récompense partie : méta-analyse de 128 études (Deci, Koestner et Ryan, 1999). Débattue (Cameron et Pierce disaient l'inverse en 1994). Les compliments, eux, peuvent l'augmenter, s'ils ne servent pas à contrôler (mêmes auteurs, 2001).
   - ⚪ Appliquer ce résultat aux points et badges d'un jeu est une extrapolation (ce ne sont pas des cadeaux). Prudence quand même : le retour dit **ce que le joueur sait faire**, il ne le paie pas pour avoir joué.
-  - Yu-kai Chou, praticien (⚪ / 🟡), en tire un conseil : attirer avec une récompense, puis basculer vite vers ce qui plaît en soi (créer, les autres, la surprise) (fiche `livres/yukai-chou-octalysis.md`, section 2).
+  - Yu-kai Chou, praticien (⚪ / 🟡), en tire un conseil : attirer avec une récompense, puis basculer vite vers ce qui plaît en soi (créer, les autres, la surprise) (fiche `livres/yukai-chou-moteurs.md`, section 3).
 - Joueur fragile ou enfant (choix de la boîte) : la peur de perdre, la rareté, l'imprévu ne sont jamais la fondation du jeu, seulement un assaisonnement léger (un peu de suspense) ; rien qui ressemble à un jeu d'argent ; rien qui punit l'absence (fiche, section 6 ; colonne « Fragile » de `livres/yukai-chou-techniques.md`). La liste complète des pièges à refuser, avec leurs raisons : `livres/hodent-methodes-ethique.md`, section 4.
 - 🟡 **Points et badges seuls** (« gamification ») : ils changent le comportement tant qu'ils sont là, rien ne reste quand on les retire (Hodent, `livres/hodent-apprendre-ia.md` section 1). Une récompense **renseigne sur le progrès** et ouvre la suite (`livres/hodent-engagement.md`, section 1).
 
@@ -72,5 +72,7 @@ Pour chaque idée de jeu, et sur le jeu construit :
 6. Ce qu'il doit retenir reste-t-il **à l'écran** ? Une consigne à la fois ?
 7. Besoins particuliers : la partie « cognitif » des Game Accessibility Guidelines (`verifier.md`, couche 1) est-elle passée ?
 8. **Ce jeu aide-t-il ce joueur, et comment ? Peut-il lui nuire** (temps pris sur autre chose, stress, comparaison, inconnus) ? Ce que les joueurs aiment, c'est sentir qu'on se soucie de ce qu'ils deviennent ; un jeu « bon pour lui » qu'il n'aime pas ne l'aide pas (Schell, lentilles 110 et 111, p565-572 ; fiche `livres/schell-ensemble-metier.md` section 11).
+
+9. **Quels moteurs** tiennent le jeu, dans chaque phase ? Un ou deux très forts ? Un moteur absent qu'un peu d'ajout réveillerait ? Rien qui ne tienne que par la peur de perdre ou la rareté ? Un effet non voulu (le chrono pousse à bâcler) ? (Yu-kai Chou, `livres/yukai-chou-moteurs.md` sections 7 et 8.)
 
 Une réponse « je ne sais pas » = un essai avec un joueur (`verifier.md`, couches 4 et 5), pas une supposition.

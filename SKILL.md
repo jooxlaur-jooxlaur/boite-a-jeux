@@ -45,6 +45,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/grilles.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/ajouter.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-octalysis.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-moteurs.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-techniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-art-of-game-design.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-mecaniques.md

@@ -13,7 +13,7 @@ Méthode de Yu-kai Chou, le Strategy Dashboard (⚪ / 🟡 ; fiche : `livres/yuk
 4. **Les retours** : chacun déclenche une action désirée, sinon on l'enlève.
 5. **Les récompenses** : statut, accès, pouvoir, objets ; le pouvoir qui rend l'action plus efficace (booster) fait rejouer au lieu d'arrêter.
 
-Ensuite : les idées, phase par phase, en passant par les 8 moteurs de motivation (liste dans la fiche, section 2) ; chaque idée notée **force × facilité** ; on garde les meilleures. Le tableau tranche les décisions jusqu'à la fin : « cette fonction sert-elle une action désirée ? » Sinon, on ne l'ajoute pas.
+Ensuite : les idées, phase par phase, en passant par les 8 moteurs de motivation (liste courte : fiche, section 2 ; chaque moteur en détail, avec comment s'en servir : `livres/yukai-chou-moteurs.md`) ; chaque idée notée **force × facilité** ; on garde les meilleures. Le tableau tranche les décisions jusqu'à la fin : « cette fonction sert-elle une action désirée ? » Sinon, on ne l'ajoute pas.
 
 Exemple rempli (un jeu de maths pour un élève de 5e ; métriques classées, joueurs, actions par phase) : https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/source/jeu/fiches/porte-2.md
 
@@ -43,6 +43,7 @@ Les 4 mots viennent d'Octalysis (liste d'idées, pas une science) :
 
 - **Chaque phase a besoin d'au moins un moteur de motivation** : sinon le joueur part avant la suivante. Prise en main : jamais environ 4 secondes sans savoir quoi faire ; vite la 1re grande victoire ; elle finit quand le joueur a fait **une fois** l'action principale. (Yu-kai Chou, fiche section 3.)
 - **Moteurs du haut ou du bas** : la peur de perdre, la rareté, l'imprévu pressent mais laissent un mauvais goût ; pour un enfant ou un joueur fragile, un assaisonnement léger seulement (fiche section 6).
+- **Choisir les moteurs** (Yu-kai Chou, ⚪ / 🟡, `livres/yukai-chou-moteurs.md`) : partir de **ce que le joueur doit ressentir**, puis choisir l'élément de jeu (un badge peut rendre fier ou vexer) ; **1 ou 2 moteurs très forts** plutôt qu'un peu de tout ; viser le coin « choix, créer, boosters » (haut droite), le plus durable (fiche, section 3) ; au début, ce que le joueur aime déjà, plus tard ce qu'il désire sans le dire (section 4) ; le défi monte avec lui. Joueur fragile : la fondation et ce qui est refusé, fiche section 8.
 
 Pour chaque phase, l'IA propose des idées, dit d'où elles viennent et leur niveau de preuve. Des techniques toutes prêtes : le catalogue `livres/yukai-chou-techniques.md` (une soixantaine, rangées par famille, avec ce qui convient à un joueur fragile). On ne pioche pas dedans : on part de l'action désirée qui coince et du moteur qui la débloque, puis règle d'or 1.
 

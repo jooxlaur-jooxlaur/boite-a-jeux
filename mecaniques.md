@@ -1,7 +1,7 @@
 # Les mécaniques : règles, buts, hasard, équilibre, récompenses, énigmes
 
 Lu à l'étape 3, **après** `conception.md` lu en entier et **avant** sa section 5 (la sortie) ; ensuite, `histoire-monde.md` ; quand on décide les règles du jeu ; relu à l'étape 7 quand un essai montre que le jeu ennuie, frustre ou se « résout ». Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
-Sources : Schell (🟡, fiche `livres/schell-mecaniques.md`, pages entre parenthèses), Hodent (🟡, `livres/hodent-engagement.md` et `livres/hodent-gamers-brain.md`), Yu-kai Chou (⚪ / 🟡, `livres/yukai-chou-octalysis.md`). Les règles marquées « boîte » sont des choix de la boîte pour un joueur fragile.
+Sources : Schell (🟡, fiche `livres/schell-mecaniques.md`, pages entre parenthèses), Hodent (🟡, `livres/hodent-engagement.md` et `livres/hodent-gamers-brain.md`), Yu-kai Chou (⚪ / 🟡, `livres/yukai-chou-octalysis.md` et `livres/yukai-chou-moteurs.md`). Les règles marquées « boîte » sont des choix de la boîte pour un joueur fragile.
 
 **Comment s'en servir** : pour chaque section, répondre aux questions **dans la partie 3 de `jeu.md`** (une ligne suffit). Une question sans réponse = un trou dans la conception. Une décision qui coince : 3 à 5 lentilles de ce domaine (n° 21 à 58 de `livres/schell-lentilles.md`), jamais toutes.
 
@@ -63,6 +63,7 @@ Le jeu tient-il ces 12 équilibres ? Pour chacun, une ligne dans `jeu.md` (« sa
 - Sortes (Schell p231-233) : félicitations, points, une **porte vers un lieu nouveau**, s'exprimer (déco, tenue), pouvoirs, ressources, tout finir. En mêler plusieurs ; les faire grandir au fil du jeu (on s'habitue).
 - **Le meilleur pouvoir rend le geste plus efficace** (booster) : il fait rejouer au lieu d'arrêter (Yu-kai Chou, `conception.md` section 0).
 - **Récompense variable** : retient plus qu'une fixe (🟢 chez l'animal) ; c'est aussi la mécanique des machines à sous. Boîte : seulement des surprises **en plus** (un décor rare), jamais la base, jamais payante (`hodent-gamers-brain.md`, récompenses ; pièges : `hodent-methodes-ethique.md` section 4).
+- **3 façons de donner** (Yu-kai Chou, ⚪ / 🟡, `livres/yukai-chou-moteurs.md` moteur 7) : **fixe** (on sait quoi faire et quoi gagner : vite trouvée « due ») ; **boîte mystère** (on sait quoi faire, pas quoi gagner) ; **surprise cachée** (ni l'un ni l'autre : plaisir, envie d'en parler). Une petite surprise rare suffit. Boîte : la base est fixe et comprise ; les surprises s'ajoutent, sans rien à payer ni à attendre.
 - **Récompenser marche mieux que punir** (Schell p236) : changer une corvée punie en petit bonus.
 - **Toute punition est comprise et évitable** ; sinon le joueur la trouve injuste et arrête (Schell p236-237 ; Hodent : perdre sans comprendre pourquoi semble injuste, `livres/hodent-gamers-brain.md`).
 - **Boîte** : jamais de honte (« Raté ! »), de points retirés, de retour loin en arrière, de pouvoir gagné perdu. Permis : l'échec **dans** le jeu, court, compris, qui dit quoi essayer (`joueur.md`, section 2).

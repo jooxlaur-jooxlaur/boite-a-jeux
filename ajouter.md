@@ -60,7 +60,7 @@ Demande de la personne (12 décembre 2026) : que **tous** les enseignements impo
 | 1 | Schell ch. 10-14 : tête du joueur, motivation, mécaniques, équilibre, énigmes | `livres/schell-mecaniques.md`, `mecaniques.md` | fait (12/12/2026) |
 | 2 | Schell ch. 15-23 : interface, courbe d'intérêt, histoire, contrôle indirect, monde, personnages, espaces, esthétique | `livres/schell-histoire-monde.md`, `histoire-monde.md`, `style.md` section 0 (interface, esthétique) | fait (12/12/2026) |
 | 3 | Schell ch. 24-35 : jouer à plusieurs, communauté, équipe, essais, technique, jeux qui transforment, responsabilité, client, présentation d'une idée (l'argent : laissé de côté, raison écrite dans la fiche, section 9) | `livres/schell-ensemble-metier.md`, `ensemble.md` ; travailler avec la personne dans `SKILL.md` section 1 ; essais dans `verifier.md` 3 bis ; technique, argent, responsabilité dans `technique.md`, `mecaniques.md` section 5, `joueur.md` section 4 | fait (12/12/2026) |
-| 4 | Yu-kai Chou : les 8 moteurs un par un, quadrants, cultures | `livres/yukai-chou-moteurs.md` | à faire |
+| 4 | Yu-kai Chou : les 8 moteurs un par un, quadrants, cultures | `livres/yukai-chou-moteurs.md` | fait (12/12/2026) : règles dans `conception.md` (sections 0, 2), `joueur.md` (sections 1, 4), `mecaniques.md` (5), `histoire-monde.md` (3), `ensemble.md` (3) |
 | 5 | Yu-kai Chou : économie du jeu, études de cas | `livres/yukai-chou-economie-cas.md` (+ `economie.md` si `mecaniques.md` section 5 ne suffit plus) | à faire |
 | 6 | Couverture (chaque chapitre ou leçon → où il est rangé, ou pourquoi il est laissé) pour les 3 auteurs ; Hodent ch. 1-13 relu si besoin ; test à froid avec 2 demandes de jeux | `livres/couverture-*.md` | à faire |
 

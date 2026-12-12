@@ -37,6 +37,7 @@ But : le joueur fait ce qu'il faut **en se sentant libre** (lentille 79, p343). 
 - **Cohérence** : lister les règles du monde ; aucune trahie (p334). **Crédible pour ce joueur** plutôt que vrai ; **annoncer d'avance la chose la plus bizarre** (lentille 77, p334-337).
 - Du connu + une touche neuve (p337-338) ; une carte aide à raconter (p338) ; histoire terne = manque de surprise ou d'émotion (p338).
 - Le voyage du héros : seulement comme **vérification** d'une histoire écrite, jamais comme recette (p331-333).
+- **Le sens épique** (Yu-kai Chou, ⚪ / 🟡, `livres/yukai-chou-moteurs.md` moteur 1) : relier les gestes du joueur à une mission plus grande (protéger, réparer, aider) ; la rendre crédible (des personnages qui y croient, un monde qui réagit à ce qu'il fait) ; **la rappeler jusqu'à la fin**, pas seulement au début. Jamais seule : d'autres raisons de jouer autour.
 - Jeu éducatif : l'histoire donne une **raison** d'utiliser la notion (le besoin avant l'outil, `conception.md` section 1), jamais un texte à lire entre 2 exercices.
 
 ## 4. Le monde (p361-369)

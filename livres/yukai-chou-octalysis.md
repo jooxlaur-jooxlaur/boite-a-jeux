@@ -21,12 +21,10 @@
 
 ## 2. Les 8 moteurs de motivation (Core Drives) (→ `conception.md`)
 
+Chaque moteur en détail (exemples, comment s'en servir, les 4 coins, analyser un jeu) : `livres/yukai-chou-moteurs.md`. Ici, la liste courte.
+
 (L15, L19 à L26) 1 Sens épique (faire partie de plus grand que soi) · 2 Progrès et accomplissement · 3 Créativité avec un retour immédiat · 4 Posséder · 5 Les autres (influence sociale, lien) · 6 Rareté et impatience · 7 Imprévu et curiosité · 8 Peur de perdre.
-- **Haut / bas** (L16, L27) : 1, 2, 3 (« White Hat ») font se sentir bien et puissant, sans urgence ; 6, 7, 8 (« Black Hat ») pressent et obsèdent, mais laissent un mauvais goût et font partir dès qu'on peut. Règle donnée : prise en main surtout en haut, parcours régulier en équilibre, fin de jeu surtout en haut ; après une action obtenue par le bas, ramener vite vers le haut.
-- **Gauche / droite** (L17, L28) : 2, 4, 6 = agir pour un résultat (extrinsèque) ; 3, 5, 7 = agir parce que l'activité plaît (intrinsèque). Points et badges restent extrinsèques. Conseil : attirer avec l'extrinsèque, puis basculer vite vers 3, 5 et 7. Yu-kai s'appuie ici sur l'autodétermination et les récompenses qui tuent le plaisir (`joueur.md`, vérifié).
-- **Les plus durables** : la créativité avec un retour immédiat (on combine des briques et on voit le résultat : le cerveau s'amuse seul, longtemps, sans nouveau contenu) (L21).
-- **Moteurs dominants et cachés** (L91) : au début, montrer au joueur ce qu'il cherche déjà ; plus tard, faire apparaître ce qu'il désire sans le dire (variété, attachement).
-- Mieux vaut 1 ou 2 moteurs très forts qu'un peu de tout (outil « Octalysis Tool » des notes).
+- Haut (1, 2, 3) / bas (6, 7, 8), gauche (pour un résultat) / droite (pour le plaisir), les 4 coins, quand utiliser lequel, 1 ou 2 moteurs très forts plutôt qu'un peu de tout : `livres/yukai-chou-moteurs.md`, sections 3, 4 et 7.
 
 ## 3. Les 4 phases (→ `conception.md`)
 
@@ -65,4 +63,5 @@ Les plus utiles ici ; toutes les autres : `yukai-chou-techniques.md`.
 
 ## 7. Pas encore résumé (à lire quand un jeu en a besoin)
 
-Seule l'idée de départ a été lue pour : les systèmes de niveaux à calculer (L84), l'économie de jeu, avec ce qui fait entrer et sortir la monnaie (L85), le paradoxe du sens épique (L92), le gratuit et la rareté (L93), les types de joueurs de Bartle vus par Octalysis (L1, L63), le flow et l'autodétermination vus par Yu-kai (L11, L12), les autres théories (Reiss, Maslow, McGonigal : L4, L10, L48), et les vidéos de la carte pas encore traitées dans les notes (persuasion, économie comportementale).
+Seule l'idée de départ a été lue pour : les systèmes de niveaux à calculer (L84) et l'économie de jeu, avec ce qui fait entrer et sortir la monnaie (L85) : prévus dans la passe 5 (`ajouter.md`). Les vidéos de la carte pas encore traitées dans les notes (persuasion, économie comportementale) ne sont pas lues.
+Déjà résumé ailleurs : le paradoxe du sens épique (L92), le gratuit et la rareté (L93), Bartle et les types de joueurs (L1, L63), le flow et l'autodétermination (L11, L12), Reiss, Maslow, McGonigal (L10, L48, L4) : `livres/yukai-chou-moteurs.md`.
