@@ -77,7 +77,7 @@ Chaque étape : lire → proposer → la personne dit oui ou corrige → écrire
 |---|---|---|
 | **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime, ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
 | **2. Ça existe déjà ?** | ce fichier (juste en dessous) | les jeux proches trouvés et la décision : tel quel, adapter, s'inspirer, créer |
-| **3. Concevoir le jeu** | `conception.md`, puis la section « Vérifier une idée » de `joueur.md` | boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir |
+| **3. Concevoir le jeu** | `conception.md`, puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir |
 | **4. La technique** | `technique.md` | 2 ou 3 options comparées, le choix et sa raison |
 | **5. Le style et les ressources** | `style.md` | 3 planches, le style choisi, la liste des ressources, `CREDITS.md` |
 | **6. Construire par petits morceaux** | `verifier.md` section 1, puis `lecons.md` (familles utiles) | le journal : ce qui est fait, ce qui reste |

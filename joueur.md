@@ -11,6 +11,7 @@ En mots simples, à la personne :
 - **Le but** : apprendre quoi, ou seulement s'amuser.
 - **Ce qu'il doit ressentir** : défi, création, découverte, être avec les autres…
 - **Ce qu'il aime, et pourquoi** : demander **pourquoi** il aime un jeu, pas seulement lequel (on copie sinon le décor, pas le plaisir).
+- **Quel genre de joueur** : ⚪ / 🟡 les 4 types de Bartle (accomplir, explorer, être avec les autres, l'emporter sur les autres) aident à en parler. Pensés en 1996 pour les jeux en ligne à plusieurs (MUD) ; leur valeur de mesure est critiquée (Kirchner-Krath et al., 2024). Une piste à discuter, jamais une étiquette sur le joueur.
 - **Hors ligne ? Vie privée ? Budget ?** (règles d'or 8 et 9 de `SKILL.md`).
 
 ## 2. Le joueur fragile : 2 règles pour tout le jeu

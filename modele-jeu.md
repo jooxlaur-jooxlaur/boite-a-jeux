@@ -9,7 +9,7 @@ Pas de prénom de joueur, pas de photo, pas de copie d'élève : des description
 Mis à jour le : <date> · Étape en cours : <1 à 7>
 
 ## 1. Le joueur et le besoin            (lu : joueur.md)
-- Pour qui : âge, ce qu'il aime, ses besoins (dys, TDAH, vue…), ce qui le fait décrocher
+- Pour qui : âge, ce qu'il aime (et pourquoi), ses besoins (dys, TDAH, vue…), ce qui le fait décrocher, quel genre de joueur
 - Joueur fragile ? oui / non → si oui, les 2 règles de joueur.md s'appliquent
 - Où et comment : appareils, doigt / souris / clavier, seul ou à plusieurs, maison / classe, minutes par séance
 - Le but : apprendre quoi, ou s'amuser
@@ -33,6 +33,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Les vrais choix du joueur :
 - Difficulté et échec : ce qui se passe quand il échoue
 - Si éducatif : où est la notion dans le geste du jeu
+- Prototype moche joué ? par qui, ce qui a changé :
 - Les grilles passées et ce qu'elles ont trouvé :
 - Accord :
 

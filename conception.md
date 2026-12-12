@@ -6,7 +6,7 @@ Lu à l'étape 3, **après** l'étape 1 (on conçoit pour un joueur déjà décr
 
 Méthode de Yu-kai Chou, le Strategy Dashboard (⚪ / 🟡 ; fiche : `livres/yukai-chou-octalysis.md`, section 1). 5 cases, dans l'ordre, **avant** d'inventer quoi que ce soit :
 1. **Ce que le jeu doit changer**, classé, le n° 1 en premier. Pour un jeu, c'est par exemple : « il revient de lui-même 3 fois par semaine », « il réussit seul tel exercice ». (Yu-kai parle d'indicateurs d'entreprise ; l'adaptation au jeu est celle de la boîte.) Test : « si le n° 1 va très bien et le reste moyen, ai-je réussi ? »
-2. **Les joueurs** : 2 à 4 types (souvent un seul ici), décrits par ce qui les motive le plus, et ce qui les retient (à traiter d'abord, sans mentir).
+2. **Les joueurs** : 2 à 4 types (souvent un seul ici), décrits par ce qui les motive le plus, et ce qui les retient (à traiter d'abord, sans mentir). Pour trouver les types : ceux de Bartle (`joueur.md`, section 1), ou 2 critères croisés en grille 2 × 2 (Yu-kai Chou, L63).
 3. **Les actions désirées**, dans l'ordre, pour chacune des 4 phases (section 2). Aucune n'est trop petite ; chaque victoire est gratifiante, jamais punitive.
 4. **Les retours** : chacun déclenche une action désirée, sinon on l'enlève.
 5. **Les récompenses** : statut, accès, pouvoir, objets ; le pouvoir qui rend l'action plus efficace (booster) fait rejouer au lieu d'arrêter.
@@ -63,4 +63,5 @@ Aucune liste n'est complète. À cette étape (pour concevoir) et à l'étape 7 
 Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis, puis :
 1. Relire la section « Vérifier une idée » de `joueur.md` sur cette conception.
 2. Raconter à la personne **une partie de 2 minutes**, vue par le joueur (ce qu'il voit, touche, ressent), pas une liste de fonctions.
-3. Elle dit oui ou corrige. Ensuite seulement : la technique.
+3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée : ⚪ / 🟡).
+4. Elle dit oui ou corrige. Ensuite seulement : la technique.

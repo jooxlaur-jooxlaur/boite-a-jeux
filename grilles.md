@@ -31,6 +31,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Tutoriels et complexité (Andersen et al., 2012) | 🟢 | Plus de 45 000 joueurs, 3 jeux : tutoriel utile seulement dans le jeu complexe. Une seule grande étude. | 12/12/2026 |
 | *The Gamer's Brain* (Hodent, 2017) | 🟡 | Livre de praticienne (psychologie et UX du jeu vidéo) ; fiche de lecture à faire. | 12/12/2026 |
 | Long texte et IA, « perdu au milieu » (Liu et al., 2023) | 🟢 | Les modèles de langage utilisent moins bien ce qui est au milieu d'un long texte. Mesuré sur les modèles de 2023 : à revérifier sur les plus récents. Raison des fichiers courts de cette boîte. | 12/12/2026 |
+| Types de joueurs de Bartle (1996) | ⚪ / 🟡 | Le plus cité des modèles de types de joueurs ; pensé pour les jeux en ligne à plusieurs (MUD) ; valeur de mesure critiquée (Kirchner-Krath et al., 2024) ; Bartle lui-même en a reconnu des limites. Pour en parler, pas pour classer un joueur. | 12/12/2026 |
 | Strategy Dashboard (Yu-kai Chou) | ⚪ / 🟡 | Méthode de praticien : 5 cases (but classé, joueurs, actions désirées par phase, retours, récompenses) avant toute idée. Lue dans les notes de son cours ; aucune étude ne la teste. Fiche : `livres/yukai-chou-octalysis.md`. | 12/12/2026 |
 
 ## 2. Sources
@@ -63,4 +64,5 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - jsfxr : https://sfxr.me
 - Récompenses (Deci, Koestner et Ryan, 1999) : https://pubmed.ncbi.nlm.nih.gov/10589297/ ; résumé de 2001 : https://www.selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf
 - Tutoriels (Andersen et al., 2012) : https://grail.cs.washington.edu/projects/game-abtesting/chi2012/
+- Bartle : https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types ; critique 2024 : https://fis.uni-bamberg.de/bitstreams/09856d06-f57b-4b91-8afc-fff28ae1de63/download
 - *The Gamer's Brain* : https://www.routledge.com/The-Gamers-Brain-How-Neuroscience-and-UX-Can-Impact-Video-Game-Design/Hodent/p/book/9780367638184

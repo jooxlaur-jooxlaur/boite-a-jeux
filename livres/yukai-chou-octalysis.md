@@ -62,3 +62,7 @@ Les plus utiles ici ; toutes les autres : `yukai-chou-techniques.md`.
 - Yu-kai présente aussi des techniques du bas (peur de perdre, rareté, pause forcée, prison de ce qu'on a déjà investi, peur de rater, roue de la fortune qui « rappelle les jeux d'argent », boîtes mystère) (L59 à L66). Elles marchent à court terme et laissent un mauvais goût (L27).
 - Pour un enfant ou un joueur fragile, la boîte retient : le bas est un **assaisonnement léger** (un peu de suspense), jamais la fondation ; rien qui ressemble à un jeu d'argent ; rien qui punit l'absence. (Choix de la boîte, pas une règle de Yu-kai.)
 - Un classement classique ne motive que les meilleurs (L52) : pour un joueur fragile, plutôt des attributs (L68) ou se battre contre soi.
+
+## 7. Pas encore résumé (à lire quand un jeu en a besoin)
+
+Seule l'idée de départ a été lue pour : les systèmes de niveaux à calculer (L84), l'économie de jeu, avec ce qui fait entrer et sortir la monnaie (L85), le paradoxe du sens épique (L92), le gratuit et la rareté (L93), les types de joueurs de Bartle vus par Octalysis (L1, L63), le flow et l'autodétermination vus par Yu-kai (L11, L12), les autres théories (Reiss, Maslow, McGonigal : L4, L10, L48), et les vidéos de la carte pas encore traitées dans les notes (persuasion, économie comportementale).

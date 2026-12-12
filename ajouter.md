@@ -13,6 +13,7 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 | un outil, un moteur, du code, le hors ligne | `technique.md` |
 | l'apparence, les images, les sons, les mouvements | `style.md` |
 | construire, tester, vérifier | `verifier.md` |
+| une technique de jeu toute prête (boss, série, boîte mystère…) | le catalogue de sa source dans `livres/` (avec la colonne « Fragile ») ; une ligne dans `conception.md` seulement si elle sert à presque tous les jeux |
 | une erreur déjà faite, qui peut revenir dans un autre jeu | `lecons.md` |
 | une grille, une méthode ou une étude citée | une fiche dans `grilles.md` (en plus du fichier où elle sert) |
 | ce qu'il faut faire à chaque étape | `SKILL.md` (le sommaire : y toucher le moins possible) |
@@ -36,7 +37,7 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 ## 4. Un livre ou un cours (fiche de lecture)
 
 - **Le livre ou le cours lui-même n'entre jamais dans la boîte** (droits d'auteur ; le dépôt est public), ni les notes qu'on en a prises. Ni copie, ni longs passages.
-- Une fiche par livre : `livres/<auteur>-<titre-court>.md` : titre, auteur, édition, année ; puis les idées **dites avec ses propres mots**, chacune avec son numéro de page ou de chapitre.
+- Une fiche par livre : `livres/<auteur>-<titre-court>.md` : titre, auteur, édition, année ; puis les idées **dites avec ses propres mots**, chacune avec son numéro de page, de chapitre ou de leçon.
 - Chaque idée utile est **rangée dans le bon fichier** (section 1), en une ou 2 lignes, avec un renvoi à la fiche (exemple, pour une fiche qui n'existe pas encore : « Schell, p. 112 ; fiche : livres/schell-art-of-game-design.md »).
 - Un livre n'est pas une étude : niveau 🟡 (pratique de pros) en général, sauf si l'auteur cite une étude qu'on a vérifiée.
 - Un fichier protégé contre la copie (DRM) ne peut pas être lu ; ne jamais enlever la protection.
