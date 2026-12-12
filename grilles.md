@@ -21,7 +21,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | AGENTS.md, Agent Skills (SKILL.md) | 🟡 | Formats ouverts de consignes pour IA, confiés à l'Agentic AI Foundation (Linux Foundation). | 12/12/2026 |
 | GameFlow (Sweetser et Wyeth, 2005) | 🟡 | Modèle du plaisir de jouer tiré du Flow ; très utilisé en recherche ; validé d'abord sur 2 jeux de stratégie par des experts ; complété en 2012 (165 critères). Sert à relire un jeu, ne remplace pas un test avec des joueurs. | 12/12/2026 |
 | PLAY (Desurvire et Wiberg, 2009) | 🟡 | Critères de jouabilité, tirés de 54 joueurs notant des jeux bien et mal notés ; à adapter au jeu (sauter ce qui ne le concerne pas). | 12/12/2026 |
-| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; 116 lentilles ; pas une étude. Fiches : `livres/schell-art-of-game-design.md`, `livres/schell-mecaniques.md` (ch. 10-14), `livres/schell-histoire-monde.md` (ch. 15-23), `livres/schell-lentilles.md`. | 12/12/2026 |
+| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; 116 lentilles ; pas une étude. Fiches : `livres/schell-art-of-game-design.md`, `livres/schell-mecaniques.md` (ch. 10-14), `livres/schell-histoire-monde.md` (ch. 15-23), `livres/schell-ensemble-metier.md` (ch. 24-35), `livres/schell-lentilles.md`. | 12/12/2026 |
 | 6 questions après la partie (Shawn Patton, dans Schell p493) | 🟡 | Pratique d'un studio (Schell Games), pas une étude. | 12/12/2026 |
 | Grille « Envie » (étape 7) | ⚪ | Grille maison, née des essais de ces projets ; jamais confrontée à une étude. | 12/12/2026 |
 | Styles d'apprentissage, VAK / VAKOG (« apprendre selon son profil visuel, auditif, kinesthésique ») | ❌ | Mythe selon les grandes revues (Pashler et al., 2008) ; une méta-analyse de 2025 relance le débat. Donner un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). | 12/12/2026 |
@@ -54,6 +54,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Vallée de l'étrange (Mori, 1970) | 🟡 | Hypothèse d'un roboticien ; la revue de Kätsyri et al. (2015) ne trouve pas de soutien constant à la version simple (« plus humain = plus de malaise »), mais un soutien net quand des indices se contredisent (peau réaliste, yeux de dessin animé). Schell (p392-393) : rester du côté du dessin. | 12/12/2026 |
 | Temps de réponse : 0,1 s, 1 s, 10 s (Miller, 1968 ; Nielsen, 1993) | 🟡 | Règle d'ergonomie reconnue, tirée de la perception : sous 0,1 s, le geste semble agir directement ; jusqu'à 1 s, on garde le fil ; au-delà de 10 s, l'attention part. Schell dit la même chose (p279). | 12/12/2026 |
 | Voyage du héros (Campbell, 1949 ; Vogler, 1992) | ⚪ | Très utilisé par les scénaristes ; les folkloristes contestent qu'il soit universel ; critiqué comme formule. Schell : un testeur sur une histoire déjà écrite, pas une recette (p331-333). | 12/12/2026 |
+| Pyramide de Miller (1990) : sait, sait comment, montre, fait | 🟡 | Cadre d'évaluation de la médecine (Academic Medicine), très utilisé, pas une mesure ; d'autres ont proposé de le compléter. Schell (p554) : un jeu fait **faire**, le haut de la pyramide. | 12/12/2026 |
+| Cycle de l'engouement (« hype cycle », Gartner) | ⚪ | Modèle d'un cabinet de conseil ; des analyses trouvent que peu de techniques le suivent vraiment. Schell (p503-504) : garder seulement « ne pas miser sur une technique qu'on n'a pas vue marcher ». | 12/12/2026 |
 | Principe du progrès (Amabile et Kramer, 2011) | 🟡 | Journaux de bord de 238 employés (26 équipes, 7 entreprises, près de 12 000 journées) : les meilleures journées sont d'abord celles où l'on avance. Un lien, pas une cause prouvée. Schell le cite sans le nommer (p258). | 12/12/2026 |
 
 ## 2. Sources
@@ -73,6 +75,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Guides Xbox : https://devdocs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines
 - Nielsen : https://www.nngroup.com/articles/ten-usability-heuristics/
 - Style Tiles : https://alistapart.com/article/style-tiles-and-how-they-work
+- Pyramide de Miller (1990) : https://pubmed.ncbi.nlm.nih.gov/2400509/
+- Cycle de l'engouement, critiques : https://en.wikipedia.org/wiki/Gartner_hype_cycle
 - Design tokens 2025.10 : https://www.designtokens.org/tr/2025.10/
 - Agent Skills : https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
 - Styles d'apprentissage : https://pubmed.ncbi.nlm.nih.gov/26162104/ et https://link.springer.com/article/10.1007/s10648-025-10002-w

@@ -21,6 +21,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | `conception.md` | le jeu lui-même : boucles, phases, choix, difficulté, ennui ; le carrefour de l'étape 3 | 3 |
 | `mecaniques.md` | les règles : verbes, but, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes | 3 (après `conception.md`), relu en 7 |
 | `histoire-monde.md` | le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux | 3 (après `mecaniques.md`), relu en 7 |
+| `ensemble.md` | jouer ensemble : l'adulte à côté, à plusieurs, en groupe, sécurité | 3 (après `histoire-monde.md`, si le jeu ne se joue pas seul), relu en 7 |
 | `technique.md` | moteurs, outils, hors ligne | 4 |
 | `style.md` | l'interface (gestes, informations, retours, modes), le style visuel, images, sons, mouvements | 5 (section 0 relue en 6) |
 | `lecons.md` | les erreurs déjà faites (seulement les familles utiles) | 6 |
@@ -36,6 +37,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/conception.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/mecaniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/histoire-monde.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/ensemble.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/technique.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/style.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/lecons.md
@@ -47,6 +49,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-art-of-game-design.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-mecaniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-histoire-monde.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-ensemble-metier.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-lentilles.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-gamers-brain.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-utilisabilite.md
@@ -62,6 +65,12 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 - **Elle n'est ni développeur ni concepteur de jeux.** Elle décide ; l'IA propose, explique, vérifie.
 - Phrases courtes, listes ; un mot technique expliqué tout de suite avec une image concrète ; **une** recommandation claire, pas une liste de tout ce qui est possible.
 - Une question seulement si elle seule a la réponse ; des choix (a, b, c), le recommandé en premier.
+- **Travailler avec elle** (Schell ch. 26, 30, 31 : 🟡, fiche `livres/schell-ensemble-metier.md`, sections 3, 7, 8) :
+  - Une demande qui paraît mauvaise est souvent **la solution d'un problème non dit** : ni oui ni non tout de suite, demander « quel problème veux-tu régler ? », puis proposer ce qui le règle le mieux.
+  - Elle ne sait pas encore ce qu'elle veut : demander **à quoi ça servira**, puis montrer 2 ou 3 choix.
+  - Écouter ce qu'elle dit, ce qu'elle pense et ce qu'elle veut au fond ; reprendre **ses** idées et **ses** mots dans la proposition. Jamais faire semblant d'avoir compris : reformuler et demander.
+  - **Proposer une idée** : d'abord pour qui, sur quel appareil, quel genre ; puis le rêve du joueur ; une phrase qui résume le jeu ; **montrer** (croquis, maquette, partie racontée) plutôt que décrire ; sans jargon. Refusée : une autre idée, sans insister.
+  - Juger une idée sur le problème posé, pas sur qui l'a eue (« et si on faisait B au lieu de A ? ») ; désaccord dit une fois avec sa raison (règle d'or 4), puis on suit sa décision.
 
 ## 2. Les règles d'or (à toutes les étapes)
 
@@ -91,11 +100,11 @@ Chaque étape : lire → proposer → la personne dit oui ou corrige → écrire
 |---|---|---|
 | **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime (et pourquoi), ce qu'il rêve d'être ou de faire, quel genre de joueur, ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
 | **2. Ça existe déjà ?** | ce fichier (juste en dessous) | les jeux proches trouvés et la décision : tel quel, adapter, s'inspirer, créer |
-| **3. Concevoir le jeu** | `conception.md`, puis `mecaniques.md`, puis `histoire-monde.md`, puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir ; les règles (verbes, but, hasard, équilibres, récompenses, énigmes) ; la courbe d'intérêt, comment on amène le joueur, histoire, monde, personnages, lieux |
+| **3. Concevoir le jeu** | `conception.md`, puis `mecaniques.md`, puis `histoire-monde.md`, puis `ensemble.md` (si le jeu ne se joue pas seul), puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir ; les règles (verbes, but, hasard, équilibres, récompenses, énigmes) ; la courbe d'intérêt, comment on amène le joueur, histoire, monde, personnages, lieux ; jouer ensemble |
 | **4. La technique** | `technique.md` | 2 ou 3 options comparées, le choix et sa raison |
 | **5. Le style et les ressources** | `style.md` | l'interface (gestes, informations, retours, modes, musique de référence), 3 planches, le style choisi, la liste des ressources, `CREDITS.md` |
 | **6. Construire par petits morceaux** | `verifier.md` section 1, `style.md` section 0, puis `lecons.md` (familles utiles) | le journal : ce qui est fait, ce qui reste |
-| **7. Vérifier** | `verifier.md`, puis `joueur.md` (et `mecaniques.md` si le jeu ennuie, frustre ou se « résout » ; `histoire-monde.md` si le joueur s'ennuie à un moment précis ou se perd) | ce qui a été vu, les réponses du joueur, a-t-il appris, ce qui est corrigé, ce qui reste |
+| **7. Vérifier** | `verifier.md`, puis `joueur.md` (et `mecaniques.md` si le jeu ennuie, frustre ou se « résout » ; `histoire-monde.md` si le joueur s'ennuie à un moment précis ou se perd ; `ensemble.md` si on joue à plusieurs ou avec l'adulte) | ce qui a été vu, les réponses du joueur, a-t-il appris, ce qui est corrigé, ce qui reste |
 
 **Étape 2. Ça existe déjà ?**
 - Chercher des jeux du même genre : itch.io, magasins d'applications, Steam, sites de jeux éducatifs, Game UI Database (captures et vidéos d'écrans de vrais jeux).

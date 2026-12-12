@@ -2,7 +2,7 @@
 
 Source : *The Art of Game Design: A Book of Lenses*, 3e édition (« 10e anniversaire »), CRC Press, 2019 ; lu sur l'exemplaire de la personne, **pas dans ce dépôt** (livre payant). Tout est **dans mes mots**, avec la page du livre (pXX). Lu et résumé le 12 décembre 2026.
 Niveau de preuve : 🟡 (concepteur et enseignant reconnu, Carnegie Mellon ; un livre de métier, pas une étude ; Schell cite parfois des études, sans les détailler).
-Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapitres 10 à 14 (tête du joueur, motivation, mécaniques, équilibre, énigmes), en détail : `schell-mecaniques.md`. Chapitres 15 à 23 (interface, courbe d'intérêt, histoire, contrôle indirect, monde, personnages, espaces, présence, esthétique) : `schell-histoire-monde.md`.
+Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapitres 10 à 14 (tête du joueur, motivation, mécaniques, équilibre, énigmes), en détail : `schell-mecaniques.md`. Chapitres 15 à 23 (interface, courbe d'intérêt, histoire, contrôle indirect, monde, personnages, espaces, présence, esthétique) : `schell-histoire-monde.md`. Chapitres 24 à 35 (jouer ensemble, communauté, équipe, documents, essais, technique, client, présentation, argent, compléments du ch. 33, responsabilité) : `schell-ensemble-metier.md`.
 
 ## 1. L'idée du livre
 
@@ -29,7 +29,7 @@ Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapit
 **Étape 5 (style)** : l'interface, la présence et l'esthétique (p267-295, p411-435) : résumées dans `schell-histoire-monde.md` (sections 1, 8, 9).
 
 **Étape 7 (vérifier)**
-- **Essais avec des joueurs** (chapitre 28, p479-495) : savoir pourquoi on teste, qui, quand, où, ce qu'on cherche (ce qu'on sait chercher, et ce qu'on ne savait pas), comment on le recueille (lentille 103).
+- **Essais avec des joueurs** (chapitre 28, p479-495) : savoir pourquoi on teste, qui, quand, où, ce qu'on cherche (ce qu'on sait chercher, et ce qu'on ne savait pas), comment on le recueille (lentille 103). En détail : `schell-ensemble-metier.md`, section 5 (règles dans `verifier.md`, section 3 bis).
 - **6 questions après la partie** (dans cet ordre, une méthode de Shawn Patton reprise par Schell, p493) : le moment le plus agaçant ; le moment préféré ; ce qu'il voulait faire et ne pouvait pas ; ce qu'il changerait avec une baguette magique ; ce qu'il était en train de faire ; comment il raconterait le jeu à ses proches.
 
 ## 3. Jeux qui transforment (chapitre 33 : le plus utile pour un jeu éducatif)
@@ -44,6 +44,7 @@ Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapit
   5. **Vérifier le changement**, du plus faible au plus solide : « on dirait que ça marche » ; quelques anecdotes ; l'avis d'un expert ; des tests pendant ou après le jeu ; une étude scientifique. Décider d'avance du niveau voulu.
   6. **Le bon lieu** : en classe, seul ou à plusieurs, temps limité ou non, quelqu'un pour aider ou non.
   7. Accepter les réalités (qui paiera, comment le jeu arrivera aux joueurs).
+- Compléments (reprendre confiance, la pyramide de Miller, laisser casser le système, l'adulte qui montre les écarts, *Toontown*) : `schell-ensemble-metier.md`, section 10.
 - **Les risques** (p561-565) : la violence ; et l'excès de jeu. Pour Schell, c'est au concepteur de **faire tenir le jeu dans une vie équilibrée** (p564). Lentille 110 : comment le jeu peut-il changer le joueur en mieux, **et en pire** ?
 
 ## 4. Prudence pour un enfant ou un joueur fragile (choix de la boîte, pas de Schell)

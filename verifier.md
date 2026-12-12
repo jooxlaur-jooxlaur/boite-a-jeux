@@ -51,6 +51,16 @@ Règles de Celia Hodent (🟡, pratique de métier ; fiche `livres/hodent-method
 - Le compte rendu : chaque problème, **sa cause** (quel pilier), une piste, sa gravité (bloquant, gênant, détail) ; et **ce qui marche**, à ne pas casser.
 - Un résultat sur 3 joueurs est un **indice**, pas une preuve : le dire comme ça dans `jeu.md`.
 
+Ce qu'ajoute Jesse Schell (🟡, ch. 28 ; fiche `livres/schell-ensemble-metier.md`, section 5) :
+- **Tester tôt et souvent** : dès le papier ou l'écran gris (on critique plus franchement un jeu laid), au moins une fois par semaine pendant la construction.
+- **Qui** : les proches veulent faire plaisir ; un joueur neuf voit ce qu'on ne voit plus, mais seulement des joueurs neufs = un jeu qui plaît la 1re fois et lasse ensuite : faire rejouer aussi quelqu'un qui le connaît.
+- **Où** : chez le joueur, sur son appareil, dans ses vraies conditions (la classe, le soir).
+- **Ce qu'on dit avant** : l'écrire, le même pour chaque joueur ; à force de l'améliorer, il devient l'aide du début du jeu.
+- **Avoir des attentes écrites** (« il trouvera le bouton en 10 s ») pour **remarquer les surprises**, puis creuser chacune.
+- **Regarder son visage**, pas l'écran.
+- **La personne teste souvent son propre jeu** (Hodent préfère que le créateur ne soit pas face au joueur ; Schell l'accepte s'il reste neutre) : elle reste neutre, ou un autre adulte fait passer le test.
+- Questions : seul à seul ; **lui donner la permission de critiquer** (« ça m'aide beaucoup si tu me dis ce qui ne va pas ») ; demander pendant le jeu plutôt que de tester sa mémoire après ; **ne pas lui demander la solution** (« plus dur, ce serait mieux ? ») mais ce qu'il a vécu (« il y a eu des moments ennuyeux ? ») ; demander **les 3** moments les moins aimés. Un questionnaire : peu de questions, des images, 5 cases avec un mot chacune plutôt qu'une note de 1 à 10.
+
 **Jeu éducatif : a-t-il appris ?** Du plus faible au plus solide (Schell) : « on dirait que ça marche », quelques anecdotes, l'avis d'un expert (l'enseignant), un petit test avant / après, une étude. Écrire dans `jeu.md` le niveau atteint, sans l'enjoliver. Vérifier aussi **hors du jeu** (la même sorte de question sur papier, un autre jour) : ce qu'on apprend dans un jeu ne passe pas tout seul ailleurs (`joueur.md`, section 3, transfert).
 
 ## 4. La sortie de l'étape 7

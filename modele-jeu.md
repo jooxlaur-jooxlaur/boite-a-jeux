@@ -1,12 +1,14 @@
 # Fiche du jeu : modèle
 
-Copier ce modèle dans le dossier du jeu, sous le nom `jeu.md`. Une partie par étape (`SKILL.md`, section 3). Une partie vide = l'étape n'est pas faite. Chaque choix a sa raison.
+Copier ce modèle dans le dossier du jeu, sous le nom `jeu.md`. Une partie par étape (`SKILL.md`, section 3). Une partie vide = l'étape n'est pas faite. Chaque choix a sa raison. C'est la **mémoire** du projet (on oublie ses décisions et leurs raisons) et ce qu'on montre à la personne ; il contient des hypothèses, pas un plan figé : le jeu changera, la fiche suit (Schell ch. 27, `livres/schell-ensemble-metier.md` section 4).
 
 Pas de prénom de joueur, pas de photo, pas de copie d'élève : des descriptions (« un élève de 12 ans, dyslexique »).
 
 ```
 # <Nom du jeu>
 Mis à jour le : <date> · Étape en cours : <1 à 7>
+Le jeu en une phrase (pour qui, sur quoi, quel genre, quel rêve) :
+Questions encore ouvertes (chacune, une fois tranchée, devient une décision + sa raison) :
 
 ## 1. Le joueur et le besoin            (lu : joueur.md)
 - Qui joue, qui choisit (élève, adulte, parent) :
@@ -26,7 +28,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Décision : tel quel / adapter / s'inspirer / créer, parce que …
 - Accord :
 
-## 3. La conception                      (lu : conception.md, mecaniques.md, histoire-monde.md, joueur.md « Vérifier une idée »)
+## 3. La conception                      (lu : conception.md, mecaniques.md, histoire-monde.md, ensemble.md si on joue ensemble, joueur.md « Vérifier une idée »)
 - Tableau de bord : 1. ce que le jeu doit changer (classé) · 2. les joueurs (moteurs, ce qui les retient) · 3. actions désirées par phase · 4. retours · 5. récompenses
 - Idées gardées (force × facilité) :
 - Boucle courte (le geste répété) :
@@ -36,6 +38,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Difficulté et échec : ce qui se passe quand il échoue
 - Les règles (mecaniques.md) : verbes · le but en une ligne · compétences demandées · espace, temps (chrono ?), ce qui est caché · comment il apprend les règles · place du hasard · les 12 équilibres (une ligne chacun) · récompenses et échecs · économie (s'il y en a une) · énigmes et leurs indices
 - Le parcours (histoire-monde.md) : la courbe d'intérêt d'une séance (moments forts, creux) · ce qu'on veut qu'il fasse et comment on l'y amène sans forcer · histoire oui / non (si oui : rêve → actions → économie → monde → histoire) · le souhait que réalise le monde · personnages (fonction, 3 traits) · forme de l'espace et repères
+- Jouer ensemble (ensemble.md, si le jeu ne se joue pas seul) : la raison · le rôle de l'adulte · ce que chacun fait que l'autre ne fait pas · la nuisance évitée · ce qui est refusé et pourquoi
 - Si éducatif : l'apprentissage visé (un seul, écrit précisément) · plan d'apprentissage (une ligne par chose à apprendre : priorité, difficulté, pourquoi pour lui, comment) · où est la notion dans le geste du jeu · comment on saura qu'il a appris (niveau de preuve visé, `verifier.md` section 3)
 - Prototype moche joué ? par qui, ce qui a changé :
 - Les grilles passées et ce qu'elles ont trouvé :
@@ -57,7 +60,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Fait :
 - Reste :
 
-## 7. Vérification                       (lu : verifier.md, joueur.md ; mecaniques.md, histoire-monde.md si besoin)
+## 7. Vérification                       (lu : verifier.md, joueur.md ; mecaniques.md, histoire-monde.md, ensemble.md si besoin)
 - Couches passées (1 à 6) et ce qu'elles ont trouvé :
 - Réponses du joueur aux 6 questions après la partie :
 - Courbe d'intérêt dessinée par le joueur (ou l'adulte) comparée à celle voulue :

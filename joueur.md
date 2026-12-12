@@ -71,5 +71,6 @@ Pour chaque idée de jeu, et sur le jeu construit :
 5. Joueur fragile : les 2 règles de la section 2 tiennent-elles **à chaque écran** ?
 6. Ce qu'il doit retenir reste-t-il **à l'écran** ? Une consigne à la fois ?
 7. Besoins particuliers : la partie « cognitif » des Game Accessibility Guidelines (`verifier.md`, couche 1) est-elle passée ?
+8. **Ce jeu aide-t-il ce joueur, et comment ? Peut-il lui nuire** (temps pris sur autre chose, stress, comparaison, inconnus) ? Ce que les joueurs aiment, c'est sentir qu'on se soucie de ce qu'ils deviennent ; un jeu « bon pour lui » qu'il n'aime pas ne l'aide pas (Schell, lentilles 110 et 111, p565-572 ; fiche `livres/schell-ensemble-metier.md` section 11).
 
 Une réponse « je ne sais pas » = un essai avec un joueur (`verifier.md`, couches 4 et 5), pas une supposition.

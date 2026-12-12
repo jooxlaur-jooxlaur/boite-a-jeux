@@ -4,7 +4,7 @@ Source : *The Art of Game Design: A Book of Lenses*, 3e édition (« 10e anniver
 
 **Une lentille** = un point de vue sur son jeu, sous forme de quelques questions à se poser. On n'en prend **pas toutes** : à chaque étape, 3 à 5 lentilles de la colonne « Étape », choisies d'après ce qui coince (comme les techniques de Yu-kai Chou).
 
-**Étape** = l'étape de la boîte où elle sert (`SKILL.md`, section 3) : 1 joueur, 3 concevoir, 4 technique, 5 style, 6 construire, 7 vérifier ; « — » = équipe, client, argent (rarement utile ici).
+**Étape** = l'étape de la boîte où elle sert (`SKILL.md`, section 3) : 1 joueur, 3 concevoir, 4 technique, 5 style, 6 construire, 7 vérifier ; « — » = l'argent, ou le concepteur face à lui-même (rarement utile ici) ; équipe, client, présentation : à toutes les étapes, en travaillant avec la personne (`SKILL.md` section 1 ; fiche `schell-ensemble-metier.md`).
 **Fragile** (choix de la boîte, pas de Schell ; même colonne que le catalogue de Yu-kai Chou) : ⚠️ = à manier doucement avec un enfant ou un joueur fragile (fiche, section 4).
 
 | # | Lentille | La question, en bref | Étape | Fragile | Page |
@@ -112,14 +112,14 @@ Source : *The Art of Game Design: A Book of Lenses*, 3e édition (« 10e anniver
 | 98 | Communauté | Pourquoi les joueurs ont-ils besoin les uns des autres ? | 3 | | 454 |
 | 99 | Nuire aux autres | Quelles parties du jeu permettent d'embêter les autres, comment le rendre sans intérêt ? | 3, 7 | | 456 |
 | 100 | Amour du projet | L'équipe aime-t-elle le projet ? | — | | 463 |
-| 101 | Équipe | La bonne équipe, qui se parle clairement et se fait confiance ? | — | | 469 |
-| 102 | Documents | Que faut-il garder en mémoire, et transmettre, pendant la fabrication ? | 6 | | 478 |
+| 101 | Équipe | La bonne équipe, qui se parle clairement et se fait confiance ? | toutes | | 469 |
+| 102 | Documents | Que faut-il garder en mémoire, et transmettre, pendant la fabrication ? | 3, 6 | | 478 |
 | 103 | Essai avec des joueurs | Pourquoi, avec qui, quand, où, que regarder, comment recueillir l'information ? | 7 | | 494 |
 | 104 | Technologie | Cette technique sert-elle le cœur du jeu, ou seulement le décor ? | 4 | | 507 |
 | 105 | Boule de cristal | Que deviendra cette technique dans 2, 4, 10 ans ? | 4 | | 508 |
 | 106 | Utopie | Le jeu rend-il le monde un peu meilleur ? | — | | 510 |
-| 107 | Client | Que dit vouloir le commanditaire, que croit-il vouloir, que veut-il vraiment ? | 1 | | 519 |
-| 108 | Présentation | Pourquoi présenter ce jeu à cette personne, et qu'y gagne-t-elle ? | — | | 532 |
+| 107 | Client | Que dit vouloir le commanditaire, que croit-il vouloir, que veut-il vraiment ? | 1, 3 | | 519 |
+| 108 | Présentation | Pourquoi présenter ce jeu à cette personne, et qu'y gagne-t-elle ? | 2, 3 | | 532 |
 | 109 | Profit | Combien coûte et rapporte le jeu ? | — | | 546 |
 | 110 | Transformation | Comment le jeu peut-il changer le joueur en mieux, et en pire ? | 1, 7 | | 565 |
 | 111 | Responsabilité | Le jeu aide-t-il les gens ? Comment ? | 7 | | 572 |

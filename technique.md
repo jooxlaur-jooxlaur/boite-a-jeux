@@ -13,6 +13,11 @@ Proposer **2 ou 3 options**, comparées sur :
 - prix ;
 - ce qu'on peut changer plus tard.
 
+Avant de choisir (Schell ch. 29 : 🟡, fiche `livres/schell-ensemble-metier.md` section 6) :
+- **Au cœur du jeu ou au décor ?** Une technique qui rend possible le geste du jeu (le toucher, la voix, l'appareil photo, le hors ligne) passe avant celle qui ne fait qu'embellir. Se demander : « comment cette technique peut-elle porter le jeu ? »
+- **Faire pour le toucher** sur tablette et téléphone, pas une manette imitée (boutons fléchés à l'écran) : les jeux qui imitaient une manette ont déçu, ceux faits pour le doigt ont réussi.
+- **Ne pas miser sur une technique qu'on n'a pas vue marcher** (sur les appareils du joueur) : la nouveauté à la mode déçoit souvent avant de trouver son usage.
+
 ## 2. Familles connues (une liste de départ)
 
 À chaque jeu, vérifier pour l'outil choisi : sa version, sa licence, s'il est encore entretenu.
