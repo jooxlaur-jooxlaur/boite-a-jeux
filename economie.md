@@ -1,6 +1,6 @@
 # Ce que le joueur gagne : points, niveaux, monnaie, objets
 
-Lu à l'étape 3, **après** `mecaniques.md`, **si le jeu a des points, des niveaux, une monnaie ou des objets à gagner** ; relu à l'étape 7 si le joueur gagne trop vite, trop lentement, ou si ce qu'il gagne ne lui sert à rien. Vérifié le 12 décembre 2026.
+Lu à l'étape 3, **après** `mecaniques.md`, **si le jeu a des points, des niveaux, une monnaie ou des objets à gagner** (étoiles, pièces, expérience, badges, cartes, décorations… : tout ce qui se compte ou se collectionne) ; relu à l'étape 7 si le joueur gagne trop vite, trop lentement, ou si ce qu'il gagne ne lui sert à rien. Vérifié le 12 décembre 2026.
 Source : Yu-kai Chou (⚪ / 🟡, fiche `livres/yukai-chou-economie-cas.md`, leçons « L… ») ; Schell pour la boucle gagner / dépenser (`mecaniques.md` section 5). Les règles marquées « boîte » sont des choix de la boîte pour un enfant ou un joueur fragile. Les nombres donnés sont des points de départ, à vérifier en faisant jouer.
 
 ## 1. D'abord : en faut-il ?
@@ -20,7 +20,7 @@ Source : Yu-kai Chou (⚪ / 🟡, fiche `livres/yukai-chou-economie-cas.md`, le�
 1. Combien de temps dure le parcours (une séance ? 6 semaines ? une année) → combien de niveaux.
 2. Combien de points rapporte chaque action désirée → combien par séance pour un joueur.
 3. Chaque niveau un peu plus long que le précédent (point de départ : + 60 % pour une dizaine de niveaux, + 20 % pour une soixantaine).
-4. **Tester sur 2 joueurs imaginaires** : celui qui joue normalement, celui qui joue énormément. Ni l'un ni l'autre n'atteint le dernier niveau ; le premier progresse quand même à chaque séance.
+4. **Tester sur 2 joueurs imaginaires** : celui qui joue normalement, celui qui joue énormément. Le premier progresse à chaque séance. Jeu **sans fin prévue** (on y revient pendant des mois) : ni l'un ni l'autre n'atteint le dernier niveau (Yu-kai). Jeu **avec une fin** (une notion à apprendre, 6 séances) : **boîte**, le joueur normal atteint la fin à la date prévue ; le grand joueur y arrive plus tôt et trouve ensuite de quoi créer ou se défier (fin de jeu, `conception.md` section 2). Jamais un dernier niveau hors d'atteinte montré comme un échec.
 5. **Les 2 ou 3 premiers niveaux tombent en quelques minutes**, chacun fêté.
 6. Chaque niveau ouvre quelque chose (un outil, un lieu, un choix), pas seulement un chiffre (palier qui débloque : `livres/yukai-chou-octalysis.md` section 5).
 - Écrire ces nombres dans le **tableau de réglages** du code (un seul endroit, `mecaniques.md` section 4).
@@ -47,10 +47,9 @@ Dessiner sur une page toutes les ressources, activités, récompenses, reliées 
 - les **flèches qui renforcent** (gagner aide à rejouer mieux) : il en faut sur l'action principale ;
 - ce qui pousserait à **répéter sans réfléchir** ou à tricher.
 
-## 7. Jeu en classe ou en groupe (L80, L58)
+## 7. Jeu en classe ou en groupe
 
-- Plutôt que de récompenser chaque bonne réponse par un cadeau : **chaque bonne participation donne un essai** à un petit jeu d'adresse final (plus d'essais, mais il faut encore réussir son coup), un essai pour tous d'abord ; voir `ensemble.md`.
-- Une course entre équipes : seulement pour un effort court, avec une fin, et si la qualité ne baisse pas.
+Récompenser la participation par un **essai** plutôt qu'un cadeau, et quand une course entre équipes convient : `ensemble.md` section 5 (L80, L58).
 
 ## 8. La sortie
 

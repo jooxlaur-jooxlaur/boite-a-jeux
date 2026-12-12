@@ -21,7 +21,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | `conception.md` | le jeu lui-même : boucles, phases, choix, difficulté, ennui ; le carrefour de l'étape 3 | 3 |
 | `mecaniques.md` | les règles : verbes, but, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes | 3 (après `conception.md`), relu en 7 |
 | `economie.md` | ce que le joueur gagne : points, niveaux, monnaie, objets | 3 (après `mecaniques.md`, si le jeu en a), relu en 7 |
-| `histoire-monde.md` | le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux | 3 (après `mecaniques.md`), relu en 7 |
+| `histoire-monde.md` | le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux | 3 (après `mecaniques.md`, et `economie.md` s'il est lu), relu en 7 |
 | `ensemble.md` | jouer ensemble : l'adulte à côté, à plusieurs, en groupe, sécurité | 3 (après `histoire-monde.md`, si le jeu ne se joue pas seul), relu en 7 |
 | `technique.md` | moteurs de jeu (logiciels), outils, hors ligne | 4 |
 | `style.md` | l'interface (gestes, informations, retours, modes), le style visuel, images, sons, mouvements | 5 (section 0 relue en 6) |

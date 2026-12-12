@@ -3,7 +3,7 @@
 - **Source** : les vidéos de Yu-kai Chou (Octalysis Prime, cours Udemy), lues à travers les notes de la personne (export du 28/11/2026). Les notes et les vidéos **ne sont pas** dans ce dépôt (cours payant) ; ici, seulement des idées dites avec d'autres mots. « L84 » = la leçon 84 des notes.
 - **Niveau de preuve** : ⚪ / 🟡 (méthode de praticien, `grilles.md`). Les chiffres de réglage (60 %, 300 points par jour…) sont des **points de départ** de Yu-kai, pas des résultats d'étude : on les vérifie en faisant jouer.
 - **Ce que cette fiche ajoute** : comment calculer et équilibrer ce que le joueur gagne et dépense ; les études de cas du cours, gardées pour ce qu'elles apprennent sur un jeu. La technique en une ligne reste dans le catalogue `yukai-chou-techniques.md` (n° 1, 75, 85, 101, 31, 112, 113, objets virtuels) ; les moteurs dans `yukai-chou-moteurs.md`.
-- **Où c'est rangé** : `economie.md` (fichier d'étape, lu à l'étape 3 si le jeu a des points, des niveaux, une monnaie ou des objets à gagner) ; `mecaniques.md` section 5 (y renvoie) ; `conception.md` sections 0 et 2 (études de cas : buts classés, rythme visé, prise en main) ; `ensemble.md` section 5 (l'essai plutôt que le cadeau, en classe).
+- **Où c'est rangé** : `economie.md` (fichier d'étape, lu à l'étape 3 si le jeu a des points, des niveaux, une monnaie ou des objets à gagner) ; `mecaniques.md` section 5 (y renvoie) ; `conception.md` sections 0 et 2 (études de cas : buts classés, rythme visé, prise en main) ; `ensemble.md` section 5 (l'essai plutôt que le cadeau, la course entre équipes).
 - Les parts « argent réel », revente, investisseurs ne sont pas gardées (section 9). Fiche faite le 12 décembre 2026.
 
 ## 1. Faut-il des points ou une monnaie ? (L7, L50, L51)
@@ -75,13 +75,13 @@
   - dessiner l'écran **comme le débutant le voit** (vide), pas rempli ;
   - **montrer qu'il y a une suite** (une case grisée, une barre pas encore remplie) ;
   - une progression **non linéaire** (choisir l'ordre, des pouvoirs qui se combinent) donne de la stratégie ;
-  - une série de jours est risquée : si on en met une, une façon de la récupérer, des pauses, une fin possible ;
+  - une série de jours est risquée : si on en met une, une façon de la récupérer, des pauses, une fin possible (boîte : jamais une série punie, `yukai-chou-moteurs.md` section 8) ;
   - viser un **rythme** (une fois par semaine, 2 fois par semaine, chaque jour) : on ne conçoit pas pareil.
 
 ## 8. Ce que la boîte en garde pour un joueur fragile ou un enfant (boîte)
 
 - **Pas de monnaie si le jeu peut s'en passer** ; des points de statut qui ne baissent jamais ; points gagnés en **faisant bien** (la notion), pas en répétant.
-- Niveaux calculés et testés avec 2 joueurs (normal, beaucoup) ; les premiers vite ; jamais de dernier niveau « impossible » affiché comme un échec.
+- Niveaux calculés et testés avec 2 joueurs (normal, beaucoup) ; les premiers vite. Jeu avec une fin (une notion, quelques séances) : le joueur normal atteint la fin à la date prévue (la règle « personne ne finit » de Yu-kai vaut pour un jeu sans fin) ; jamais un dernier niveau hors d'atteinte montré comme un échec.
 - Pas de classement unique ; si on compare, des ligues ou se battre contre soi (`yukai-chou-octalysis.md` section 6).
 - Pas de coffre au hasard comme base ; si une surprise, gagnée en jouant, et les doublons servent.
 - Aucun argent réel, aucun échange avec des inconnus.
