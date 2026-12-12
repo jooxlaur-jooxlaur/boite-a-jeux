@@ -2,7 +2,7 @@
 
 Source : *The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design*, 2e édition, CRC Press, 2026 (DOI 10.1201/9781003199519) ; lu sur l'exemplaire de la personne, **pas dans ce dépôt** (livre payant). Tout est **dans mes mots**, avec la page du livre (pXX). Lu et résumé le 12 décembre 2026.
 Niveau de preuve : 🟡 (docteure en psychologie cognitive, a dirigé l'UX chez Epic Games pour Fortnite ; elle cite beaucoup d'études, nommées ; ce qu'elle tire de son métier est 🟡, les études classiques qu'elle cite sont 🟢 quand elle le dit sans réserve). Elle signale elle-même ce qui est débattu : je le garde.
-Les 4 fiches Hodent : **celle-ci** (le cerveau, ch. 1-9) · `hodent-utilisabilite.md` (ch. 10-11, 13) · `hodent-engagement.md` (ch. 12) · `hodent-methodes-ethique.md` (ch. 14-19 et son 2e livre, *What UX Is Really About*).
+Les 6 fiches Hodent : **celle-ci** (le cerveau, ch. 1-9) · `hodent-utilisabilite.md` (ch. 10-11, 13) · `hodent-engagement.md` (ch. 12) · `hodent-methodes-ethique.md` (ch. 14-17 : tester, chiffres, éthique) · `hodent-apprendre-ia.md` (ch. 18-19 : apprendre, IA, réalité virtuelle) · `hodent-what-ux.md` (son 2e livre, *What UX Is Really About*).
 
 ## 1. L'idée du livre (p1-19)
 

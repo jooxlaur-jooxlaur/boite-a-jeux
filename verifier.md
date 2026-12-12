@@ -16,11 +16,11 @@ Aucune couche ne voit tout ; empilées, elles laissent passer très peu. L'IA fa
 
 | Couche | Ce qu'elle attrape | Comment |
 |---|---|---|
-| 1. Listes d'experts | erreurs connues sur des milliers de jeux | accessibilité : Game Accessibility Guidelines (dont la partie « cognitif »), guides Xbox ; ergonomie : 10 règles de Nielsen ; plaisir et ennui : GameFlow, PLAY (`conception.md`, section 3) ; le joueur : `joueur.md`, section 4 |
+| 1. Listes d'experts | erreurs connues sur des milliers de jeux | accessibilité : Game Accessibility Guidelines (dont la partie « cognitif »), guides Xbox ; ergonomie : 10 règles de Nielsen et les 7 piliers de Hodent (`livres/hodent-utilisabilite.md`, section 2 : dont **chaque état de chaque élément** se distingue) ; pièges : aucun de la liste de `livres/hodent-methodes-ethique.md`, section 4 ; plaisir et ennui : GameFlow, PLAY (`conception.md`, section 3) ; le joueur : `joueur.md`, section 4 |
 | 2. Tests automatiques | textes coupés ou qui se chevauchent, boutons trop petits, écran qui déborde, hors ligne | l'IA écrit et lance les tests : captures à plusieurs tailles d'écran (petit téléphone, tablette debout et couchée, PC), gestes au doigt simulés |
 | 3. Regard à froid | ce que le créateur ne voit plus | une 2e IA relit sans connaître le projet |
 | 4. Vrais appareils | ce que les tests sur ordinateur ne voient pas (Safari sur iPhone et iPad, vieille tablette, doigt réel) | la personne ouvre le jeu sur les appareils du joueur |
-| 5. Test humain de 2 minutes | ennui, confusion, envie | grille « Envie » (ci-dessous), puis les 6 questions après la partie (section 3) |
+| 5. Test humain de 2 minutes | ennui, confusion, envie | grille « Envie » (ci-dessous), puis les 6 questions après la partie (section 3) ; comment faire passer le test : section 3 bis |
 | 6. Carnet des leçons | les erreurs déjà faites dans ces projets | `lecons.md` ; toute erreur nouvelle y est ajoutée (`ajouter.md`) |
 
 **Les tests passent ≠ le jeu est bon** : regarder les captures, et les décrire par écrit.
@@ -36,7 +36,20 @@ Grille maison (⚪, `grilles.md`). La personne, en 2 minutes de jeu :
 
 **Après la partie, au joueur, dans cet ordre** (Shawn Patton, repris par Schell : 🟡, fiche `livres/schell-art-of-game-design.md`) : le moment le plus agaçant ? le moment préféré ? ce que tu voulais faire et ne pouvais pas ? avec une baguette magique, tu changerais quoi ? tu faisais quoi ? comment tu raconterais ce jeu à tes proches ?
 
-**Jeu éducatif : a-t-il appris ?** Du plus faible au plus solide (Schell) : « on dirait que ça marche », quelques anecdotes, l'avis d'un expert (l'enseignant), un petit test avant / après, une étude. Écrire dans `jeu.md` le niveau atteint, sans l'enjoliver.
+## 3 bis. Faire passer un test à un joueur
+
+Règles de Celia Hodent (🟡, pratique de métier ; fiche `livres/hodent-methodes-ethique.md`, section 1) :
+- Avant : écrire **la question** du test (« trouve-t-il seul comment construire ? »). Un joueur qui **ne connaît pas** le jeu ; si possible pas un proche (il se force pour faire plaisir).
+- Lui dire : **« C'est le jeu qu'on teste, pas toi. Tout ce qui te gêne nous aide. »** Sinon il cache ce qu'il ne comprend pas.
+- Pendant : ne pas aider, ne pas réagir (ni rire, ni soupir, ni « bravo »). Lui demander de **dire à voix haute** ce qu'il pense ; s'il se tait : « qu'en penses-tu ? » ; s'il demande, redire ses derniers mots plutôt que répondre.
+- **Noter ce qu'on voit, pas ce qu'on devine** : « reste 20 secondes sur le menu », pas « le menu est trop dur ».
+- Grille d'observation du flow (Tordet et al., 2021, 🟡) : concentration de 0 à 4 (il parle au jeu), plaisir de 0 à 3 (« oui ! »), frustration de 0 à 3 (« non ! »). Validée sur des adultes (50 joueurs) ; avec un enfant, un repère, pas une mesure.
+- Après : des **questions précises**, jamais « c'était clair ? » (presque tous disent oui) : « à quoi sert ce bouton ? », « quel est ton but maintenant ? » ; jamais « tu l'achèterais ? » (on prévoit mal ce qu'on fera).
+- Peu de joueurs : **corriger après chaque joueur**, le suivant teste la version corrigée (méthode RITE, Medlock et al., 2002).
+- Le compte rendu : chaque problème, **sa cause** (quel pilier), une piste, sa gravité (bloquant, gênant, détail) ; et **ce qui marche**, à ne pas casser.
+- Un résultat sur 3 joueurs est un **indice**, pas une preuve : le dire comme ça dans `jeu.md`.
+
+**Jeu éducatif : a-t-il appris ?** Du plus faible au plus solide (Schell) : « on dirait que ça marche », quelques anecdotes, l'avis d'un expert (l'enseignant), un petit test avant / après, une étude. Écrire dans `jeu.md` le niveau atteint, sans l'enjoliver. Vérifier aussi **hors du jeu** (la même sorte de question sur papier, un autre jour) : ce qu'on apprend dans un jeu ne passe pas tout seul ailleurs (`joueur.md`, section 3, transfert).
 
 ## 4. La sortie de l'étape 7
 

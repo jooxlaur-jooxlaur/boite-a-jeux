@@ -23,7 +23,9 @@ Exemple rempli (un jeu de maths pour un élève de 5e ; métriques classées, jo
 - **Les vrais choix** : plusieurs façons justes, chacune avec son intérêt. Un seul bon choix déguisé n'est pas un choix.
 - **La difficulté et l'échec** : juste au-dessus du niveau du joueur ; l'échec possible pour de vrai ; après un échec, le joueur voit ce qui manque et sait quoi essayer.
 - **Si le jeu est éducatif** : la notion est **le geste du jeu**, pas une question qui coupe le jeu (« le brocoli trempé dans le chocolat », Bruckman, 1999) ; on ne peut pas réussir sans la comprendre (ni au hasard, ni à l'œil, ni en recopiant). C'est prouvé (🟢, `joueur.md` section 3) ; mélanger les sortes d'exercices aussi.
-- **Ce qui fait revenir** : une raison d'ouvrir le jeu demain.
+- **Où le faire peiner, où non** (Hodent, 🟡) : l'effort va au défi voulu (la notion) ; tout le reste (menus, commandes, trouver son chemin) ne doit rien coûter (`livres/hodent-gamers-brain.md`, section 1).
+- **Le plan d'apprentissage** (Hodent, 🟡 ; tableau complet : `livres/hodent-utilisabilite.md`, section 4) : une ligne par chose à apprendre, avec sa priorité (0 = sans elle on ne joue pas), sa difficulté, **pourquoi le joueur voudrait l'apprendre** (de son point de vue) et comment. Important et difficile → en faisant ; jamais 2 choses difficiles à la suite ; montrer **la serrure avant la clé** (le besoin avant l'outil).
+- **Ce qui fait revenir** : une raison d'ouvrir le jeu demain, **jamais une punition s'il ne vient pas** (pièges à refuser : `livres/hodent-methodes-ethique.md`, section 4).
 
 Pour décrire tout ça : MDA (les règles → ce qui se passe en jeu → ce qu'on ressent), ou DDE, sa version améliorée. On part du **ressenti** voulu (étape 1), puis on cherche les règles qui le donnent.
 
@@ -48,7 +50,8 @@ Aucune liste n'est complète. À cette étape (pour concevoir) et à l'étape 7 
 - **GameFlow** (8 éléments : concentration, défi, compétences, contrôle, buts clairs, retour, immersion, les autres) ;
 - **PLAY** (jouabilité : jeu, histoire, mécanique, utilisation) ;
 - les **« lentilles » de Jesse Schell** (116 points de vue, chacun quelques questions : catalogue `livres/schell-lentilles.md`, colonne « Étape » = 3 ou 7) ;
-- l'**autodétermination** (`joueur.md`).
+- l'**autodétermination** (`joueur.md`) ;
+- les **3 piliers de l'envie** de Celia Hodent : motivation, émotion, flow (`livres/hodent-engagement.md` ; courbe en dents de scie, ce qui casse le flow).
 
 **Chercher plus loin en ligne est permis**, à 2 conditions : chaque idée reçoit son niveau de preuve ; un article « 10 raisons pour lesquelles ton jeu ennuie », sans étude ni pratique reconnue derrière, = ⚪.
 
@@ -66,5 +69,5 @@ Aucune liste n'est complète. À cette étape (pour concevoir) et à l'étape 7 
 Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis, puis :
 1. Relire la section « Vérifier une idée » de `joueur.md` sur cette conception.
 2. Raconter à la personne **une partie de 2 minutes**, vue par le joueur (ce qu'il voit, touche, ressent), pas une liste de fonctions.
-3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée ; même conseil chez Schell : la règle de la boucle et ses conseils pour les prototypes, fiche section 2 : 🟡). Chaque prototype répond à **une question**, écrite avant.
+3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée ; même conseil chez Schell : la règle de la boucle et ses conseils pour les prototypes, fiche section 2 : 🟡). Chaque prototype répond à **une question**, écrite avant. Pas trop beau trop tôt : on s'y attache et on n'ose plus tout changer (Hodent, `livres/hodent-what-ux.md`, section 4).
 4. Elle dit oui ou corrige. Ensuite seulement : la technique.

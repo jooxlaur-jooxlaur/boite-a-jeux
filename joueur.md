@@ -5,6 +5,7 @@ Lu à l'étape 1 (comprendre le joueur), relu à l'étape 3 (section « Vérifie
 ## 1. Les questions de l'étape 1
 
 En mots simples, à la personne :
+- **Qui joue, qui choisit** : souvent l'élève joue et l'adulte (ou le parent) choisit ; leurs besoins diffèrent (Hodent, `livres/hodent-what-ux.md` section 1).
 - **Pour qui** : âge, ce qu'il aime (jeux, sports, séries), ses besoins (dys, TDAH, malvoyance…), **ce qui le fait décrocher**.
 - **Joueur fragile ?** (peur d'échouer, élève en difficulté, a déjà lâché après un échec) → section 2.
 - **Où et comment** : appareils, doigt / souris / clavier, seul ou à plusieurs, maison ou classe, combien de minutes.
@@ -27,7 +28,16 @@ En mots simples, à la personne :
 - 🟢 **Une récompense matérielle attendue** (cadeau, argent, bonbon), donnée pour avoir participé, fini ou réussi, **baisse l'envie de recommencer pour le plaisir** une fois la récompense partie : méta-analyse de 128 études (Deci, Koestner et Ryan, 1999). Débattue (Cameron et Pierce disaient l'inverse en 1994). Les compliments, eux, peuvent l'augmenter, s'ils ne servent pas à contrôler (mêmes auteurs, 2001).
   - ⚪ Appliquer ce résultat aux points et badges d'un jeu est une extrapolation (ce ne sont pas des cadeaux). Prudence quand même : le retour dit **ce que le joueur sait faire**, il ne le paie pas pour avoir joué.
   - Yu-kai Chou, praticien (⚪ / 🟡), en tire un conseil : attirer avec une récompense, puis basculer vite vers ce qui plaît en soi (créer, les autres, la surprise) (fiche `livres/yukai-chou-octalysis.md`, section 2).
-- Joueur fragile ou enfant (choix de la boîte) : la peur de perdre, la rareté, l'imprévu ne sont jamais la fondation du jeu, seulement un assaisonnement léger (un peu de suspense) ; rien qui ressemble à un jeu d'argent ; rien qui punit l'absence (fiche, section 6 ; colonne « Fragile » de `livres/yukai-chou-techniques.md`).
+- Joueur fragile ou enfant (choix de la boîte) : la peur de perdre, la rareté, l'imprévu ne sont jamais la fondation du jeu, seulement un assaisonnement léger (un peu de suspense) ; rien qui ressemble à un jeu d'argent ; rien qui punit l'absence (fiche, section 6 ; colonne « Fragile » de `livres/yukai-chou-techniques.md`). La liste complète des pièges à refuser, avec leurs raisons : `livres/hodent-methodes-ethique.md`, section 4.
+- 🟡 **Points et badges seuls** (« gamification ») : ils changent le comportement tant qu'ils sont là, rien ne reste quand on les retire (Hodent, `livres/hodent-apprendre-ia.md` section 1). Une récompense **renseigne sur le progrès** et ouvre la suite (`livres/hodent-engagement.md`, section 1).
+
+**Attention et mémoire** (Celia Hodent, 🟡 ; fiche `livres/hodent-gamers-brain.md`, sections 4 et 5)
+- 🟡 **La mémoire de travail est petite** : 3 à 4 éléments chez l'adulte, moins chez l'enfant, moins encore sous stress (p40). Dans le jeu : une consigne à la fois ; ce qu'il n'a pas à retenir **reste à l'écran** (les touches, le but, ce qu'il a déjà trouvé).
+- 🟢 **Affiché ne veut pas dire vu** : concentré sur une tâche, on ne voit pas un gorille qui traverse l'écran (cécité d'inattention, Simons et Chabris, 1999). Dans le jeu : ce qui compte passe par l'image **et** le son, au moment où il regarde là ; jamais un message qui disparaît tout seul.
+- 🟢 **Faire fait retenir, lire beaucoup moins** : plus on traite le sens, mieux on retient (Craik et Tulving, 1975). Dans le jeu : appuyer sur « OK » après un texte n'est pas faire ; il retient ce qu'il a dû **utiliser**.
+- 🟡 **Revoir en espaçant** (p47-49) et un rappel au retour après une pause (p49-52).
+- 🟡 **Enfant** : le cerveau qui règle les émotions et les envies mûrit jusque vers 25 ans (p86, p244) : moins de stress supporté, moins de résistance aux pressions (achat, hasard payant, série de jours). **Pas de punition pendant qu'il apprend** (p96).
+- 🟡 **Ne compter sur la mémoire de personne**, ni la sienne ni celle du joueur : changer l'écran (une liste, un rappel) plutôt que demander de retenir (`livres/hodent-what-ux.md`, section 3).
 
 **Lire et apprendre les règles**
 - 🟢 **Un tutoriel n'aide que dans un jeu complexe** : dans les 2 jeux simples testés, il n'a pas fait jouer plus longtemps ; dans le plus complexe, jusqu'à 29 % de temps de jeu en plus (Andersen et al., 2012, plus de 45 000 joueurs, 3 jeux). Une seule grande étude. Dans le jeu : le joueur touche d'abord, l'aide arrive au moment où il en a besoin.
@@ -39,7 +49,7 @@ En mots simples, à la personne :
 - 🟢 **La notion est le geste du jeu** (intégration intrinsèque) : dans *Zombie Division* (maths, 7-11 ans), la version où diviser **est** l'attaque fait mieux apprendre, et les enfants y restent bien plus longtemps quand ils ont le choix (Habgood et Ainsworth, 2011). Une étude pré-enregistrée (210 joueurs) le retrouve, et en donne la raison : le joueur ne regarde que ce dont le jeu a besoin pour réussir ; ce n'est pas la motivation (Cutting et Iacovides, 2022). Peu d'études, mais contrôlées. Dans le jeu : on ne peut pas réussir sans **regarder** la notion.
 - 🟢 **Mélanger les sortes d'exercices** (au lieu de 10 du même à la suite) fait mieux réussir le test plus tard : en maths au collège, mêmes problèmes, seul l'ordre change, 61 % contre 38 % (Rohrer et al., 2020, essai par classes tirées au sort ; aussi 2014 et 2015). Ça paraît plus dur sur le moment : le dire au joueur fragile, et commencer par quelques questions d'un seul type.
 - 🟢 **Le flow** (absorbé, le temps passe vite) a besoin d'un défi à la hauteur des compétences, de buts clairs et du sentiment de contrôle : conditions confirmées par une méta-analyse (Fong et al., 2015, lue à travers une revue de 2022).
-- 🟡 **Le transfert vers la vraie vie ne se fait pas tout seul** (Perkins et Salomon, 1988, article de synthèse reconnu) : 2 chemins. Beaucoup de pratique variée dans des situations proches de la vraie ; et quelqu'un qui **fait le pont** (« c'est comme dans ton cahier »). Dans le jeu : des situations qui ressemblent à l'exercice réel, et l'adulte qui relie.
+- 🟡 **Le transfert vers la vraie vie ne se fait pas tout seul** (Perkins et Salomon, 1988, article de synthèse reconnu) : 2 chemins. Beaucoup de pratique variée dans des situations proches de la vraie ; et quelqu'un qui **fait le pont** (« c'est comme dans ton cahier »). Dans le jeu : des situations qui ressemblent à l'exercice réel, et l'adulte qui relie. Hodent ajoute que le transfert « lointain » est débattu (`livres/hodent-apprendre-ia.md`, section 1) : vérifier aussi hors du jeu.
 - 🟡 **Théorie de la variation** (Marton) : on voit ce qui compte quand **cela seul varie** et que le reste ne bouge pas ; et en montrant ce que ce n'est pas (contraste). Théorie d'enseignement très utilisée en maths ; un point discuté (Educational Philosophy and Theory, 2012).
 - 🟡 **L'échec dans un jeu** (Juul, *The Art of Failure*, 2013, un essai) : rater dans un jeu touche le joueur lui-même, pas son personnage, et pousse à rejouer pour effacer ce sentiment. Pour un joueur fragile : un échec léger, court et réparable (section 2).
 - ⚪ / 🟡 **Les 4 sortes de plaisir** (Lazzaro, 2004, étude d'une entreprise sur des joueurs, échantillon non vérifié) : vaincre un défi ; la curiosité (explorer, créer) ; le sérieux (se sentir changé, faire quelque chose de vrai) ; être avec les autres.
@@ -48,8 +58,7 @@ En mots simples, à la personne :
 
 **Lu** : *The Art of Game Design* (Jesse Schell, 3e éd., 2019 : 🟡), fiche `livres/schell-art-of-game-design.md`. Pour le joueur : penser à lui et surtout **le regarder jouer** ; les 8 plaisirs de LeBlanc (sensation, rêve, récit, défi, être ensemble, découvrir, s'exprimer, quitter le monde réel) ; un jeu peut changer le joueur en mieux **et en pire** (lentille 110).
 
-**À lire et résumer** (fiche de lecture à faire, voir `ajouter.md`)
-- *The Gamer's Brain* (Celia Hodent, 2017 ; 2e édition annoncée) : perception, mémoire, attention, motivation, émotion, apprentissage, idées reçues sur le cerveau. Livre de praticienne (docteure en psychologie, UX chez Ubisoft, LucasArts, Epic Games) : 🟡.
+**Lu** : *The Gamer's Brain* (Celia Hodent, 2e éd., 2026 : 🟡) et *What UX Is Really About* (2022) : 6 fiches, `livres/hodent-gamers-brain.md` (le cerveau, les mythes), `livres/hodent-utilisabilite.md` (7 piliers, plan d'apprentissage), `livres/hodent-engagement.md` (motivation, émotion, flow), `livres/hodent-methodes-ethique.md` (tester, chiffres, pièges), `livres/hodent-apprendre-ia.md` (jeux pour apprendre, IA), `livres/hodent-what-ux.md` (le 2e livre). Idée centrale : décider **où le joueur doit faire un effort** (la notion) et où il ne doit rien lui coûter (menus, commandes, chemin).
 
 ## 4. Vérifier une idée (étapes 3 et 7)
 
@@ -59,6 +68,7 @@ Pour chaque idée de jeu, et sur le jeu construit :
 3. Est-ce que ça marche **si personne ne lit** ?
 4. Après un échec, sait-il **quoi essayer** ?
 5. Joueur fragile : les 2 règles de la section 2 tiennent-elles **à chaque écran** ?
-6. Besoins particuliers : la partie « cognitif » des Game Accessibility Guidelines (`verifier.md`, couche 1) est-elle passée ?
+6. Ce qu'il doit retenir reste-t-il **à l'écran** ? Une consigne à la fois ?
+7. Besoins particuliers : la partie « cognitif » des Game Accessibility Guidelines (`verifier.md`, couche 1) est-elle passée ?
 
 Une réponse « je ne sais pas » = un essai avec un joueur (`verifier.md`, couches 4 et 5), pas une supposition.

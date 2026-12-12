@@ -17,7 +17,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | Fichier | De quoi il parle | Lu à l'étape |
 |---|---|---|
 | `modele-jeu.md` | le modèle de la fiche du jeu (`jeu.md`) | au début |
-| `joueur.md` | l'humain : motivation, apprendre, joueur fragile, idées reçues, ce que Schell dit du joueur (attention, mémoire, émotions : à venir avec la fiche de Hodent) | 1, puis relu en 3 et 7 |
+| `joueur.md` | l'humain : motivation, attention, mémoire, apprendre, joueur fragile, idées reçues (avec Schell et Hodent) | 1, puis relu en 3 et 7 |
 | `conception.md` | le jeu lui-même : boucles, phases, choix, difficulté, ennui | 3 |
 | `technique.md` | moteurs, outils, hors ligne | 4 |
 | `style.md` | style visuel, images, sons, mouvements | 5 |
@@ -42,6 +42,12 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-techniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-art-of-game-design.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-lentilles.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-gamers-brain.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-utilisabilite.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-engagement.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-methodes-ethique.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-apprendre-ia.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/hodent-what-ux.md
 - **Donner la boîte à une IA** : le lien de ce fichier suffit à une IA qui ouvre les liens. Une IA qui n'ouvre pas les liens : lui coller ce fichier, puis le fichier de chaque étape au moment de l'étape. Une IA qui code dans un dossier : cloner https://github.com/jooxlaur-jooxlaur/boite-a-jeux. Pour reprendre un jeu : donner aussi sa fiche `jeu.md`.
 - **Un fichier ne s'ouvre pas** : le dire à la personne et lui demander de le coller ; ne jamais faire comme si on l'avait lu.
 
