@@ -8,8 +8,9 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 
 | Elle parle de… | Fichier |
 |---|---|
-| la tête du joueur : motivation, attention, mémoire, émotions, apprendre, idées reçues | `joueur.md` |
+| la tête du joueur : motivation, attention, mémoire, émotions, idées reçues | `joueur.md` |
 | le jeu lui-même : boucles, phases, choix, difficulté, ennui | `conception.md` |
+| faire apprendre : la notion, ses étapes, les erreurs et leur retour, la science d'apprendre et de retenir, dys et TDAH | `apprendre.md` |
 | les règles : verbes, but, hasard, équilibre, récompenses et punitions, énigmes | `mecaniques.md` |
 | ce que le joueur gagne : points, niveaux, monnaie, objets | `economie.md` |
 | le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux | `histoire-monde.md` |
@@ -68,5 +69,7 @@ Demande de la personne (12 décembre 2026) : que **tous** les enseignements impo
 | 6 | Couverture (chaque chapitre ou leçon → où il est rangé, ou pourquoi il est laissé) pour les 3 auteurs ; Hodent ch. 1-13 relu si besoin ; test à froid avec 2 demandes de jeux | `livres/couverture.md` | fait (12/12/2026) : ajouts âge, lieu, filles-garçons (`joueur.md` 1), 7 piliers de Hodent (`style.md` 0), exemples L34 ; test à froid : section « Essai à froid » ci-dessous |
 
 **Essai à froid** (12/12/2026) : 2 demandes suivies depuis `SKILL.md` comme une IA neuve. (1) « jeu de fractions sur tablette, élève de 6e dyscalculique, un adulte à côté » : chemin complet (joueur fragile, `economie.md` si étoiles, `ensemble.md`) ; manquait à l'étape 5 les états de chaque élément (piliers de Hodent) → ajoutés à `style.md` 0 et `modele-jeu.md`. (2) « jeu de plateforme pour un neveu de 8 ans » : l'âge, le lieu, filles-garçons manquaient à l'étape 1 → `joueur.md` 1 ; la sensation de manier (3C, coyote time) n'était que dans les fiches → `style.md` 0. À refaire après chaque grosse passe.
+
+**Passe 7** (12/12/2026, demande de la personne : « les fichiers suffisent-ils pour des jeux qui font apprendre ? ») : `apprendre.md` (la notion demandée à l'adulte, découpage, recherche sur apprendre et retenir, erreurs, dys et TDAH, mesurer) ; 11 lignes dans `grilles.md`. Choix de la personne : tous les âges ; les règles de l'Atelier des angles sur l'erreur (aide en 3 temps, question ratée qui revient…) **pour le joueur fragile seulement** (`apprendre.md` section 4). Pas encore : retours de terrain de la personne (à ajouter s'ils viennent, notés « terrain »).
 
 Règles de la passe : pages vérifiées sur le texte (le numéro de page d'un PDF est souvent en **bas** de page : le texte qui précède le numéro est sur cette page) ; une idée vit à un seul endroit ; chaque nouveau fichier entre dans le tableau de `SKILL.md` **et** sa liste d'adresses ; ce tableau se met à jour à la fin de chaque passe.

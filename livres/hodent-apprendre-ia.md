@@ -45,7 +45,7 @@ Elle le redit à la fin : son cadre **n'est pas validé par des études** ; c'es
 
 ## 5. Pour la boîte (choix de la boîte, pas de Hodent)
 
-- **Jeu éducatif = la notion est l'outil pour atteindre un but qui compte** (comme Papert), jamais un quiz habillé. C'est déjà la règle de la boîte (`joueur.md` section 3, Habgood et Ainsworth 2011) ; Hodent l'appuie avec d'autres travaux (Papert, Klahr et Carver 1988).
+- **Jeu éducatif = la notion est l'outil pour atteindre un but qui compte** (comme Papert), jamais un quiz habillé. C'est déjà la règle de la boîte (`apprendre.md` section 3, Habgood et Ainsworth 2011) ; Hodent l'appuie avec d'autres travaux (Papert, Klahr et Carver 1988).
 - **Ne pas promettre le transfert** : vérifier aussi hors du jeu (la même question sur papier, un autre jour : `verifier.md`).
 - **Pas de points ni de badges comme moteur** ; une récompense ouvre quelque chose dans le jeu (`hodent-engagement.md`).
 - **Pour l'IA qui fabrique un jeu avec cette boîte** : elle invente des sources plausibles ; d'où la règle « vérifier avant de fabriquer » et les niveaux de preuve (`grilles.md`). Et l'humain qui la relit surveille moins (biais d'automatisation) : la boîte demande des **captures et des tests montrés**, pas « c'est fait ».

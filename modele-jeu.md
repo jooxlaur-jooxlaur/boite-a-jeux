@@ -16,6 +16,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 - Joueur fragile ? oui / non → si oui, les 2 règles de joueur.md s'appliquent
 - Où et comment : appareils, doigt / souris / clavier, maison / classe, minutes par séance · seul / à plusieurs / avec un adulte à côté (si pas seul : ensemble.md à l'étape 3)
 - Le but : apprendre quoi, ou s'amuser
+- La notion (si le jeu fait apprendre, apprendre.md section 1) : à savoir faire seul à la fin · vrais exercices et mots de la classe · déjà su / pas encore vu · erreurs fréquentes · où il en est · ou « à confirmer »
 - Ce qu'il doit ressentir (et les moteurs de motivation qui le font bouger, joueur.md section 1) :
 - Ce qu'il rêve d'être ou de faire :
 - Hors ligne : oui / non (demandé le …)
@@ -28,7 +29,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 - Décision : tel quel / adapter / s'inspirer / créer, parce que …
 - Accord :
 
-## 3. La conception                      (lu : conception.md, mecaniques.md, economie.md s'il y a des points ou une monnaie, histoire-monde.md, ensemble.md si on joue ensemble, joueur.md « Vérifier une idée »)
+## 3. La conception                      (lu : conception.md, apprendre.md si le jeu fait apprendre, mecaniques.md, economie.md s'il y a des points ou une monnaie, histoire-monde.md, ensemble.md si on joue ensemble, joueur.md « Vérifier une idée »)
 - Tableau de bord : 1. ce que le jeu doit changer (classé) · 2. les joueurs (moteurs, ce qui les retient) · 3. actions désirées par phase · 4. retours · 5. récompenses
 - Moteurs de motivation (livres/yukai-chou-moteurs.md) : les 1 ou 2 forts · lesquels dans chaque phase · ceux refusés et pourquoi
 - Idées gardées (force × facilité) :
@@ -41,7 +42,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 - Points, niveaux, monnaie, objets (economie.md, s'il y en a) : statut et dépense séparés · niveaux (combien, progression, test des 2 joueurs, ce que chacun ouvre) · monnaie (entrées, sorties) ou « pas de monnaie, parce que… » · objets · la boucle dessinée
 - Le parcours (histoire-monde.md) : la courbe d'intérêt d'une séance (moments forts, creux) · ce qu'on veut qu'il fasse et comment on l'y amène sans forcer · histoire oui / non (si oui : rêve → actions → économie → monde → histoire) · le souhait que réalise le monde · personnages (fonction, 3 traits) · forme de l'espace et repères
 - Jouer ensemble (ensemble.md, si le jeu ne se joue pas seul) : la raison · le rôle de l'adulte · ce que chacun fait que l'autre ne fait pas · la nuisance évitée · ce qui est refusé et pourquoi
-- Si éducatif : l'apprentissage visé (un seul, écrit précisément) · plan d'apprentissage (une ligne par chose à apprendre : priorité, difficulté, pourquoi pour lui, comment) · où est la notion dans le geste du jeu · comment on saura qu'il a appris (niveau de preuve visé, `verifier.md` section 3)
+- Si éducatif : l'apprentissage visé (un seul, écrit précisément) · plan d'apprentissage (une ligne par chose à apprendre : priorité, difficulté, pourquoi pour lui, comment) · les étapes de la notion (aucune ne manque) · les erreurs typiques et le retour de chacune · ce qui revient et quand (rappel, espacement, mélange) · exemple résolu puis aide qui s'efface · adaptations (dys, TDAH : apprendre.md section 5) · où est la notion dans le geste du jeu · comment on saura qu'il a appris (niveau de preuve visé, `verifier.md` section 3 bis ; test sur papier quelques jours après)
 - Prototype moche joué ? par qui, ce qui a changé :
 - Les grilles passées et ce qu'elles ont trouvé :
 - Accord :
@@ -62,7 +63,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 - Fait :
 - Reste :
 
-## 7. Vérification                       (lu : verifier.md, joueur.md ; mecaniques.md, economie.md, histoire-monde.md, ensemble.md si besoin)
+## 7. Vérification                       (lu : verifier.md, joueur.md ; apprendre.md sections 4 à 6 si le jeu fait apprendre ; mecaniques.md, economie.md, histoire-monde.md, ensemble.md si besoin)
 - Couches passées (1 à 6) et ce qu'elles ont trouvé :
 - Réponses du joueur aux 6 questions après la partie :
 - Moteurs relus sur le jeu construit (joueur.md section 4, point 9) : ce qui tient, ce qui manque, effets non voulus :

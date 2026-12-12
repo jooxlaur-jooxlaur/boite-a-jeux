@@ -12,7 +12,7 @@ Les 5 raisons de Schell (p439-440) :
 
 - **Le jeu est l'outil de l'adulte, pas son remplaçant** : lui laisser la main, comme un meneur de jeu (Schell p558-559 ; `conception.md` section 4).
 - **Regarder jouer doit être intéressant aussi** (lentille 95, p440) : l'adulte voit ce que l'enfant fait et pourquoi (le geste, le choix) sans lire son écran par-dessus l'épaule.
-- Un modèle simplifié du réel (une simulation) apprend mieux **avec un adulte** qui montre ce qui diffère du vrai (p556) : prévoir le moment où il fait le pont (« c'est comme dans ton cahier », `joueur.md` section 3, transfert).
+- Un modèle simplifié du réel (une simulation) apprend mieux **avec un adulte** qui montre ce qui diffère du vrai (p556) : prévoir le moment où il fait le pont (« c'est comme dans ton cahier », `apprendre.md` section 3, transfert).
 - Laisser casser : le joueur pousse le système jusqu'à ce qu'il casse, et voit pourquoi ; c'est là qu'il comprend (p555).
 
 ## 3. À plusieurs (2 joueurs ou plus)

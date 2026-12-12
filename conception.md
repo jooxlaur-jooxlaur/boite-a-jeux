@@ -2,7 +2,7 @@
 
 Lu à l'étape 3, **après** l'étape 1 (on conçoit pour un joueur déjà décrit dans `jeu.md`). Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
 
-**Ce fichier est le carrefour de l'étape 3.** Lis-le en entier, puis, **pour tout jeu**, `mecaniques.md` (verbes, but, espace et temps, règles, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes), puis, **si le jeu a des points, des niveaux, une monnaie ou des objets à gagner** (étoiles, pièces, badges, cartes…), `economie.md`, puis `histoire-monde.md` (courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux), puis, **si le jeu ne se joue pas seul** (un adulte à côté, 2 joueurs ou plus, une classe), `ensemble.md`, avant la section 5 ci-dessous.
+**Ce fichier est le carrefour de l'étape 3.** Lis-le en entier, puis, **si le jeu fait apprendre quelque chose**, `apprendre.md` (la notion, ses étapes, les erreurs, ce que dit la recherche, dys et TDAH), puis, **pour tout jeu**, `mecaniques.md` (verbes, but, espace et temps, règles, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes), puis, **si le jeu a des points, des niveaux, une monnaie ou des objets à gagner** (étoiles, pièces, badges, cartes…), `economie.md`, puis `histoire-monde.md` (courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux), puis, **si le jeu ne se joue pas seul** (un adulte à côté, 2 joueurs ou plus, une classe), `ensemble.md`, avant la section 5 ci-dessous.
 
 ## 0. Commencer par le tableau de bord (avant toute idée)
 
@@ -24,7 +24,7 @@ Exemple rempli (un jeu de maths pour un élève de 5e ; métriques classées, jo
 - **Une boucle de jeu, pas une boucle d'activité** : la fin de la boucle donne envie **et moyen** de rejouer mieux (un booster, un nouvel outil), au lieu d'espérer que le joueur revienne. Récompenser le bien-faire, pas le beaucoup-faire. (Yu-kai Chou, fiche section 4.)
 - **Les vrais choix** : plusieurs façons justes, chacune avec son intérêt. Un seul bon choix déguisé n'est pas un choix.
 - **La difficulté et l'échec** : juste au-dessus du niveau du joueur ; l'échec possible pour de vrai ; après un échec, le joueur voit ce qui manque et sait quoi essayer.
-- **Si le jeu est éducatif** : la notion est **le geste du jeu**, pas une question qui coupe le jeu (« le brocoli trempé dans le chocolat », Bruckman, 1999) ; on ne peut pas réussir sans la comprendre (ni au hasard, ni à l'œil, ni en recopiant). C'est prouvé (🟢, `joueur.md` section 3) ; mélanger les sortes d'exercices aussi.
+- **Si le jeu est éducatif** : la notion est **le geste du jeu**, pas une question qui coupe le jeu (« le brocoli trempé dans le chocolat », Bruckman, 1999) ; on ne peut pas réussir sans la comprendre (ni au hasard, ni à l'œil, ni en recopiant). C'est prouvé (🟢) ; tout ce qui fait apprendre (demander la notion, découper, erreurs, retour, dys et TDAH) : **`apprendre.md`**, lu juste après ce fichier.
 - **Où le faire peiner, où non** (Hodent, 🟡) : l'effort va au défi voulu (la notion) ; tout le reste (menus, commandes, trouver son chemin) ne doit rien coûter (`livres/hodent-gamers-brain.md`, section 1).
 - **Le plan d'apprentissage** (Hodent, 🟡 ; tableau complet : `livres/hodent-utilisabilite.md`, section 4) : une ligne par chose à apprendre, avec sa priorité (0 = sans elle on ne joue pas), sa difficulté, **pourquoi le joueur voudrait l'apprendre** (de son point de vue) et comment. Important et difficile → en faisant ; jamais 2 choses difficiles à la suite ; montrer **la serrure avant la clé** (le besoin avant l'outil).
 - **Ce qui fait revenir** : une raison d'ouvrir le jeu demain, **jamais une punition s'il ne vient pas** (pièges à refuser : `livres/hodent-methodes-ethique.md`, section 4).
@@ -70,7 +70,7 @@ Aucune liste n'est complète. À cette étape (pour concevoir) et à l'étape 7 
 
 ## 5. La sortie de l'étape 3
 
-Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis (avec les réponses de `mecaniques.md`, de `economie.md` s'il a été lu, de `histoire-monde.md` et, si on joue ensemble, de `ensemble.md`), puis :
+Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis (avec les réponses de `apprendre.md` s'il a été lu, de `mecaniques.md`, de `economie.md` s'il a été lu, de `histoire-monde.md` et, si on joue ensemble, de `ensemble.md`), puis :
 1. Relire la section « Vérifier une idée » de `joueur.md` sur cette conception.
 2. Écrire en tête de `jeu.md` **le jeu en une phrase** (pour qui, sur quoi, quel genre, quel rêve). Raconter à la personne **une partie de 2 minutes**, vue par le joueur (ce qu'il voit, touche, ressent), pas une liste de fonctions.
 3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée ; même conseil chez Schell : la règle de la boucle et ses conseils pour les prototypes, fiche section 2 : 🟡). Chaque prototype répond à **une question**, écrite avant. Pas trop beau trop tôt : on s'y attache et on n'ose plus tout changer (Hodent, `livres/hodent-what-ux.md`, section 4).

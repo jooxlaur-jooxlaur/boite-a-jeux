@@ -11,7 +11,7 @@ En mots simples, à la personne :
   - **Filles, garçons** : Schell (p126-130) décrit des tendances de groupe (⚪, stéréotypes, jamais vrais pour une personne). Boîte : ne jamais décider par le genre ; s'en servir pour **inclure** : plusieurs façons de réussir et de compter (dans son jeu de tir familial, les points **et** la précision, p127).
 - **Joueur fragile ?** (peur d'échouer, élève en difficulté, a déjà lâché après un échec) → section 2.
 - **Où et comment** : appareils, doigt / souris / clavier, maison ou classe, combien de minutes (le lieu change le jeu, Schell p26-32, lentille 3 : la tablette dans un coin calme appelle des jeux simples et reposants, comme un livre ; l'écran du salon ou le tableau de la classe, des jeux à plusieurs, amusants **aussi à regarder** ; l'ordinateur au bureau, des défis longs et intenses, seul ; le téléphone partout, des parties très courtes qu'on peut couper) ; **seul, à plusieurs, ou avec un adulte à côté** (qui regarde, aide ou joue) : dans les 2 derniers cas, `ensemble.md` sera lu à l'étape 3.
-- **Le but** : apprendre quoi, ou seulement s'amuser.
+- **Le but** : apprendre quoi, ou seulement s'amuser. **S'il doit apprendre** : lire maintenant `apprendre.md` section 1 (la notion à demander à l'adulte, jamais inventée).
 - **Ce qu'il doit ressentir** : défi, création, découverte, être avec les autres… Pour nommer ce qui le fait bouger : les 8 moteurs de Yu-kai Chou (⚪ / 🟡, `livres/yukai-chou-moteurs.md`, sections 2 et 4) ; ce qu'il aime déjà sert au début, ce qu'il désire sans le dire plus tard ; jamais une étiquette (« tu es quelqu'un qui… ») : elle donne envie de prouver le contraire.
 - **Ce qu'il rêve d'être ou de faire** (voler, construire, soigner, commander un bateau…) : le jeu se construit à partir de ce rêve (Schell, lentille 83 ; `histoire-monde.md` section 3).
 - **Ce qu'il aime, et pourquoi** : demander **pourquoi** il aime un jeu, pas seulement lequel (on copie sinon le décor, pas le plaisir).
@@ -23,6 +23,7 @@ En mots simples, à la personne :
 1. **Aucune étape ne manque** dans ce qu'on lui apprend : chaque nouvelle chose s'appuie sur une chose déjà vécue.
 2. **Rien ne lui fait penser qu'il est nul** : un échec **dans le jeu** (la tour tombe, on rejoue) est permis ; un mot, un score, des étoiles vides ou une couleur qui **le** juge ne l'est pas.
 - Ce n'est pas « faire gagner à tous les coups » : un jeu sans échec possible ennuie. L'échec doit dire quoi essayer ensuite.
+- Jeu qui fait apprendre : la réponse à chaque erreur pour lui (aide en 3 temps, question ratée qui revient, « pas encore appris ») : `apprendre.md` section 4.
 
 ## 3. Ce qu'on sait (avec le niveau de preuve)
 
@@ -39,7 +40,7 @@ En mots simples, à la personne :
 - 🟡 **La mémoire de travail est petite** : 3 à 4 éléments chez l'adulte, moins chez l'enfant, moins encore sous stress (p40). Dans le jeu : une consigne à la fois ; ce qu'il n'a pas à retenir **reste à l'écran** (les touches, le but, ce qu'il a déjà trouvé).
 - 🟢 **Affiché ne veut pas dire vu** : concentrés sur une tâche (compter des passes), environ la moitié des gens ne voient pas un gorille qui traverse l'écran (cécité d'inattention, Simons et Chabris, 1999). Dans le jeu : ce qui compte passe par l'image **et** le son, au moment où il regarde là ; jamais un message qui disparaît tout seul.
 - 🟢 **Traiter le sens fait mieux retenir que regarder la forme** (Craik et Tulving, 1975 ; critiqué : `grilles.md`). 🟡 Hodent en tire : apprendre **en faisant** plutôt qu'en lisant. Dans le jeu : appuyer sur « OK » après un texte n'est pas faire ; il retient ce qu'il a dû **utiliser**.
-- 🟡 **Revoir en espaçant** (p47-49) et un rappel au retour après une pause (p49-52).
+- 🟡 **Revoir en espaçant** (p47-49 ; prouvé par ailleurs : `apprendre.md` section 3) et un rappel au retour après une pause (p49-52).
 - 🟡 **Enfant** : le cerveau qui règle les émotions et les envies mûrit jusque vers 25 ans (p86, p244) : moins de stress supporté, moins de résistance aux pressions (achat, hasard payant, série de jours). **Pas de punition pendant qu'il apprend** (p96).
 - 🟡 **Ne compter sur la mémoire de personne**, ni la sienne ni celle du joueur : changer l'écran (une liste, un rappel) plutôt que demander de retenir (`livres/hodent-what-ux.md`, section 3).
 
@@ -50,11 +51,8 @@ En mots simples, à la personne :
 - ❌ **Styles d'apprentissage** (« il est visuel », VAK) : mythe selon les grandes revues. Un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). (Fiche dans `grilles.md`.)
 
 **Apprendre dans un jeu** (vérifié le 12/12/2026)
-- 🟢 **La notion est le geste du jeu** (intégration intrinsèque) : dans *Zombie Division* (maths, 7-11 ans), la version où diviser **est** l'attaque fait mieux apprendre, et les enfants y restent bien plus longtemps quand ils ont le choix (Habgood et Ainsworth, 2011). Une étude pré-enregistrée (210 joueurs) le retrouve, et en donne la raison : le joueur ne regarde que ce dont le jeu a besoin pour réussir ; ce n'est pas la motivation (Cutting et Iacovides, 2022). Peu d'études, mais contrôlées. Dans le jeu : on ne peut pas réussir sans **regarder** la notion.
-- 🟢 **Mélanger les sortes d'exercices** (au lieu de 10 du même à la suite) fait mieux réussir le test plus tard : en maths au collège, mêmes problèmes, seul l'ordre change, 61 % contre 38 % (Rohrer et al., 2020, essai par classes tirées au sort ; aussi 2014 et 2015). Ça paraît plus dur sur le moment : le dire au joueur fragile, et commencer par quelques questions d'un seul type.
+- Ce qui fait apprendre (la notion dans le geste, se rappeler, espacer, mélanger, exemple résolu, retour, transfert, variation ; dys et TDAH) : **`apprendre.md`**, section 3.
 - 🟢 **Le flow** (absorbé, le temps passe vite) a besoin d'un défi à la hauteur des compétences, de buts clairs et du sentiment de contrôle : conditions confirmées par une méta-analyse (Fong et al., 2015, lue à travers une revue de 2022).
-- 🟡 **Le transfert vers la vraie vie ne se fait pas tout seul** (Perkins et Salomon, 1988, article de synthèse reconnu) : 2 chemins. Beaucoup de pratique variée dans des situations proches de la vraie ; et quelqu'un qui **fait le pont** (« c'est comme dans ton cahier »). Dans le jeu : des situations qui ressemblent à l'exercice réel, et l'adulte qui relie. Hodent ajoute que le transfert « lointain » est débattu (`livres/hodent-apprendre-ia.md`, section 1) : vérifier aussi hors du jeu.
-- 🟡 **Théorie de la variation** (Marton) : on voit ce qui compte quand **cela seul varie** et que le reste ne bouge pas ; et en montrant ce que ce n'est pas (contraste). Théorie d'enseignement très utilisée en maths ; un point discuté (Educational Philosophy and Theory, 2012).
 - 🟡 **L'échec dans un jeu** (Juul, *The Art of Failure*, 2013, un essai) : rater dans un jeu touche le joueur lui-même, pas son personnage, et pousse à rejouer pour effacer ce sentiment. Pour un joueur fragile : un échec léger, court et réparable (section 2).
 - ⚪ / 🟡 **Les 4 sortes de plaisir** (Lazzaro, 2004, étude d'une entreprise sur des joueurs, échantillon non vérifié) : vaincre un défi ; la curiosité (explorer, créer) ; le sérieux (se sentir changé, faire quelque chose de vrai) ; être avec les autres.
 

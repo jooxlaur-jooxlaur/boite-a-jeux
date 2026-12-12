@@ -61,7 +61,7 @@ Ce qu'ajoute Jesse Schell (🟡, ch. 28 ; fiche `livres/schell-ensemble-metier.m
 - **La personne teste souvent son propre jeu** (Hodent préfère que le créateur ne soit pas face au joueur ; Schell l'accepte s'il reste neutre) : elle reste neutre, ou un autre adulte fait passer le test.
 - Questions : seul à seul ; **lui donner la permission de critiquer** (« ça m'aide beaucoup si tu me dis ce qui ne va pas ») ; demander pendant le jeu plutôt que de tester sa mémoire après ; **ne pas lui demander la solution** (« plus dur, ce serait mieux ? ») mais ce qu'il a vécu (« il y a eu des moments ennuyeux ? ») ; demander **les 3** moments les moins aimés. Un questionnaire : peu de questions, des images, 5 cases avec un mot chacune plutôt qu'une note de 1 à 10.
 
-**Jeu éducatif : a-t-il appris ?** Du plus faible au plus solide (Schell) : « on dirait que ça marche », quelques anecdotes, l'avis d'un expert (l'enseignant), un petit test avant / après, une étude. Écrire dans `jeu.md` le niveau atteint, sans l'enjoliver. Vérifier aussi **hors du jeu** (la même sorte de question sur papier, un autre jour) : ce qu'on apprend dans un jeu ne passe pas tout seul ailleurs (`joueur.md`, section 3, transfert).
+**Jeu éducatif : a-t-il appris ?** Du plus faible au plus solide (Schell) : « on dirait que ça marche », quelques anecdotes, l'avis d'un expert (l'enseignant), un petit test avant / après, une étude. Écrire dans `jeu.md` le niveau atteint, sans l'enjoliver. Vérifier aussi **hors du jeu** (la même sorte de question sur papier, un autre jour) : ce qu'on apprend dans un jeu ne passe pas tout seul ailleurs (`apprendre.md`, sections 3 et 6).
 
 ## 4. La sortie de l'étape 7
 
