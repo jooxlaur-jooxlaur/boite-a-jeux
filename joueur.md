@@ -25,6 +25,8 @@ En mots simples, à la personne :
 - 🟢 **Autodétermination** : on a envie de continuer quand on se sent **capable**, **libre** (de vrais choix) et **relié** aux autres. Un jeu qui empêche l'un des 3 fait souvent décrocher. (Fiche dans `grilles.md`.)
 - 🟢 **Une récompense matérielle attendue** (cadeau, argent, bonbon), donnée pour avoir participé, fini ou réussi, **baisse l'envie de recommencer pour le plaisir** une fois la récompense partie : méta-analyse de 128 études (Deci, Koestner et Ryan, 1999). Débattue (Cameron et Pierce disaient l'inverse en 1994). Les compliments, eux, peuvent l'augmenter, s'ils ne servent pas à contrôler (mêmes auteurs, 2001).
   - ⚪ Appliquer ce résultat aux points et badges d'un jeu est une extrapolation (ce ne sont pas des cadeaux). Prudence quand même : le retour dit **ce que le joueur sait faire**, il ne le paie pas pour avoir joué.
+  - Yu-kai Chou, praticien, conseille la même chose : attirer avec une récompense, puis basculer vite vers ce qui plaît en soi (créer, les autres, la surprise) (fiche `livres/yukai-chou-octalysis.md`, section 2).
+- Joueur fragile ou enfant : pas de motivation fondée sur la peur de perdre, la rareté ou ce qui ressemble à un jeu d'argent (fiche, section 6).
 
 **Lire et apprendre les règles**
 - 🟢 **Un tutoriel n'aide que dans un jeu complexe** : dans les 2 jeux simples testés, il n'a pas fait jouer plus longtemps ; dans le plus complexe, jusqu'à 29 % de temps de jeu en plus (Andersen et al., 2012, plus de 45 000 joueurs, 3 jeux). Une seule grande étude. Dans le jeu : le joueur touche d'abord, l'aide arrive au moment où il en a besoin.

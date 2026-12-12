@@ -24,6 +24,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | `lecons.md` | les erreurs déjà faites (seulement les familles utiles) | 6 |
 | `verifier.md` | construire par petits morceaux, les 6 couches de vérification | 6 (section 1) et 7 |
 | `grilles.md` | niveau de preuve et source de chaque grille | dès qu'on cite une grille |
+| `livres/` | les fiches de lecture (livres, cours) : jamais le livre lui-même | quand un fichier y renvoie |
 | `ajouter.md` | comment enrichir la boîte | seulement pour l'enrichir |
 
 - **Donner la boîte à une IA** : le lien de ce fichier suffit ; une IA qui ouvre les liens trouve les autres fichiers à la même adresse, en changeant seulement le nom du fichier à la fin. Une IA qui n'ouvre pas les liens : lui coller ce fichier, puis le fichier de chaque étape au moment de l'étape. Pour reprendre un jeu : donner aussi sa fiche `jeu.md`.

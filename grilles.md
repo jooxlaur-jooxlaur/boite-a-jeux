@@ -31,7 +31,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Tutoriels et complexité (Andersen et al., 2012) | 🟢 | Plus de 45 000 joueurs, 3 jeux : tutoriel utile seulement dans le jeu complexe. Une seule grande étude. | 12/12/2026 |
 | *The Gamer's Brain* (Hodent, 2017) | 🟡 | Livre de praticienne (psychologie et UX du jeu vidéo) ; fiche de lecture à faire. | 12/12/2026 |
 | Long texte et IA, « perdu au milieu » (Liu et al., 2023) | 🟢 | Les modèles de langage utilisent moins bien ce qui est au milieu d'un long texte. Mesuré sur les modèles de 2023 : à revérifier sur les plus récents. Raison des fichiers courts de cette boîte. | 12/12/2026 |
-| Strategy Dashboard (Yu-kai Chou) | ⏳ | À vérifier avant usage. | — |
+| Strategy Dashboard (Yu-kai Chou) | ⚪ / 🟡 | Méthode de praticien : 5 cases (but classé, joueurs, actions désirées par phase, retours, récompenses) avant toute idée. Lue dans les notes de son cours ; aucune étude ne la teste. Fiche : `livres/yukai-chou-octalysis.md`. | 12/12/2026 |
 
 ## 2. Sources
 

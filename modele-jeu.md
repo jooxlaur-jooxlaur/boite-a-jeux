@@ -25,6 +25,8 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Accord :
 
 ## 3. La conception                      (lu : conception.md, joueur.md « Vérifier une idée »)
+- Tableau de bord : 1. ce que le jeu doit changer (classé) · 2. les joueurs (moteurs, ce qui les retient) · 3. actions désirées par phase · 4. retours · 5. récompenses
+- Idées gardées (force × facilité) :
 - Boucle courte (le geste répété) :
 - Boucle longue (ce qui grandit d'une séance à l'autre) :
 - Les 4 phases : découverte · prise en main · parcours régulier · fin de jeu

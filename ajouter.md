@@ -33,9 +33,9 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 - Seulement après une **vraie** erreur, qui (1) n'est pas déjà dans les listes d'experts, (2) peut revenir dans un autre jeu.
 - Dans sa famille. 4 lignes : la situation (en gras, avec la date), le piège, la parade, le test qui l'attrape.
 
-## 4. Un livre (fiche de lecture)
+## 4. Un livre ou un cours (fiche de lecture)
 
-- **Le livre lui-même n'entre jamais dans la boîte** (droits d'auteur ; le dépôt est public). Ni copie, ni longs passages.
+- **Le livre ou le cours lui-même n'entre jamais dans la boîte** (droits d'auteur ; le dépôt est public), ni les notes qu'on en a prises. Ni copie, ni longs passages.
 - Une fiche par livre : `livres/<auteur>-<titre-court>.md` : titre, auteur, édition, année ; puis les idées **dites avec ses propres mots**, chacune avec son numéro de page ou de chapitre.
 - Chaque idée utile est **rangée dans le bon fichier** (section 1), en une ou 2 lignes, avec un renvoi à la fiche (« Schell, p. 112 ; fiche : `livres/schell-art-of-game-design.md` »).
 - Un livre n'est pas une étude : niveau 🟡 (pratique de pros) en général, sauf si l'auteur cite une étude qu'on a vérifiée.
