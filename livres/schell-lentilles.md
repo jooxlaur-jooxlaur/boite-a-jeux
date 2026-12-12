@@ -4,10 +4,10 @@ Source : *The Art of Game Design: A Book of Lenses*, 3e édition (« 10e anniver
 
 **Une lentille** = un point de vue sur son jeu, sous forme de quelques questions à se poser. On n'en prend **pas toutes** : à chaque étape, 3 à 5 lentilles de la colonne « Étape », choisies d'après ce qui coince (comme les techniques de Yu-kai Chou).
 
-**Étape** = l'étape de la boîte où elle sert (`SKILL.md`, section 3) : 1 joueur, 3 concevoir, 4 technique, 5 style, 7 vérifier ; « — » = équipe, client, argent (rarement utile ici).
-**Prudence** (choix de la boîte, pas de Schell) : ⚠️ = à manier doucement avec un enfant ou un joueur fragile (fiche, section 4).
+**Étape** = l'étape de la boîte où elle sert (`SKILL.md`, section 3) : 1 joueur, 3 concevoir, 4 technique, 5 style, 6 construire, 7 vérifier ; « — » = équipe, client, argent (rarement utile ici).
+**Fragile** (choix de la boîte, pas de Schell ; même colonne que le catalogue de Yu-kai Chou) : ⚠️ = à manier doucement avec un enfant ou un joueur fragile (fiche, section 4).
 
-| # | Lentille | La question, en bref | Étape | Prudence | Page |
+| # | Lentille | La question, en bref | Étape | Fragile | Page |
 |---|---|---|---|---|---|
 | 1 | Émotion | Quelles émotions je veux, lesquelles le joueur a vraiment, comment combler l'écart ? | 3, 7 | | 19 |
 | 2 | Expérience essentielle | Quelle expérience je veux faire vivre, et qu'est-ce qui en est le cœur ? | 3 | | 22 |

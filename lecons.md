@@ -55,7 +55,7 @@ Va avec `SKILL.md` (même dossier). Lu à l'étape 6. Commencé le 12 décembre 
 
 **Des textes se chevauchent (lettres, nombres, étiquettes).** (7 et 8 décembre 2026)
 - Piège : « 0 chevauchement » dans le test, mais une figure illisible quand même.
-- Parade : un placement qui essaie plusieurs places, les plus difficiles d'abord (méthode des cartographes : Christensen, Marks et Shieber, 1995) ; sinon cacher, jamais empiler.
+- Parade : pour chaque texte, plusieurs places possibles, comparées (méthode des cartographes : Christensen, Marks et Shieber, 1995) ; placer d'abord les textes qui ont le moins de place (choix de ces projets) ; sinon cacher, jamais empiler.
 - Test : lire les vraies boîtes dessinées sur des centaines de cas tirés au hasard, **et regarder les captures**.
 
 **Un signe s'affiche sur l'ordinateur, pas sur le téléphone.** (9 décembre 2026 : ↶ ↷ sur iPhone)

@@ -22,7 +22,7 @@ Exemple rempli (un jeu de maths pour un élève de 5e ; métriques classées, jo
 - **Une boucle de jeu, pas une boucle d'activité** : la fin de la boucle donne envie **et moyen** de rejouer mieux (un booster, un nouvel outil), au lieu d'espérer que le joueur revienne. Récompenser le bien-faire, pas le beaucoup-faire. (Yu-kai Chou, fiche section 4.)
 - **Les vrais choix** : plusieurs façons justes, chacune avec son intérêt. Un seul bon choix déguisé n'est pas un choix.
 - **La difficulté et l'échec** : juste au-dessus du niveau du joueur ; l'échec possible pour de vrai ; après un échec, le joueur voit ce qui manque et sait quoi essayer.
-- **Si le jeu est éducatif** : la notion est **le geste du jeu**, pas une question qui coupe le jeu (« le brocoli trempé dans le chocolat ») ; on ne peut pas réussir sans la comprendre (ni au hasard, ni à l'œil, ni en recopiant).
+- **Si le jeu est éducatif** : la notion est **le geste du jeu**, pas une question qui coupe le jeu (« le brocoli trempé dans le chocolat », Bruckman, 1999) ; on ne peut pas réussir sans la comprendre (ni au hasard, ni à l'œil, ni en recopiant). C'est prouvé (🟢, `joueur.md` section 3) ; mélanger les sortes d'exercices aussi.
 - **Ce qui fait revenir** : une raison d'ouvrir le jeu demain.
 
 Pour décrire tout ça : MDA (les règles → ce qui se passe en jeu → ce qu'on ressent), ou DDE, sa version améliorée. On part du **ressenti** voulu (étape 1), puis on cherche les règles qui le donnent.

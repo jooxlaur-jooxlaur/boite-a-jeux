@@ -31,6 +31,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Intégration intrinsèque (Habgood et Ainsworth, 2011 ; Cutting et Iacovides, 2022) | 🟢 | 2 études contrôlées, dont une pré-enregistrée (210 joueurs) : mieux apprendre quand la notion est le geste du jeu, parce que le joueur y fait attention. Peu d'études. | 12/12/2026 |
 | Transfert (Perkins et Salomon, 1988) | 🟡 | Article de synthèse très cité ; 2 chemins (pratique variée proche du réel ; faire le pont). | 12/12/2026 |
 | Théorie de la variation (Marton) | 🟡 | Théorie d'enseignement (4 façons de faire varier : contraste, généralisation, séparation, fusion) ; utilisée en maths ; un point discuté (2012). | 12/12/2026 |
+| « Brocoli trempé dans le chocolat » (Bruckman, 1999, « Can Educational Be Fun? ») | 🟡 | Exposé d'une chercheuse, très repris : le jeu posé comme un enrobage sur l'exercice. Image, pas une étude ; l'étude, c'est l'intégration intrinsèque. | 12/12/2026 |
+| Placement des étiquettes (Christensen, Marks et Shieber, 1995) | 🟢 | Comparaison mesurée de méthodes pour placer des textes sans chevauchement (ACM Transactions on Graphics). Utilisé dans `lecons.md`, section 2. | 12/12/2026 |
 | *The Art of Failure* (Juul, 2013) | 🟡 | Essai d'un chercheur en jeu vidéo, pas une étude. | 12/12/2026 |
 | 4 clés du plaisir (Lazzaro, 2004) | ⚪ / 🟡 | Étude d'une entreprise (XEODesign) sur des joueurs ; rapport original non lu, échantillon non vérifié ; souvent cité. | 12/12/2026 |
 | Récompenses et envie de faire (Deci, Koestner et Ryan, 1999) | 🟢 | Méta-analyse de 128 études : une récompense matérielle attendue, donnée pour avoir participé, fini ou réussi, baisse l'envie de faire pour le plaisir ; les compliments peuvent l'augmenter (mêmes auteurs, 2001). Débattue (Cameron et Pierce, 1994). L'appliquer aux points d'un jeu = extrapolation (⚪). | 12/12/2026 |
@@ -78,5 +80,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Juul : https://jesperjuul.net/artoffailure/about.html
 - Lazzaro : https://killscreen.com/content/files/xeodesign_whyweplaygames.pdf
 - Juice, Kao et al. 2024 : https://dl.acm.org/doi/full/10.1145/3613904.3642656
+- Bruckman : https://www.toontalk.com/English/easydoit.htm (le titre et l'image ; exposé original non lu)
+- Placement des étiquettes : https://dash.harvard.edu/entities/publication/73120378-7f0c-6bd4-e053-0100007fdf3b
 - Bartle : https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types ; critique 2024 : https://fis.uni-bamberg.de/bitstreams/09856d06-f57b-4b91-8afc-fff28ae1de63/download
 - *The Gamer's Brain* : https://www.routledge.com/The-Gamers-Brain-How-Neuroscience-and-UX-Can-Impact-Video-Game-Design/Hodent/p/book/9780367638184

@@ -32,7 +32,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Les 4 phases : découverte · prise en main · parcours régulier · fin de jeu
 - Les vrais choix du joueur :
 - Difficulté et échec : ce qui se passe quand il échoue
-- Si éducatif : où est la notion dans le geste du jeu
+- Si éducatif : l'apprentissage visé (un seul, écrit précisément) · où est la notion dans le geste du jeu · comment on saura qu'il a appris (niveau de preuve visé, `verifier.md` section 3)
 - Prototype moche joué ? par qui, ce qui a changé :
 - Les grilles passées et ce qu'elles ont trouvé :
 - Accord :

@@ -1,6 +1,6 @@
 ---
 name: boite-a-jeux
-description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, tablette, téléphone, ou autre). À lire avant de proposer, de coder ou de fabriquer quoi que ce soit pour un jeu. 7 étapes dans un ordre fixe ; à chaque étape, un seul fichier à lire, une partie de la fiche du jeu à remplir, l'accord de la personne avant la suite.
+description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, tablette, téléphone, ou autre). À lire avant de proposer, de coder ou de fabriquer quoi que ce soit pour un jeu. 7 étapes dans un ordre fixe ; à chaque étape, le fichier de l'étape à lire, une partie de la fiche du jeu à remplir, l'accord de la personne avant la suite.
 ---
 
 # Boîte à jeux : mode d'emploi pour l'IA
@@ -77,7 +77,7 @@ Chaque étape : lire → proposer → la personne dit oui ou corrige → écrire
 
 | Étape | Lire | Produire (dans `jeu.md`) |
 |---|---|---|
-| **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime, ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
+| **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime (et pourquoi), quel genre de joueur, ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
 | **2. Ça existe déjà ?** | ce fichier (juste en dessous) | les jeux proches trouvés et la décision : tel quel, adapter, s'inspirer, créer |
 | **3. Concevoir le jeu** | `conception.md`, puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir |
 | **4. La technique** | `technique.md` | 2 ou 3 options comparées, le choix et sa raison |

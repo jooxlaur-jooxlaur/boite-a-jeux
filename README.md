@@ -6,7 +6,7 @@ Un mode d'emploi pour toute IA qui aide à créer un jeu (Claude, une autre IA, 
 
 https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/SKILL.md
 
-Avec ce message, par exemple : « Suis ce mode d'emploi pour mon jeu : … ». L'IA y trouve quoi lire à chaque étape ; les autres fichiers sont à la même adresse, avec un autre nom à la fin.
+Avec ce message, par exemple : « Suis ce mode d'emploi pour mon jeu : … ». L'IA y trouve quoi lire à chaque étape ; les autres fichiers sont à la même adresse, avec un autre nom à la fin (les fiches de lecture : `livres/<nom>.md`) ; leur liste complète est dans `SKILL.md`.
 
 Une IA qui n'ouvre pas les liens : lui coller `SKILL.md`, puis le fichier de chaque étape quand elle y arrive.
 
