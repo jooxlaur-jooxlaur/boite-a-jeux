@@ -52,7 +52,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 - Accord :
 
 ## 5. Le style et les ressources        (lu : style.md)
-- L'interface (style.md section 0) : gestes · informations classées et leur canal · sons de retour · modes · musique de référence · atmosphère en 3 mots
+- L'interface (style.md section 0) : gestes · informations classées et leur canal · les états de chaque élément (bloqué, prêt, fait…) · les 3C si jeu d'action · sons de retour · modes · musique de référence · atmosphère en 3 mots
 - Les 3 planches et celle choisie :
 - Fichier du style (design tokens) :
 - Ressources : voir CREDITS.md

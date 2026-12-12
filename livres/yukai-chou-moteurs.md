@@ -13,6 +13,7 @@
 - **Partir de ce qu'on veut faire ressentir, puis choisir l'élément de jeu**, jamais l'inverse (L14, L35). Un jeu avec points, badges et classements peut ennuyer ; le même badge peut rendre fier ou vexer : c'est le moteur qui compte, pas l'élément.
 - Le jeu vidéo sait le faire parce que personne n'est obligé de jouer : dès que ce n'est plus amusant, on part (L14). Conception « parc d'attractions » (sentiments, peurs, envies) et non « usine » (efficacité seule).
 - **Le joueur veut se sentir intelligent**, pas utiliser un produit intelligent (L35).
+- **Exemples réels cités par Yu-kai** (L34), à regarder à l'étape 2 (« ça existe déjà ? ») : *DragonBox* (l'algèbre en jeu), *Foldit* (des joueurs aident la recherche), *Pain Squad* (des enfants malades notent leur douleur dans une mission), *Zombies, Run!* (courir pour fuir), une loterie qui récompense les conducteurs prudents. ⚪ : leurs résultats ne sont pas revérifiés ici.
 
 ## 2. Les 8 moteurs
 

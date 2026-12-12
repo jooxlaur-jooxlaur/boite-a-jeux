@@ -16,6 +16,7 @@ Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapit
 **Étape 1 (le joueur)**
 - Penser au joueur, pas au jeu : ce qu'il aime, n'aime pas, attend (lentille 19, p131). Mieux que d'y penser : **le regarder jouer**.
 - Les 8 plaisirs de LeBlanc (p133) : sensation, rêve (être quelqu'un d'autre), récit, défi, être ensemble, découvrir, s'exprimer, quitter le monde réel le temps du jeu. Puis les 4 types de Bartle (p135). Schell prévient lui-même que **ces listes ont des trous** (p135) : des pistes, pas un classement.
+- **Le lieu** (chapitre 3, p26-32 ; lentille 3) : les techniques changent, les lieux de jeu restent (le coin du feu devenu l'écran du salon, l'établi, le coin lecture où la tablette s'est imposée, la table de jeu, la cour de récréation, partout). **L'âge** (chapitre 9, p125-126) et les **tendances filles / garçons** prises comme outils pour inclure, jamais pour décider (p126-130). Règles courtes : `joueur.md` section 1.
 - **Énoncer le problème** avant tout (lentille 14, p79) : quel changement veut-on ? un jeu est-il la bonne réponse ? comment saura-t-on que c'est réussi ?
 
 **Étape 3 (concevoir)**
