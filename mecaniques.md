@@ -1,6 +1,6 @@
 # Les mécaniques : règles, buts, hasard, équilibre, récompenses, énigmes
 
-Lu à l'étape 3, **après** `conception.md` lu en entier et **avant** sa section 5 (la sortie), quand on décide les règles du jeu ; relu à l'étape 7 quand un essai montre que le jeu ennuie, frustre ou se « résout ». Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
+Lu à l'étape 3, **après** `conception.md` lu en entier et **avant** sa section 5 (la sortie) ; ensuite, `histoire-monde.md` ; quand on décide les règles du jeu ; relu à l'étape 7 quand un essai montre que le jeu ennuie, frustre ou se « résout ». Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
 Sources : Schell (🟡, fiche `livres/schell-mecaniques.md`, pages entre parenthèses), Hodent (🟡, `livres/hodent-engagement.md` et `livres/hodent-gamers-brain.md`), Yu-kai Chou (⚪ / 🟡, `livres/yukai-chou-octalysis.md`). Les règles marquées « boîte » sont des choix de la boîte pour un joueur fragile.
 
 **Comment s'en servir** : pour chaque section, répondre aux questions **dans la partie 3 de `jeu.md`** (une ligne suffit). Une question sans réponse = un trou dans la conception. Une décision qui coince : 3 à 5 lentilles de ce domaine (n° 21 à 58 de `livres/schell-lentilles.md`), jamais toutes.

@@ -21,7 +21,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | AGENTS.md, Agent Skills (SKILL.md) | 🟡 | Formats ouverts de consignes pour IA, confiés à l'Agentic AI Foundation (Linux Foundation). | 12/12/2026 |
 | GameFlow (Sweetser et Wyeth, 2005) | 🟡 | Modèle du plaisir de jouer tiré du Flow ; très utilisé en recherche ; validé d'abord sur 2 jeux de stratégie par des experts ; complété en 2012 (165 critères). Sert à relire un jeu, ne remplace pas un test avec des joueurs. | 12/12/2026 |
 | PLAY (Desurvire et Wiberg, 2009) | 🟡 | Critères de jouabilité, tirés de 54 joueurs notant des jeux bien et mal notés ; à adapter au jeu (sauter ce qui ne le concerne pas). | 12/12/2026 |
-| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; 116 lentilles ; pas une étude. Fiches : `livres/schell-art-of-game-design.md`, `livres/schell-mecaniques.md` (ch. 10-14), `livres/schell-lentilles.md`. | 12/12/2026 |
+| Lentilles de Jesse Schell (*The Art of Game Design*, 3e éd., 2019) | 🟡 | Livre de référence des concepteurs (payant) ; 116 lentilles ; pas une étude. Fiches : `livres/schell-art-of-game-design.md`, `livres/schell-mecaniques.md` (ch. 10-14), `livres/schell-histoire-monde.md` (ch. 15-23), `livres/schell-lentilles.md`. | 12/12/2026 |
 | 6 questions après la partie (Shawn Patton, dans Schell p493) | 🟡 | Pratique d'un studio (Schell Games), pas une étude. | 12/12/2026 |
 | Grille « Envie » (étape 7) | ⚪ | Grille maison, née des essais de ces projets ; jamais confrontée à une étude. | 12/12/2026 |
 | Styles d'apprentissage, VAK / VAKOG (« apprendre selon son profil visuel, auditif, kinesthésique ») | ❌ | Mythe selon les grandes revues (Pashler et al., 2008) ; une méta-analyse de 2025 relance le débat. Donner un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). | 12/12/2026 |
@@ -50,6 +50,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Hiérarchie des besoins (Maslow, 1943 ; « pyramide ») | ⚪ | Très connue ; la revue de Wahba et Bridwell (1976) ne trouve pas de soutien constant à une hiérarchie ; Hodent la dit critiquée. Schell s'en sert pour parler du jeu à plusieurs (`livres/schell-mecaniques.md`). Pour en parler, pas pour décider. | 12/12/2026 |
 | Peur de perdre, théorie des perspectives (Kahneman et Tversky, 1979) | 🟢 | Retrouvée en 2020 (Ruggeri et al., 4 098 personnes, 19 pays : 12 contrastes sur 13, effets un peu plus faibles). Perdre pèse plus que gagner : on prend des risques pour éviter une perte. Citée par Schell (p205) et Hodent (p89). | 12/12/2026 |
 | Récompense variable (rythmes de renforcement, Ferster et Skinner, 1957) | 🟢 chez l'animal | Une récompense imprévisible fait répondre plus et plus longtemps qu'une fixe : résultat classique des laboratoires (livre de référence ; chiffres de l'original non relus). C'est aussi la mécanique des machines à sous : prudence avec un enfant (`livres/hodent-gamers-brain.md`). | 12/12/2026 |
+| Cerveau en 3 couches, « cerveau reptilien » (MacLean, années 1960-1990) | ❌ | Abandonné par les neurosciences : le cerveau ne s'est pas construit en couches empilées (Cesario, Johnson et Eisthen, 2020). Schell s'en sert pour expliquer les jeux « primitifs » (p281-282, `livres/schell-histoire-monde.md`) : garder l'idée (un geste simple accroche vite), pas l'explication. | 12/12/2026 |
+| Vallée de l'étrange (Mori, 1970) | 🟡 | Hypothèse d'un roboticien ; la revue de Kätsyri et al. (2015) ne trouve pas de soutien constant à la version simple (« plus humain = plus de malaise »), mais un soutien net quand des indices se contredisent (peau réaliste, yeux de dessin animé). Schell (p392-393) : rester du côté du dessin. | 12/12/2026 |
 | Principe du progrès (Amabile et Kramer, 2011) | 🟡 | Journaux de bord de 238 employés (26 équipes, 7 entreprises, près de 12 000 journées) : les meilleures journées sont d'abord celles où l'on avance. Un lien, pas une cause prouvée. Schell le cite sans le nommer (p258). | 12/12/2026 |
 
 ## 2. Sources
@@ -73,6 +75,8 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Agent Skills : https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
 - Styles d'apprentissage : https://pubmed.ncbi.nlm.nih.gov/26162104/ et https://link.springer.com/article/10.1007/s10648-025-10002-w
 - Long texte et IA (Liu et al., 2023) : https://arxiv.org/abs/2307.03172
+- Vallée de l'étrange, revue (Kätsyri et al., 2015) : https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00390/full
+- Cerveau reptilien, critique (Cesario et al., 2020) : https://www.psychologicalscience.org/journals/current-directions/0963721420917687/
 - Phaser, modèles officiels : https://github.com/phaserjs/create-game
 - GDevelop : https://gdevelop.io/features
 - GodotPrompter : https://jame581.itch.io/godotprompter

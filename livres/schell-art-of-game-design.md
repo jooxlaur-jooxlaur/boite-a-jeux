@@ -2,7 +2,7 @@
 
 Source : *The Art of Game Design: A Book of Lenses*, 3e édition (« 10e anniversaire »), CRC Press, 2019 ; lu sur l'exemplaire de la personne, **pas dans ce dépôt** (livre payant). Tout est **dans mes mots**, avec la page du livre (pXX). Lu et résumé le 12 décembre 2026.
 Niveau de preuve : 🟡 (concepteur et enseignant reconnu, Carnegie Mellon ; un livre de métier, pas une étude ; Schell cite parfois des études, sans les détailler).
-Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapitres 10 à 14 (tête du joueur, motivation, mécaniques, équilibre, énigmes), en détail : `schell-mecaniques.md`.
+Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapitres 10 à 14 (tête du joueur, motivation, mécaniques, équilibre, énigmes), en détail : `schell-mecaniques.md`. Chapitres 15 à 23 (interface, courbe d'intérêt, histoire, contrôle indirect, monde, personnages, espaces, présence, esthétique) : `schell-histoire-monde.md`.
 
 ## 1. L'idée du livre
 
@@ -24,10 +24,9 @@ Catalogue des 116 lentilles, rangées par étape : `schell-lentilles.md`. Chapit
 - **Commencer par les risques** (lentille 16, p108) : lister ce qui pourrait rater, et faire d'abord le prototype qui répond au plus gros.
 - **10 conseils pour les prototypes** (p109-114), les plus utiles ici : chaque prototype répond à **une question** ; oublier la qualité ; ne pas s'y attacher ; le plus gros risque d'abord ; **pas forcément numérique** (papier), pas forcément interactif (un dessin, une animation) ; **faire le jouet d'abord** (un objet amusant à manipuler, avant les règles, lentille 17).
 - **Équilibrer, récompenser plutôt que punir, les 10 principes des énigmes** (p211-265) : résumés dans `schell-mecaniques.md` (sections 4 et 5).
-- **La courbe d'intérêt** (p299-305) : un début qui accroche, une montée avec des pauses, une fin plus forte que tout. Elle se dessine à partir des **moments forts** (lentille 68).
-- **Amener sans forcer** (contrôle indirect, p343-354) : contraintes, buts, interface, dessin, personnages, musique font faire au joueur ce qu'il faut, en le laissant se sentir libre.
+- **La courbe d'intérêt, amener sans forcer (contrôle indirect), histoire, monde, personnages, lieux** (p297-409) : résumés dans `schell-histoire-monde.md` (sections 2 à 7).
 
-**Étape 5 (style)** : une interface qui se fait oublier (lentille 62) ; une réponse vivante à chaque geste, le « jus » (lentille 64, p280) ; chaque information sur le canal qui lui va (couleur, son, place : lentille 66, p283-287) ; le moins de modes possible, bien distincts (p288).
+**Étape 5 (style)** : l'interface, la présence et l'esthétique (p267-295, p411-435) : résumées dans `schell-histoire-monde.md` (sections 1, 8, 9).
 
 **Étape 7 (vérifier)**
 - **Essais avec des joueurs** (chapitre 28, p479-495) : savoir pourquoi on teste, qui, quand, où, ce qu'on cherche (ce qu'on sait chercher, et ce qu'on ne savait pas), comment on le recueille (lentille 103).

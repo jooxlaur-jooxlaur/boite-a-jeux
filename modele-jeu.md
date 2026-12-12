@@ -25,7 +25,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Décision : tel quel / adapter / s'inspirer / créer, parce que …
 - Accord :
 
-## 3. La conception                      (lu : conception.md, mecaniques.md, joueur.md « Vérifier une idée »)
+## 3. La conception                      (lu : conception.md, mecaniques.md, histoire-monde.md, joueur.md « Vérifier une idée »)
 - Tableau de bord : 1. ce que le jeu doit changer (classé) · 2. les joueurs (moteurs, ce qui les retient) · 3. actions désirées par phase · 4. retours · 5. récompenses
 - Idées gardées (force × facilité) :
 - Boucle courte (le geste répété) :
@@ -34,6 +34,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Les vrais choix du joueur :
 - Difficulté et échec : ce qui se passe quand il échoue
 - Les règles (mecaniques.md) : verbes · le but en une ligne · compétences demandées · espace, temps (chrono ?), ce qui est caché · comment il apprend les règles · place du hasard · les 12 équilibres (une ligne chacun) · récompenses et échecs · économie (s'il y en a une) · énigmes et leurs indices
+- Le parcours (histoire-monde.md) : la courbe d'intérêt d'une séance (moments forts, creux) · ce qu'on veut qu'il fasse et comment on l'y amène sans forcer · histoire oui / non (si oui : rêve → actions → économie → monde → histoire) · le souhait que réalise le monde · personnages (fonction, 3 traits) · forme de l'espace et repères
 - Si éducatif : l'apprentissage visé (un seul, écrit précisément) · plan d'apprentissage (une ligne par chose à apprendre : priorité, difficulté, pourquoi pour lui, comment) · où est la notion dans le geste du jeu · comment on saura qu'il a appris (niveau de preuve visé, `verifier.md` section 3)
 - Prototype moche joué ? par qui, ce qui a changé :
 - Les grilles passées et ce qu'elles ont trouvé :
@@ -45,6 +46,7 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Accord :
 
 ## 5. Le style et les ressources        (lu : style.md)
+- L'interface (style.md section 0) : gestes · informations classées et leur canal · sons de retour · modes · musique de référence · atmosphère en 3 mots
 - Les 3 planches et celle choisie :
 - Fichier du style (design tokens) :
 - Ressources : voir CREDITS.md
@@ -54,9 +56,10 @@ Mis à jour le : <date> · Étape en cours : <1 à 7>
 - Fait :
 - Reste :
 
-## 7. Vérification                       (lu : verifier.md, joueur.md)
+## 7. Vérification                       (lu : verifier.md, joueur.md ; mecaniques.md, histoire-monde.md si besoin)
 - Couches passées (1 à 6) et ce qu'elles ont trouvé :
 - Réponses du joueur aux 6 questions après la partie :
+- Courbe d'intérêt dessinée par le joueur (ou l'adulte) comparée à celle voulue :
 - Jeu éducatif, a-t-il appris ? niveau de preuve atteint :
 - Corrigé :
 - Reste :
