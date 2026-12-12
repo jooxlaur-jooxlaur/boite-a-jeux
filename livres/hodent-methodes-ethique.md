@@ -22,9 +22,9 @@ Son 2e livre (*What UX Is Really About*) redit ces chapitres plus court ; ce qu'
 
 | Méthode | Pour quoi | Combien de joueurs (p) |
 |---|---|---|
-| **Analyse de tâche** | Une action précise (viser, trier des cartes pour ranger un menu) ; on mesure le temps, les erreurs ; salle d'essai vide (« gym level ») | 15 conseillés, seul à seul (p205) |
+| **Analyse de tâche** | Une action précise (viser, construire un paquet de cartes ; avant de coder, des cartes en papier à trier) ; on mesure le temps, les erreurs ; salle d'essai vide (« gym level ») | Au moins 15 conseillés, seul à seul (p205) |
 | **Test d'utilisabilité** | Une partie du jeu ; ce qui manque peut être **sur papier** | ~6, ensemble (p205) |
-| **Penser à voix haute** | Ce qu'il comprend en voyant l'écran. Dire « il n'y a pas de mauvaise façon » ; s'il se tait : « qu'en penses-tu ? » ; **redire ses derniers mots** plutôt que répondre. Parler aide à réussir : noter **le temps**, pas la réussite | ~6, seul à seul (p205-206) |
+| **Penser à voix haute** | Ce qu'il comprend en voyant l'écran. Dire « il n'y a pas de mauvaise façon » ; il peut poser ses questions, on n'y répond pas : « qu'en penses-tu ? » ; s'il s'arrête au milieu d'une phrase, **redire ses derniers mots** (ne pas la finir pour lui). Parler aide à réussir : noter **le temps**, pas la réussite | ~6, seul à seul (p205-206) |
 | **Partie complète** | L'envie de jouer sur la durée, où il lâche | Le plus possible, plusieurs jours (p206) |
 | **Essai par l'équipe** | Ce n'est pas un test : une « revue de conception interne » (Fullerton) | (p206) |
 | **RITE** (Medlock et al. 2002) | On corrige **après chaque joueur**, le suivant teste la version corrigée | Peu ; entre collègues = plus biaisé (p211-212) |
@@ -34,7 +34,7 @@ Son 2e livre (*What UX Is Really About*) redit ces chapitres plus court ; ce qu'
 - **Questionnaires** (p210-211) : l'introspection trompe. Questions **précises** : les 3 choses aimées et les 3 détestées, et pourquoi ; « comment le décrirais-tu à un ami ? » ; **questions de connaissance** (« à quoi sert cet élément ? », sur une capture d'écran). Une question à la fois, jamais orientée, échelle de 1 à 7 (ou 1 à 5). Questionnaires déjà prêts : PXI, FSS, GEQ, IEQ, PENS (payant) ; les 3 derniers mesurent à peu près la même chose (Denisova et al. 2016). Court, avec une barre de progression.
 - **Compte rendu** (p209-210) : chaque problème = ce qui s'est passé, **sa cause** (quel pilier, `hodent-utilisabilite.md`), des pistes (pas des ordres), sa **gravité** (bloquant, moyen, faible ; plus grave s'il touche le cœur du jeu). Dire aussi **ce qui marche**. Fêter les corrections.
 - **Personas** (Cooper 2004, p212) : un joueur type inventé d'après des **vraies observations**, pour garder en tête pour qui on fait. Pièges : en faire un cliché ; le réutiliser d'un jeu à l'autre (Goodwin 2009) ; prendre un « type de joueur » pour un persona. Un « anti-persona » dit pour qui on ne fait pas.
-- **Tester soi-même** (p213) : avec des **inconnus**, pas amis ni famille : « ils t'aiment, ils feront plus d'efforts pour comprendre ».
+- **Tester soi-même** (p213) : avec des **inconnus**, pas amis ni famille : ils t'apprécient, donc ils font plus d'efforts pour comprendre et critiquent moins.
 
 ## 2. Les chiffres du jeu en ligne (ch. 15, p215-224)
 
@@ -68,7 +68,7 @@ Son 2e livre (*What UX Is Really About*) redit ces chapitres plus court ; ce qu'
   - **coup de pouce** (« nudge ») : pousser vers ce qui est bon pour la personne ou pour tous ;
   - **mauvaise UX** : gêne non voulue. **Si on la voit et qu'on ne la corrige pas, elle devient un piège** ;
   - **bonne UX** : gagnant-gagnant.
-- Exemples (p238-239) : taper « DELETE » pour effacer son personnage = éviter une erreur (bonne UX) ; le personnage qui **pleure** pendant qu'on l'efface = culpabiliser (piège). La culpabilité au service d'une œuvre (le jeu de plateau *Train*, B. Romero) n'est pas un piège.
+- Exemples (p238-239) : dans *World of Warcraft*, taper « DELETE » pour effacer son personnage = éviter une erreur (bonne UX) ; **si** le personnage **pleurait** pendant qu'on l'efface, ce serait culpabiliser (piège ; exemple imaginé par Hodent). La culpabilité au service d'une œuvre (le jeu de plateau *Train*, B. Romero) n'est pas un piège.
 - **Biais du statu quo** (p237) : presque personne ne change un réglage par défaut. Case à cocher pour **recevoir** (on choisit) = respect ; case à cocher pour **ne pas recevoir** = piège.
 - **Règle simple** (p241) : la pression sert-elle **le jeu**, et le joueur la connaît-il ? (perdre ses âmes dans *Dark Souls* : oui, et le joueur le sait). Ou sert-elle **à faire payer ou revenir** ? Alors c'est un piège.
 - **Pièges à refuser, surtout pour les moins de 18 ans** (p241) :

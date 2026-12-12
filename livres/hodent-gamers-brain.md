@@ -54,7 +54,7 @@ Aussi : le test MBTI n'est pas validé (p11) ; le seul modèle de personnalité 
 
 - **Un projecteur** (p53) : on éclaire peu de choses, le reste est filtré. **Faire 2 choses à la fois coûte plus** que les 2 séparément (il faut aussi les coordonner, p54-55).
 - **Charge cognitive** (p54, Sweller ; mise à jour Kalyuga et Plass 2025) : une tâche nouvelle prend beaucoup d'attention ; trop de charge = **on n'apprend plus**. C'est pendant le début du jeu que le risque est le plus grand.
-- **Cécité d'inattention** (p56-57) : concentré, on ne voit pas un gorille qui traverse l'écran (Simons et Chabris 1999). Afficher une information **ne garantit pas** qu'elle soit vue.
+- **Cécité d'inattention** (p56-57) : concentrés sur une tâche, environ la moitié des gens ne voient pas un gorille qui traverse l'écran (Simons et Chabris 1999). Afficher une information **ne garantit pas** qu'elle soit vue.
 - **La peinture jaune n'est pas bête** (p57-58) : un repère très visible pour le chemin libère l'attention pour le vrai défi, si le défi n'est pas de trouver son chemin.
 - **À éviter pendant qu'il apprend** (p61) : une aide sur un geste pendant qu'il en fait un autre ; un texte pendant qu'un personnage parle d'autre chose ; **un seul sens** pour une info importante (toujours image **et** son, aussi pour l'accessibilité) ; un message qui **disparaît tout seul** ; un geste clé seulement expliqué par écrit ; trop d'infos à la fois.
 - **Attirer l'œil** (p61) : ce qui tranche (couleur, mouvement, son) se voit mieux ; mais rien ne passe si l'attention est prise ailleurs.

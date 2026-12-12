@@ -23,7 +23,7 @@ Elle le redit à la fin : son cadre **n'est pas validé par des études** ; c'es
   - IA qui **apprend sur des données** (réseaux de neurones, grands modèles de langage) : une **boîte noire**, dure à expliquer et à corriger.
 - **Dans les jeux, presque toute l'IA est à règles** (fantômes de Pac-Man, ennemis, génération de niveaux) : le créateur veut maîtriser l'expérience, et une boîte noire se corrige mal (p266-267).
 - **Données biaisées → décisions biaisées** (« garbage in, garbage out », p261-262) : distributeur de savon qui ne voit pas les peaux foncées ; outil de tri de CV d'Amazon qui écartait les femmes (arrêté en 2018) ; un modèle d'hôpital qui concluait que l'asthme protège de la pneumonie, alors que les asthmatiques allaient **directement** en soins intensifs (lien ≠ cause, p262).
-- **Un modèle de langage donne une réponse plausible, pas forcément vraie** (p263-264) : il invente des livres et des articles qui n'existent pas (Emsley 2023), il est mauvais en calcul. Selon un patron d'entreprise d'IA cité par le *New York Times*, ces inventions **ne disparaîtront jamais** (p264).
+- **Un modèle de langage donne une réponse plausible, pas forcément vraie** (p263-264) : il invente des livres et des articles qui n'existent pas (Emsley 2023), il est mauvais en calcul. Selon un ancien cadre de Google, patron d'une entreprise d'IA, cité par le *New York Times* (Metz et Weise 2025), ces inventions **ne disparaîtront jamais** (p264).
 - **Biais d'automatisation** (p264) : quand une machine décide, l'humain surveille moins. Dans une simulation, **75 %** des pilotes coupent le mauvais moteur sur une fausse alerte de l'automate, contre **25 %** avec une liste papier (cité par Narayanan et Kapoor 2024).
 - Personnages qui parlent grâce à un modèle de langage : il a fallu beaucoup de garde-fous (NEO NPC d'Ubisoft, 2024), et le Dark Vador de *Fortnite* (2025) a été poussé par des joueurs à dire des insultes (p267). Les chatbots créent des liens forts et font dire des choses intimes (ELIZA, p267).
 - **Usages prometteurs** (p268) : difficulté qui s'ajuste au joueur, personnages crédibles, génération de contenu.
@@ -33,7 +33,7 @@ Elle le redit à la fin : son cadre **n'est pas validé par des études** ; c'es
 
 - **La méthode ne change pas** ; les habitudes des gens, si (balayer, pincer, l'icône à 3 traits). Se demander : qu'est-ce que mon public connaît déjà ? Partir de là, puis **tester** (p252).
 - **Réalité augmentée** = faire attention au jeu **et** au monde réel en même temps : dangereux dans la rue (*Pokémon GO* : environ 150 000 accidents de la route estimés les 148 premiers jours, Faccio et McConnell 2018, p257). Définir où l'on peut jouer sans risque.
-- **Réalité virtuelle** (p253-256) : mal des transports (l'œil voit bouger, le corps est immobile ; se téléporter plutôt que marcher, un décor fixe), bras fatigués en moins de 10 secondes levés, infos plutôt **dans le monde du jeu** qu'en surimpression. Après un test, laisser au moins 45 minutes avant de conduire.
+- **Réalité virtuelle** (p253-256) : mal des transports (l'œil voit bouger, le corps est immobile ; se téléporter plutôt que marcher, un décor fixe), bras levés qui peuvent fatiguer dès 10 secondes, infos plutôt **dans le monde du jeu** qu'en surimpression. Après un test, laisser au moins 45 minutes avant de conduire.
 
 ## 4. Le résumé de tout le livre (ch. 19, p275-278)
 

@@ -28,7 +28,7 @@ Niveau de preuve : 🟡 (même autrice que *The Gamer's Brain* ; livre court pou
   - **Fitts** et **Hick** (`hodent-utilisabilite.md`) ;
   - **Pareto, 80/20** : 80 % de l'usage touche 20 % des fonctions ; ces 20 % en avant, le reste rangé (la page d'accueil de Google : une seule case) ;
   - **Effet Von Restorff** : ce qui tranche sur le reste se retient mieux. **Si tout veut attirer l'œil, rien ne ressort.**
-- **Modèle mental** (§3.3.3) : le thermostat poussé à 25 °C ne chauffe pas plus vite, il chauffe aussi longtemps ; on croit pourtant que si. Le bouton « retour » d'un navigateur ne fait pas toujours ce qu'on croit. Le concepteur doit **montrer comment ça marche**, pas supposer qu'on le sait.
+- **Modèle mental** (§3.3.3) : le thermostat poussé à 25 °C ne fait pas arriver la pièce plus vite à 20 °C ; on croit pourtant que si (exemple de Norman). Le bouton « retour » d'un navigateur ne fait pas toujours ce qu'on croit. Le concepteur doit **montrer comment ça marche**, pas supposer qu'on le sait.
 - **Personnalité** (§3.2.4) : la pyramide de Maslow est critiquée (pas de hiérarchie des besoins) ; le test MBTI n'a **pas de validité** (Pittenger 1993) ; le Big Five est le modèle le plus solide, et ne prédit pas le comportement d'une personne.
 - **Effet esthétique-utilisabilité** (§3.5) : un bel écran fait pardonner de **petits** défauts, jamais un gros.
 - **Tout produit n'a pas besoin d'« engager »** (§3.5) : on ne veut pas passer du temps dans un agenda, on veut y passer **le moins de temps possible**. L'envie de jouer compte pour un jeu, pas pour un outil.
@@ -41,7 +41,7 @@ Niveau de preuve : 🟡 (même autrice que *The Gamer's Brain* ; livre court pou
 - « **Les gens ne veulent pas une perceuse, ni un trou : ils veulent poser une étagère** » (Norman, §4.2.2). Partir du but, pas des fonctions.
 - **Parcours de l'utilisateur** (§4.2.3) : l'histoire d'une personne type, ce qu'elle fait, pense et ressent à chaque moment, du 1er contact à l'aide. **Schéma des écrans** (§4.2.4) : chaque chemin, **erreurs comprises**, pour ne rien oublier. **Maquette fil de fer** (§4.2.5) : des boîtes en noir et blanc, d'abord à la main.
 - **Prototypes** (§4.2.6) : **en largeur** (tout le produit, en surface), **en profondeur** (une fonction, en entier), **en T** (les deux). **Pas trop beau trop tôt** : on s'y attache, on n'ose plus tout changer, et les autres croient que c'est presque fini.
-- **Test d'utilisabilité** (§4.3.2) : 5 à 8 personnes suffisent pour trouver l'essentiel des problèmes (Nielsen 2000), à condition de varier les profils pour l'accessibilité. Questions **objectives** (« que veut dire ce bouton ? montre-moi comment… »), pas « as-tu trouvé ça efficace ? ».
+- **Test d'utilisabilité** (§4.3.2) : 5 personnes suffisent pour trouver l'essentiel des problèmes d'une version (Nielsen 2000) ; plus, sur la même version, coûte plus sans apprendre beaucoup plus. Varier les profils, pour l'accessibilité. Questions **objectives** (« que veut dire ce bouton ? montre-moi comment… »), pas « as-tu trouvé ça efficace ? ».
 - **Questionnaire** (§4.3.6) : les gens savent mal **pourquoi** ils ressentent quelque chose, et prévoient mal ce qu'ils feront. **Ne jamais demander « l'achèterais-tu ? »** ni « que voudrais-tu ? ».
 - **Étude sur le terrain** (§4.3.1) : aller voir les gens là où ils vivent ou travaillent ; c'est la base des personas (`hodent-methodes-ethique.md`).
 - **Les créateurs surévaluent ce qu'ils ont fait** (effet IKEA, §4.3) : c'est une raison de faire tester par quelqu'un d'autre.

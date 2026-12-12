@@ -41,10 +41,10 @@ Grille maison (⚪, `grilles.md`). La personne, en 2 minutes de jeu :
 Règles de Celia Hodent (🟡, pratique de métier ; fiche `livres/hodent-methodes-ethique.md`, section 1) :
 - Avant : écrire **la question** du test (« trouve-t-il seul comment construire ? »). Un joueur qui **ne connaît pas** le jeu ; si possible pas un proche (il se force pour faire plaisir).
 - Lui dire : **« C'est le jeu qu'on teste, pas toi. Tout ce qui te gêne nous aide. »** Sinon il cache ce qu'il ne comprend pas.
-- Pendant : ne pas aider, ne pas réagir (ni rire, ni soupir, ni « bravo »). Lui demander de **dire à voix haute** ce qu'il pense ; s'il se tait : « qu'en penses-tu ? » ; s'il demande, redire ses derniers mots plutôt que répondre.
+- Pendant : ne pas aider, ne pas réagir (ni rire, ni soupir, ni « bravo »). Lui demander de **dire à voix haute** ce qu'il pense ; s'il pose une question, ne pas répondre : « qu'en penses-tu ? » ; s'il s'arrête au milieu d'une phrase, redire ses derniers mots (ne pas la finir pour lui).
 - **Noter ce qu'on voit, pas ce qu'on devine** : « reste 20 secondes sur le menu », pas « le menu est trop dur ».
-- Grille d'observation du flow (Tordet et al., 2021, 🟡) : concentration de 0 à 4 (il parle au jeu), plaisir de 0 à 3 (« oui ! »), frustration de 0 à 3 (« non ! »). Validée sur des adultes (50 joueurs) ; avec un enfant, un repère, pas une mesure.
-- Après : des **questions précises**, jamais « c'était clair ? » (presque tous disent oui) : « à quoi sert ce bouton ? », « quel est ton but maintenant ? » ; jamais « tu l'achèterais ? » (on prévoit mal ce qu'on fera).
+- Grille d'observation du flow (Tordet et al., 2021, 🟡) : concentration de 0 à 4 (4 = absorbé, il parle au jeu), plaisir de 0 à 3 (« oui ! »), frustration de 0 à 3 (« non ! »). Validée sur des adultes (50 joueurs) ; avec un enfant, un repère, pas une mesure.
+- Après : des **questions précises**, jamais « c'était clair ? » (presque tous disent oui, Hodent p180) : « à quoi sert ce bouton ? », « quel est ton but maintenant ? » ; jamais « tu l'achèterais ? » (on prévoit mal ce qu'on fera).
 - Peu de joueurs : **corriger après chaque joueur**, le suivant teste la version corrigée (méthode RITE, Medlock et al., 2002).
 - Le compte rendu : chaque problème, **sa cause** (quel pilier), une piste, sa gravité (bloquant, gênant, détail) ; et **ce qui marche**, à ne pas casser.
 - Un résultat sur 3 joueurs est un **indice**, pas une preuve : le dire comme ça dans `jeu.md`.
