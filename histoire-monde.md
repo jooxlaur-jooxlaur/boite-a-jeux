@@ -72,3 +72,5 @@ But : le joueur fait ce qu'il faut **en se sentant libre** (lentille 79, p343). 
 - les personnages : fonction, 3 traits chacun ;
 - la forme de l'espace et ses repères.
 L'interface, le son et l'ambiance se décident à l'étape 5 (`style.md`, section 0).
+
+Ensuite : `ensemble.md` si le jeu ne se joue pas seul (un adulte à côté, 2 joueurs ou plus, une classe) ; sinon retour à `conception.md`, section 5.

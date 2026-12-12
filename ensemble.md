@@ -41,6 +41,6 @@ Les 5 raisons de Schell (p439-440) :
 
 ## 6. La sortie
 
-Dans `jeu.md` partie 3, la ligne « Jouer ensemble » : la raison (section 1) · le rôle de l'adulte · ce que chacun fait que l'autre ne fait pas · comment on évite la nuisance · ce qui est refusé (section 4) et pourquoi.
+Dans `jeu.md` partie 3, la ligne « Jouer ensemble » : la raison (section 1) · le rôle de l'adulte · ce que chacun fait que l'autre ne fait pas · comment on évite la nuisance · ce qui est refusé (section 4) et pourquoi. Puis retour à `conception.md`, section 5.
 
 Lentilles utiles (catalogue `livres/schell-lentilles.md`) : 95 Spectateur, 96 Amitié, 97 S'exprimer, 98 Communauté, 99 Nuire aux autres.

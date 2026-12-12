@@ -8,7 +8,7 @@ En mots simples, à la personne :
 - **Qui joue, qui choisit** : souvent l'élève joue et l'adulte (ou le parent) choisit ; leurs besoins diffèrent (Hodent, `livres/hodent-what-ux.md` section 1).
 - **Pour qui** : âge, ce qu'il aime (jeux, sports, séries), ses besoins (dys, TDAH, malvoyance…), **ce qui le fait décrocher**.
 - **Joueur fragile ?** (peur d'échouer, élève en difficulté, a déjà lâché après un échec) → section 2.
-- **Où et comment** : appareils, doigt / souris / clavier, seul ou à plusieurs, maison ou classe, combien de minutes.
+- **Où et comment** : appareils, doigt / souris / clavier, maison ou classe, combien de minutes ; **seul, à plusieurs, ou avec un adulte à côté** (qui regarde, aide ou joue) : dans les 2 derniers cas, `ensemble.md` sera lu à l'étape 3.
 - **Le but** : apprendre quoi, ou seulement s'amuser.
 - **Ce qu'il doit ressentir** : défi, création, découverte, être avec les autres…
 - **Ce qu'il rêve d'être ou de faire** (voler, construire, soigner, commander un bateau…) : le jeu se construit à partir de ce rêve (Schell, lentille 83 ; `histoire-monde.md` section 3).

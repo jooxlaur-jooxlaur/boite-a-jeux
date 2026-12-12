@@ -88,4 +88,4 @@ Une énigme = ce qui fait s'arrêter et réfléchir ; une fois résolue, on ne l
 
 ## 9. La sortie
 
-Dans la partie 3 de `jeu.md` : les verbes, le but en une ligne, les compétences demandées, l'espace, le temps (chrono ou non), ce qui est caché, comment il apprend les règles, la place du hasard, les 12 équilibres (une ligne chacun), récompenses et échecs, l'économie s'il y en a une, les énigmes et leurs indices. Puis retour à `conception.md`, section 5.
+Dans la partie 3 de `jeu.md` : les verbes, le but en une ligne, les compétences demandées, l'espace, le temps (chrono ou non), ce qui est caché, comment il apprend les règles, la place du hasard, les 12 équilibres (une ligne chacun), récompenses et échecs, l'économie s'il y en a une, les énigmes et leurs indices. Puis `histoire-monde.md` (pour tout jeu).

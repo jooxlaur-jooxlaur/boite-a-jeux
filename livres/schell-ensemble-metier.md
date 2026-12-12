@@ -49,6 +49,7 @@ Fiche générale (idée du livre, méthode, **jeux qui transforment : chapitre 3
 - **Comment** (p488-491) : être là seulement si on reste neutre ; **ce qu'on dit avant** peut tout fausser : l'écrire, le même pour tous ; à force d'être affiné, **ce petit discours devient le tutoriel du jeu** (p489) ; **regarder les visages**, pas l'écran (p489) ; penser à voix haute aide certains, en gêne d'autres (p490-491).
 - Questionnaire : peu de questions, des images, une échelle de **5 cases nommées** plutôt que 1 à 10, tout de suite après (p491-492).
 - Entretien (p492-493) : seul à seul ; **donner la permission de critiquer** (« ça m'aide beaucoup si tu me dis ce qui ne va pas ») ; demander pendant le jeu, pas de test de mémoire après ; **le joueur n'est pas concepteur** (ne pas lui demander la solution, mais ce qui l'a ennuyé) ; demander **les 3 moments** les moins aimés ; laisser son ego. Puis les 6 questions de Patton (p493-494, fiche générale section 2). Lentille 103 (p494).
+- Non gardé ici (raison : jeu d'un enfant, testé par l'adulte, sans serveur) : la cabine vidéo, le journal automatique de ce que fait le joueur (Schell prévient qu'un jeu réglé seulement sur les chiffres devient fade, p490 ; les chiffres : fiche Hodent `hodent-methodes-ethique.md`).
 - Contradiction : Hodent veut que le créateur ne soit pas face au joueur ; Schell accepte qu'il soit là s'il reste neutre. Dans la boîte, la personne teste souvent son propre jeu : `verifier.md` section 3 bis.
 
 ## 6. La technique (chapitre 29, p497-511)
@@ -56,6 +57,7 @@ Fiche générale (idée du livre, méthode, **jeux qui transforment : chapitre 3
 - **Fondatrice ou décorative** (p499) : une technique fondatrice rend possible une expérience nouvelle (le gâteau) ; une décorative embellit (la cerise). Ex. : la physique des corps, décor dans les jeux de tir, cœur du jeu dans *Ico* (la princesse qu'on tient par la main) (p502). Question : « comment rendre cette technique fondatrice pour ce jeu ? » (p503).
 - **Le toucher** : les jeux tactiles qui imitaient une manette ont déçu ; ceux faits **pour** le toucher ont réussi (p503).
 - Cycle de l'engouement (Gartner) : on s'emballe, on déchante, puis on s'en sert pour ce qu'elle fait bien (p503-504) ; ⚪ (`grilles.md`). Conseil : **ne pas miser sur une technique qu'on n'a pas vue marcher** (p504). Lentilles 104 à 106 (p507-510).
+- Non gardé (raison : prévoir l'avenir des techniques ne sert pas à fabriquer un jeu pour un joueur précis) : le dilemme de l'innovateur (p504-505), la loi de divergence et la singularité (p506), prévoir l'avenir (lentille 105, p507-508), les 5 techniques de l'utopie (p508-509).
 
 ## 7. Le client (chapitre 30, p513-519) — dans la boîte : la personne qui demande le jeu
 

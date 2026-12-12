@@ -14,7 +14,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 - Qui joue, qui choisit (élève, adulte, parent) :
 - Pour qui : âge, ce qu'il aime (et pourquoi), ses besoins (dys, TDAH, vue…), ce qui le fait décrocher, quel genre de joueur
 - Joueur fragile ? oui / non → si oui, les 2 règles de joueur.md s'appliquent
-- Où et comment : appareils, doigt / souris / clavier, seul ou à plusieurs, maison / classe, minutes par séance
+- Où et comment : appareils, doigt / souris / clavier, maison / classe, minutes par séance · seul / à plusieurs / avec un adulte à côté (si pas seul : ensemble.md à l'étape 3)
 - Le but : apprendre quoi, ou s'amuser
 - Ce qu'il doit ressentir :
 - Ce qu'il rêve d'être ou de faire :

@@ -71,6 +71,6 @@ Aucune liste n'est complète. À cette étape (pour concevoir) et à l'étape 7 
 
 Le tableau de bord (section 0) et la partie 3 de `jeu.md` remplis (avec les réponses de `mecaniques.md`, de `histoire-monde.md` et, si on joue ensemble, de `ensemble.md`), puis :
 1. Relire la section « Vérifier une idée » de `joueur.md` sur cette conception.
-2. Raconter à la personne **une partie de 2 minutes**, vue par le joueur (ce qu'il voit, touche, ressent), pas une liste de fonctions.
+2. Écrire en tête de `jeu.md` **le jeu en une phrase** (pour qui, sur quoi, quel genre, quel rêve). Raconter à la personne **une partie de 2 minutes**, vue par le joueur (ce qu'il voit, touche, ressent), pas une liste de fonctions.
 3. Si possible, un **prototype moche** (papier, ou écran gris sans dessin) joué par un vrai joueur, puis amélioré par étapes, avant de choisir la technique et le style (leçon L5 du cours de Yu-kai Chou, avec une invitée ; même conseil chez Schell : la règle de la boucle et ses conseils pour les prototypes, fiche section 2 : 🟡). Chaque prototype répond à **une question**, écrite avant. Pas trop beau trop tôt : on s'y attache et on n'ose plus tout changer (Hodent, `livres/hodent-what-ux.md`, section 4).
 4. Elle dit oui ou corrige. Ensuite seulement : la technique.
