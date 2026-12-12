@@ -40,7 +40,7 @@ Les 4 mots viennent d'Octalysis (liste d'idées, pas une science) :
 - **Chaque phase a besoin d'au moins un moteur de motivation** : sinon le joueur part avant la suivante. Prise en main : jamais environ 4 secondes sans savoir quoi faire ; vite la 1re grande victoire ; elle finit quand le joueur a fait **une fois** l'action principale. (Yu-kai Chou, fiche section 3.)
 - **Moteurs du haut ou du bas** : la peur de perdre, la rareté, l'imprévu pressent mais laissent un mauvais goût ; pour un enfant ou un joueur fragile, un assaisonnement léger seulement (fiche section 6).
 
-Pour chaque phase, l'IA propose des idées, dit d'où elles viennent et leur niveau de preuve. Des techniques toutes prêtes (boss, palier qui débloque, vrais choix, série qui redescend doucement…) : fiche section 5, à passer par la règle d'or 1.
+Pour chaque phase, l'IA propose des idées, dit d'où elles viennent et leur niveau de preuve. Des techniques toutes prêtes : le catalogue `livres/yukai-chou-techniques.md` (une soixantaine, rangées par famille, avec ce qui convient à un joueur fragile). On ne pioche pas dedans : on part de l'action désirée qui coince et du moteur qui la débloque, puis règle d'or 1.
 
 ## 3. Ce qui rend un jeu ennuyeux (ou prenant)
 

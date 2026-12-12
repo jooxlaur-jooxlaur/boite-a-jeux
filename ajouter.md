@@ -44,4 +44,4 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 ## 5. Après l'ajout
 
 - Mettre à jour la date « Vérifié le » en tête du fichier touché.
-- Si un fichier ou une étape change : mettre à jour le tableau de `SKILL.md`.
+- Si un fichier ou une étape change : mettre à jour le tableau de `SKILL.md` **et sa liste d'adresses** (une IA n'ouvre que les adresses écrites).

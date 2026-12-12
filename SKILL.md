@@ -27,7 +27,21 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | `livres/` | les fiches de lecture (livres, cours) : jamais le livre lui-même | quand un fichier y renvoie |
 | `ajouter.md` | comment enrichir la boîte | seulement pour l'enrichir |
 
-- **Donner la boîte à une IA** : le lien de ce fichier suffit ; une IA qui ouvre les liens trouve les autres fichiers à la même adresse, en changeant seulement le nom du fichier à la fin. Une IA qui n'ouvre pas les liens : lui coller ce fichier, puis le fichier de chaque étape au moment de l'étape. Pour reprendre un jeu : donner aussi sa fiche `jeu.md`.
+- **L'adresse de chaque fichier** (à ouvrir telle quelle ; ne jamais deviner un fichier qui n'est pas dans cette liste) :
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/SKILL.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/modele-jeu.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/joueur.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/conception.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/technique.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/style.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/lecons.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/verifier.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/grilles.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/ajouter.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-octalysis.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-techniques.md
+- **Donner la boîte à une IA** : le lien de ce fichier suffit à une IA qui ouvre les liens. Une IA qui n'ouvre pas les liens : lui coller ce fichier, puis le fichier de chaque étape au moment de l'étape. Une IA qui code dans un dossier : cloner https://github.com/jooxlaur-jooxlaur/boite-a-jeux. Pour reprendre un jeu : donner aussi sa fiche `jeu.md`.
+- **Un fichier ne s'ouvre pas** : le dire à la personne et lui demander de le coller ; ne jamais faire comme si on l'avait lu.
 
 ## 1. La personne
 

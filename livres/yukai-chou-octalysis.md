@@ -45,6 +45,8 @@
 
 ## 5. Des techniques utiles (→ `conception.md`, à passer par la règle d'or 1)
 
+Les plus utiles ici ; toutes les autres : `yukai-chou-techniques.md`.
+
 - **Boss** (L44) : un défi très dur qui demande tout ce qu'on a appris ; il rend fier s'il est juste, **choisi**, sans dégât permanent, et qu'on peut retenter.
 - **Palier qui débloque une nouvelle façon de jouer**, pas un simple badge (L46).
 - **Fêter à la bonne taille** : petit bravo pour les petites réussites, vraie fête pour les grandes (L45).
