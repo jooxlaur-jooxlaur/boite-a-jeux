@@ -35,17 +35,21 @@ En mots simples, à la personne :
 **Les idées reçues**
 - ❌ **Styles d'apprentissage** (« il est visuel », VAK) : mythe selon les grandes revues. Un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). (Fiche dans `grilles.md`.)
 
-**À vérifier avant de s'en servir (⏳)**
-- Intégration intrinsèque : la matière à apprendre **est** le geste du jeu (Habgood et Ainsworth, 2011, jeu *Zombie Division*) ; nuance de Cutting et Iacovides (2022). Relevé dans les notes d'un projet, source pas retrouvée le 12/12/2026.
-- Le transfert vers la vraie vie ne se fait pas tout seul (Perkins et Salomon, 1988).
-- Théorie de la variation : ce qui reste et ce qui change d'un essai à l'autre (Marton).
-- L'échec dans les jeux (Juul, *The Art of Failure*, 2013).
-- Les 4 clés du plaisir (Lazzaro) ; le Flow (Csikszentmihalyi).
+**Apprendre dans un jeu** (vérifié le 12/12/2026)
+- 🟢 **La notion est le geste du jeu** (intégration intrinsèque) : dans *Zombie Division* (maths, 7-11 ans), la version où diviser **est** l'attaque fait mieux apprendre, et les enfants y restent bien plus longtemps quand ils ont le choix (Habgood et Ainsworth, 2011). Une étude pré-enregistrée (210 joueurs) le retrouve, et en donne la raison : le joueur ne regarde que ce dont le jeu a besoin pour réussir ; ce n'est pas la motivation (Cutting et Iacovides, 2022). Peu d'études, mais contrôlées. Dans le jeu : on ne peut pas réussir sans **regarder** la notion.
+- 🟢 **Mélanger les sortes d'exercices** (au lieu de 10 du même à la suite) fait mieux réussir le test plus tard : en maths au collège, mêmes problèmes, seul l'ordre change, 61 % contre 38 % (Rohrer et al., 2020, essai par classes tirées au sort ; aussi 2014 et 2015). Ça paraît plus dur sur le moment : le dire au joueur fragile, et commencer par quelques questions d'un seul type.
+- 🟢 **Le flow** (absorbé, le temps passe vite) a besoin d'un défi à la hauteur des compétences, de buts clairs et du sentiment de contrôle : conditions confirmées par une méta-analyse (Fong et al., 2015, lue à travers une revue de 2022).
+- 🟡 **Le transfert vers la vraie vie ne se fait pas tout seul** (Perkins et Salomon, 1988, article de synthèse reconnu) : 2 chemins. Beaucoup de pratique variée dans des situations proches de la vraie ; et quelqu'un qui **fait le pont** (« c'est comme dans ton cahier »). Dans le jeu : des situations qui ressemblent à l'exercice réel, et l'adulte qui relie.
+- 🟡 **Théorie de la variation** (Marton) : on voit ce qui compte quand **cela seul varie** et que le reste ne bouge pas ; et en montrant ce que ce n'est pas (contraste). Théorie d'enseignement très utilisée en maths ; un point discuté (Educational Philosophy and Theory, 2012).
+- 🟡 **L'échec dans un jeu** (Juul, *The Art of Failure*, 2013, un essai) : rater dans un jeu touche le joueur lui-même, pas son personnage, et pousse à rejouer pour effacer ce sentiment. Pour un joueur fragile : un échec léger, court et réparable (section 2).
+- ⚪ / 🟡 **Les 4 sortes de plaisir** (Lazzaro, 2004, étude d'une entreprise sur des joueurs, échantillon non vérifié) : vaincre un défi ; la curiosité (explorer, créer) ; le sérieux (se sentir changé, faire quelque chose de vrai) ; être avec les autres.
 
-**À lire et résumer** (fiches de lecture à faire, voir `ajouter.md`)
-- *The Gamer's Brain* (Celia Hodent, 2017 ; 2e édition annoncée) : perception, mémoire, attention, motivation, émotion, apprentissage, idées reçues sur le cerveau. Livre de praticienne (docteure en psychologie, UX chez Ubisoft, LucasArts, Epic Games) : 🟡.
+**À vérifier avant de s'en servir (⏳)** : rien pour l'instant (une idée nouvelle sans source vérifiée va ici, `ajouter.md`).
 
 **Lu** : *The Art of Game Design* (Jesse Schell, 3e éd., 2019 : 🟡), fiche `livres/schell-art-of-game-design.md`. Pour le joueur : penser à lui et surtout **le regarder jouer** ; les 8 plaisirs de LeBlanc (sensation, rêve, récit, défi, être ensemble, découvrir, s'exprimer, quitter le monde réel) ; un jeu peut changer le joueur en mieux **et en pire** (lentille 110).
+
+**À lire et résumer** (fiche de lecture à faire, voir `ajouter.md`)
+- *The Gamer's Brain* (Celia Hodent, 2017 ; 2e édition annoncée) : perception, mémoire, attention, motivation, émotion, apprentissage, idées reçues sur le cerveau. Livre de praticienne (docteure en psychologie, UX chez Ubisoft, LucasArts, Epic Games) : 🟡.
 
 ## 4. Vérifier une idée (étapes 3 et 7)
 

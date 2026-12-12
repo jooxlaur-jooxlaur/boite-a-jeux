@@ -24,7 +24,7 @@ Proposer **2 ou 3 options**, comparées sur :
 | 3D | three.js (bibliothèque) ; Babylon.js ou PlayCanvas (moteurs plus complets) |
 | Gros jeu, beaucoup de niveaux et de physique | Godot (gratuit), exporté pour le navigateur : tester sur les appareils visés |
 | Monde partagé, jeu en ligne | Roblox (compte, en ligne) |
-| Sans code | GDevelop (logiciel libre et gratuit, marche aussi hors ligne, exporte pour le navigateur ; son assistant IA semble passer par leur service en ligne : à vérifier) |
+| Sans code | GDevelop (logiciel libre et gratuit, marche aussi hors ligne, exporte pour le navigateur ; son assistant IA demande un compte GDevelop et des crédits, quelques-uns gratuits chaque semaine : donc internet, déduit le 12/12/2026, GDevelop ne l'écrit pas) |
 | Prototype très rapide par IA | Rosebud, Kimi Build : en ligne ; vérifier compte, prix, hors ligne, données, et si le jeu peut sortir de chez eux |
 
 ## 3. Partir de l'existant

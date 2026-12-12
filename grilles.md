@@ -12,7 +12,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | DDE (Walk, Görlich, Barrett, 2017) | 🟡 | Version améliorée de MDA ; moins répandue. | 12/12/2026 |
 | Autodétermination (se sentir capable, libre, relié aux autres) ; mesure PENS (2006) | 🟢 | Solide ; une revue de 2024 (Tyack et Mekler) critique la façon dont la recherche sur les jeux s'en sert. | 12/12/2026 |
 | Octalysis (Yu-kai Chou) et ses 4 phases | ⚪ / 🟡 | Très utilisée ; aucune étude contrôlée ne prouve qu'elle marche (étude de 2023 : efficacité à démontrer). Liste d'idées seulement. | 12/12/2026 |
-| « Juice » / game feel (Swink 2008 ; Jonasson et Purho 2012) | ⚪ / 🟡 | Rien trouvé dans la 1re étude (Juul et Begy, 2016) ; résultats de Hicks et al. (2019) à lire en entier (pas encore fait). À tester, pas à empiler. | 12/12/2026 |
+| « Juice » / game feel (Swink 2008 ; Jonasson et Purho 2012) | 🟡 | 1re étude : rien de net (Juul et Begy, 2016). Hicks et al. (2019, 3 jeux) : le jeu paraît plus beau, mais le sentiment d'être capable ne monte que dans un seul jeu. Kao et al. (2024, 3 018 joueurs) : **sans jus ou avec trop de jus, on joue moins longtemps et moins bien** qu'avec une dose moyenne ou forte. À doser et tester, pas à empiler. | 12/12/2026 |
 | Game Accessibility Guidelines | 🟡 | Référence du métier, 3 niveaux (base, intermédiaire, avancé). | 12/12/2026 |
 | Guides d'accessibilité Xbox (XAG) | 🟡 | Version publiée : 3.2 (juin 2023). | 12/12/2026 |
 | 10 règles d'ergonomie de Nielsen | 🟡 | Liste de 1994, inchangée ; mots revus en 2020 par NN/g. | 12/12/2026 |
@@ -26,8 +26,13 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Grille « Envie » (étape 7) | ⚪ | Grille maison, née des essais de ces projets ; jamais confrontée à une étude. | 12/12/2026 |
 | Styles d'apprentissage, VAK / VAKOG (« apprendre selon son profil visuel, auditif, kinesthésique ») | ❌ | Mythe selon les grandes revues (Pashler et al., 2008) ; une méta-analyse de 2025 relance le débat. Donner un retour visuel + sonore + vibration reste utile, pour d'autres raisons (un signal raté, l'autre passe ; accessibilité). | 12/12/2026 |
 | « Règle des 30 premières secondes » | ❓ | Introuvable comme règle reconnue. Simplification. | 12/12/2026 |
-| Flow (Csikszentmihalyi) | ⏳ | À vérifier avant usage. | — |
-| Mélanger les sortes d'exercices (Rohrer et al., 2014) | ⏳ | À vérifier avant usage. | — |
+| Flow (Csikszentmihalyi) | 🟢 | Ses conditions (défi à la hauteur, buts clairs, contrôle) confirmées par une méta-analyse (Fong et al., 2015, lue à travers une revue de 2022). | 12/12/2026 |
+| Mélanger les sortes d'exercices (Rohrer et al., 2014, 2015, 2020) | 🟢 | Maths au collège ; essai par classes tirées au sort (2020) : mêmes problèmes, seul l'ordre change, 61 % contre 38 % au test plus tard. | 12/12/2026 |
+| Intégration intrinsèque (Habgood et Ainsworth, 2011 ; Cutting et Iacovides, 2022) | 🟢 | 2 études contrôlées, dont une pré-enregistrée (210 joueurs) : mieux apprendre quand la notion est le geste du jeu, parce que le joueur y fait attention. Peu d'études. | 12/12/2026 |
+| Transfert (Perkins et Salomon, 1988) | 🟡 | Article de synthèse très cité ; 2 chemins (pratique variée proche du réel ; faire le pont). | 12/12/2026 |
+| Théorie de la variation (Marton) | 🟡 | Théorie d'enseignement (4 façons de faire varier : contraste, généralisation, séparation, fusion) ; utilisée en maths ; un point discuté (2012). | 12/12/2026 |
+| *The Art of Failure* (Juul, 2013) | 🟡 | Essai d'un chercheur en jeu vidéo, pas une étude. | 12/12/2026 |
+| 4 clés du plaisir (Lazzaro, 2004) | ⚪ / 🟡 | Étude d'une entreprise (XEODesign) sur des joueurs ; rapport original non lu, échantillon non vérifié ; souvent cité. | 12/12/2026 |
 | Récompenses et envie de faire (Deci, Koestner et Ryan, 1999) | 🟢 | Méta-analyse de 128 études : une récompense matérielle attendue, donnée pour avoir participé, fini ou réussi, baisse l'envie de faire pour le plaisir ; les compliments peuvent l'augmenter (mêmes auteurs, 2001). Débattue (Cameron et Pierce, 1994). L'appliquer aux points d'un jeu = extrapolation (⚪). | 12/12/2026 |
 | Tutoriels et complexité (Andersen et al., 2012) | 🟢 | Plus de 45 000 joueurs, 3 jeux : tutoriel utile seulement dans le jeu complexe. Une seule grande étude. | 12/12/2026 |
 | *The Gamer's Brain* (Hodent, 2017) | 🟡 | Livre de praticienne (psychologie et UX du jeu vidéo) ; fiche de lecture à faire. | 12/12/2026 |
@@ -65,5 +70,13 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - jsfxr : https://sfxr.me
 - Récompenses (Deci, Koestner et Ryan, 1999) : https://pubmed.ncbi.nlm.nih.gov/10589297/ ; résumé de 2001 : https://www.selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf
 - Tutoriels (Andersen et al., 2012) : https://grail.cs.washington.edu/projects/game-abtesting/chi2012/
+- Intégration intrinsèque : https://shura.shu.ac.uk/3556 et https://eprints.whiterose.ac.uk/189921/
+- Mélanger les exercices : https://ies.ed.gov/use-work/awards/efficacy-study-interleaved-mathematics-practice
+- Flow, revue 2022 citant Fong et al. 2015 : https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.815665/pdf
+- Transfert : https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf
+- Variation : https://kb.edu.hku.hk/approaches_variation_theory/
+- Juul : https://jesperjuul.net/artoffailure/about.html
+- Lazzaro : https://killscreen.com/content/files/xeodesign_whyweplaygames.pdf
+- Juice, Kao et al. 2024 : https://dl.acm.org/doi/full/10.1145/3613904.3642656
 - Bartle : https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types ; critique 2024 : https://fis.uni-bamberg.de/bitstreams/09856d06-f57b-4b91-8afc-fff28ae1de63/download
 - *The Gamer's Brain* : https://www.routledge.com/The-Gamers-Brain-How-Neuroscience-and-UX-Can-Impact-Video-Game-Design/Hodent/p/book/9780367638184

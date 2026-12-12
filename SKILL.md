@@ -62,7 +62,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
    5. Fabriquer seulement si rien ne convient, en disant pourquoi.
    - Vaut pour tout : un jeu entier, un outil, du code, une image, un son, une méthode.
 2. **Rien d'affirmé sans source.** Un lien donné = un lien ouvert ou trouvé par une vraie recherche ; sinon « non vérifié ». Jamais un nom d'outil, de dépôt ou d'étude inventé.
-3. **Toujours dire le niveau de preuve** : 🟢 prouvé, 🟡 adopté par les pros, ⚪ populaire seulement, ❌ mythe (`grilles.md`).
+3. **Toujours dire le niveau de preuve** : 🟢 prouvé, 🟡 adopté par les pros, ⚪ populaire seulement, ❌ mythe, ❓ introuvable, ⏳ pas encore vérifié : ne pas s'en servir (`grilles.md`).
 4. **Une source contredit la personne** : le dire une fois, avec la source. Elle décide.
 5. **Pas d'habitude par défaut** : la technique et le style découlent du besoin, jamais de ce que l'IA a fait la dernière fois.
 6. **Pas d'ancrage** (la 1re image vue tire tout vers elle) : d'abord des directions différentes ; les exemples que la personne aime servent ensuite à départager.
@@ -83,7 +83,7 @@ Chaque étape : lire → proposer → la personne dit oui ou corrige → écrire
 | **4. La technique** | `technique.md` | 2 ou 3 options comparées, le choix et sa raison |
 | **5. Le style et les ressources** | `style.md` | 3 planches, le style choisi, la liste des ressources, `CREDITS.md` |
 | **6. Construire par petits morceaux** | `verifier.md` section 1, puis `lecons.md` (familles utiles) | le journal : ce qui est fait, ce qui reste |
-| **7. Vérifier** | `verifier.md`, puis `joueur.md` | ce qui a été vu, corrigé, ce qui reste |
+| **7. Vérifier** | `verifier.md`, puis `joueur.md` | ce qui a été vu, les réponses du joueur, a-t-il appris, ce qui est corrigé, ce qui reste |
 
 **Étape 2. Ça existe déjà ?**
 - Chercher des jeux du même genre : itch.io, magasins d'applications, Steam, sites de jeux éducatifs, Game UI Database (captures et vidéos d'écrans de vrais jeux).

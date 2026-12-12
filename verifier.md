@@ -25,7 +25,7 @@ Aucune couche ne voit tout ; empilées, elles laissent passer très peu. L'IA fa
 
 **Les tests passent ≠ le jeu est bon** : regarder les captures, et les décrire par écrit.
 
-## 3. Grille « Envie »
+## 3. Grille « Envie » et questions après la partie
 
 Grille maison (⚪, `grilles.md`). La personne, en 2 minutes de jeu :
 1. À quelle minute je m'ennuie ?

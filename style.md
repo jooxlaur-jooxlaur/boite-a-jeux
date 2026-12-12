@@ -16,9 +16,12 @@ Demander d'abord à la personne : packs existants, images fabriquées par IA, ou
 - **Objets 3D, décors, personnages** : Kenney, KayKit, Quaternius (libres de droits, CC0 : relire la licence de chaque pack) ; Poly Pizza (licence différente selon l'objet).
 - **Images 2D, sons, musiques** : Kenney (CC0) ; itch.io (filtre CC0) ; OpenGameArt et Freesound (licence différente selon la ressource).
 - **Sons fabriqués sur mesure** : jsfxr (on choisit « explosion », « saut »… et on écoute).
-- **Mouvements** : easings.net (chaque courbe de mouvement est animée ; non revérifié le 12/12/2026).
-- **Fabriqués par IA** (payant possible) : par exemple Scenario (images 2D), Meshy (objets 3D) ; non vérifiés le 12/12/2026. Vérifier la licence d'usage et que les images vont ensemble.
-- **« Juice »** (secousses, éclats, rebonds qui rendent un geste agréable) : à tester sur le joueur, pas à empiler (`grilles.md`).
+- **Mouvements** : easings.net (chaque courbe de mouvement est animée ; projet ouvert, code sur GitHub `ai/easings.net`, vérifié le 12/12/2026).
+- **Fabriqués par IA** (payant possible ; vérifié le 12/12/2026, à revérifier : les offres changent) :
+  - Scenario (images 2D) : formule gratuite = usage personnel et essai seulement ; pour un jeu diffusé, une formule payante, et refaire les images dessus.
+  - Meshy (objets 3D) : formule gratuite = licence CC BY 4.0 (citer Meshy dans `CREDITS.md`), téléchargements limités ; payante = les objets sont à soi.
+  - Partout : vérifier la licence d'usage et que les images vont ensemble ; le droit d'auteur sur une image faite par IA reste incertain.
+- **« Juice »** (secousses, éclats, rebonds qui rendent un geste agréable) : une dose moyenne ; ni rien, ni trop (3 018 joueurs : les 2 font jouer moins). À tester sur le joueur (`grilles.md`).
 
 ## 3. Garder les ressources
 

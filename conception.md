@@ -5,7 +5,7 @@ Lu à l'étape 3, **après** l'étape 1 (on conçoit pour un joueur déjà décr
 ## 0. Commencer par le tableau de bord (avant toute idée)
 
 Méthode de Yu-kai Chou, le Strategy Dashboard (⚪ / 🟡 ; fiche : `livres/yukai-chou-octalysis.md`, section 1). 5 cases, dans l'ordre, **avant** d'inventer quoi que ce soit :
-1. **Ce que le jeu doit changer**, classé, le n° 1 en premier. Pour un jeu, c'est par exemple : « il revient de lui-même 3 fois par semaine », « il réussit seul tel exercice ». (Yu-kai parle d'indicateurs d'entreprise ; l'adaptation au jeu est celle de la boîte.) Test : « si le n° 1 va très bien et le reste moyen, ai-je réussi ? »
+1. **Ce que le jeu doit changer**, classé, le n° 1 en premier. Pour un jeu, c'est par exemple : « il revient de lui-même 3 fois par semaine », « il réussit seul tel exercice ». (Yu-kai parle d'indicateurs d'entreprise ; l'adaptation au jeu est celle de la boîte.) Test : « si le n° 1 va très bien et le reste moyen, ai-je réussi ? » Jeu éducatif : le n° 1 est **un seul** apprentissage, écrit précisément (Schell, section 4) ; « il revient » et le reste le servent.
 2. **Les joueurs** : 2 à 4 types (souvent un seul ici), décrits par ce qui les motive le plus, et ce qui les retient (à traiter d'abord, sans mentir). Pour trouver les types : ceux de Bartle (`joueur.md`, section 1), ou 2 critères croisés en grille 2 × 2 (Yu-kai Chou, L63).
 3. **Les actions désirées**, dans l'ordre, pour chacune des 4 phases (section 2). Aucune n'est trop petite ; chaque victoire est gratifiante, jamais punitive.
 4. **Les retours** : chacun déclenche une action désirée, sinon on l'enlève.
