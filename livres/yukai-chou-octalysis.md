@@ -57,6 +57,8 @@ Les plus utiles ici ; toutes les autres : `yukai-chou-techniques.md`.
 
 ## 6. Prudence, surtout avec un enfant ou un joueur fragile (→ `joueur.md`)
 
+Quels moteurs en fondation, lesquels en assaisonnement, lesquels refusés : `livres/yukai-chou-moteurs.md` section 8.
+
 - Yu-kai présente aussi des techniques du bas (peur de perdre, rareté, pause forcée, prison de ce qu'on a déjà investi, peur de rater, roue de la fortune qui « rappelle les jeux d'argent », boîtes mystère) (L59 à L66). Elles marchent à court terme et laissent un mauvais goût (L27).
 - Pour un enfant ou un joueur fragile, la boîte retient : le bas est un **assaisonnement léger** (un peu de suspense), jamais la fondation ; rien qui ressemble à un jeu d'argent ; rien qui punit l'absence. (Choix de la boîte, pas une règle de Yu-kai.)
 - Un classement classique ne motive que les meilleurs (L52) : pour un joueur fragile, plutôt des attributs (L68) ou se battre contre soi.

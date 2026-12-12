@@ -14,7 +14,8 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 | le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux | `histoire-monde.md` |
 | jouer ensemble : l'adulte à côté, à plusieurs, en groupe, sécurité | `ensemble.md` |
 | travailler avec la personne (comprendre sa demande, proposer une idée) | `SKILL.md` section 1 (quelques lignes seulement) |
-| un outil, un moteur, du code, le hors ligne | `technique.md` |
+| un outil, un moteur de jeu (logiciel), du code, le hors ligne | `technique.md` |
+| un moteur de **motivation** (Yu-kai Chou) | sa fiche `livres/yukai-chou-moteurs.md` ; la règle courte dans `joueur.md` ou `conception.md` |
 | l'interface (gestes, informations, retours, modes), l'apparence, les images, les sons, les mouvements | `style.md` |
 | construire, tester, vérifier | `verifier.md` |
 | une technique de jeu toute prête (boss, série, boîte mystère…) | le catalogue de sa source dans `livres/` (avec la colonne « Fragile ») ; une ligne dans `conception.md` seulement si elle sert à presque tous les jeux |

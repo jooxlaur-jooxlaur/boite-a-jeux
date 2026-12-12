@@ -16,7 +16,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 - Joueur fragile ? oui / non → si oui, les 2 règles de joueur.md s'appliquent
 - Où et comment : appareils, doigt / souris / clavier, maison / classe, minutes par séance · seul / à plusieurs / avec un adulte à côté (si pas seul : ensemble.md à l'étape 3)
 - Le but : apprendre quoi, ou s'amuser
-- Ce qu'il doit ressentir :
+- Ce qu'il doit ressentir (et les moteurs de motivation qui le font bouger, joueur.md section 1) :
 - Ce qu'il rêve d'être ou de faire :
 - Hors ligne : oui / non (demandé le …)
 - Vie privée : ce qui peut quitter l'appareil (demandé le …)
@@ -30,6 +30,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 
 ## 3. La conception                      (lu : conception.md, mecaniques.md, histoire-monde.md, ensemble.md si on joue ensemble, joueur.md « Vérifier une idée »)
 - Tableau de bord : 1. ce que le jeu doit changer (classé) · 2. les joueurs (moteurs, ce qui les retient) · 3. actions désirées par phase · 4. retours · 5. récompenses
+- Moteurs de motivation (livres/yukai-chou-moteurs.md) : les 1 ou 2 forts · lesquels dans chaque phase · ceux refusés et pourquoi
 - Idées gardées (force × facilité) :
 - Boucle courte (le geste répété) :
 - Boucle longue (ce qui grandit d'une séance à l'autre) :
@@ -63,6 +64,7 @@ Questions encore ouvertes (chacune, une fois tranchée, devient une décision + 
 ## 7. Vérification                       (lu : verifier.md, joueur.md ; mecaniques.md, histoire-monde.md, ensemble.md si besoin)
 - Couches passées (1 à 6) et ce qu'elles ont trouvé :
 - Réponses du joueur aux 6 questions après la partie :
+- Moteurs relus sur le jeu construit (joueur.md section 4, point 9) : ce qui tient, ce qui manque, effets non voulus :
 - Courbe d'intérêt dessinée par le joueur (ou l'adulte) comparée à celle voulue :
 - Jeu éducatif, a-t-il appris ? niveau de preuve atteint :
 - Corrigé :

@@ -4,6 +4,7 @@
 - **Niveau de preuve** : ⚪ / 🟡 (méthode de praticien, `grilles.md`). Quand Yu-kai cite une étude, elle est vérifiée et son niveau est donné ; un chiffre qu'il donne sans source reste ⚪.
 - **Ce que cette fiche ajoute** à `yukai-chou-octalysis.md` (méthode, 4 phases, boucle) : chaque moteur en détail, les 4 coins de l'octogone, quel moteur à quel moment et pour qui, les autres théories, analyser un jeu. Pas de doublon : la liste courte des 8 reste dans l'autre fiche, section 2.
 - **Où c'est rangé** (règles courtes dans les fichiers d'étape) : `conception.md` sections 0 et 2 (choisir les moteurs, par phase) ; `joueur.md` section 1 (ce qui le fait bouger) et section 4, point 9 (analyser l'idée, puis le jeu construit à l'étape 7) ; `mecaniques.md` section 5 (3 façons de donner une récompense) ; `histoire-monde.md` section 3 (le sens épique rappelé jusqu'à la fin) ; `ensemble.md` section 3 (quête de groupe, norme sociale).
+- **« Moteur »** veut dire ici moteur de **motivation** (*Core Drive*), pas le moteur de jeu (logiciel) de `technique.md`.
 - Les exemples de vente, de marketing, d'entreprise ne sont pas gardés (la boîte fait des jeux). Fiche faite le 12 décembre 2026.
 
 ## 1. La règle de base
@@ -56,7 +57,7 @@
 - Le cerveau ne lâche pas une question ouverte (finir un livre, détester qu'on raconte la fin) ; un monde tiré au hasard paraît toujours neuf.
 - **3 façons de récompenser** : **fixe** (on sait quoi faire et quoi gagner : vite trouvée « due », sans gratitude) ; **boîte mystère** (on sait quoi faire, pas quoi gagner) ; **surprise cachée** (on ne sait ni l'un ni l'autre : plaisir, envie de recommencer et d'en parler). Une **petite** surprise **rare** suffit.
 - **Espoir** = l'incertain tourné vers un bon résultat ; tourné vers un mauvais, il devient peur (L38).
-- Le hasard laisse un débutant rivaliser avec un expert (L29).
+- Le hasard laisse un débutant rivaliser avec un expert (L29). Une **prédiction** retient l'attention : on attend de voir si elle se réalise (« effet oracle », L30) ; dans un jeu, faire deviner avant de montrer.
 - Intrinsèque mais **bas** : on perd le sentiment de contrôle ; jeux d'argent, loteries.
 
 **8 · Peur de perdre** (L26)
@@ -74,7 +75,7 @@
 
 ## 4. Quel moteur, pour qui, quand
 
-- **Dominants et cachés** (L91) : au début, le joueur veut voir ce qu'il aime déjà ; plus tard, ce qu'il désire sans le dire fait naître un attachement fort et de la variété. **Une étiquette** (« tu es quelqu'un de rangé ») peut donner envie de prouver le contraire.
+- **Dominants et cachés** (L91) : au début, le joueur veut voir ce qu'il aime déjà ; plus tard (parcours régulier), ce qu'il désire sans le dire fait naître un attachement fort et de la variété. Sauf s'il est lassé de ce qu'il aime d'habitude : alors le caché peut venir dès le début. **Une étiquette** (« tu es quelqu'un de rangé ») peut donner envie de prouver le contraire.
 - **Cultures** (L36) : les 8 valent partout (tout le monde veut se sentir apprécié ; personne n'aime se sentir incapable) ; seules les tendances changent. ⚪ (les exemples de pays de Yu-kai ne sont pas gardés).
 - **Types de joueurs** (L63, L1) : sans données, partir d'hypothèses ; 2 critères croisés en grille 2 × 2 ; **un type prioritaire** (celui qui sert le but n° 1) ; dessiner ses moteurs. Minimum : un joueur décrit avec ses moteurs. Bartle vu par Yu-kai : l'emporter = 2 + 5 ; accomplir = 2 (+ 6, 4) ; être avec les autres = 5 ; explorer = 7 ; aucun n'a le moteur 1 (le modèle vient des premiers mondes en ligne).
 - Entre 2 techniques qui se valent : celle qui active les moteurs du type prioritaire (L63).
@@ -91,19 +92,22 @@ C'est la lecture de Yu-kai, pas celle des auteurs (⚪) ; les théories elles-m�
 - **Autodétermination** : sens = 1, compétence = 2, autonomie = 3, lien = 5 ; elle ne couvre que le haut (voulu). Pour Yu-kai, la maîtrise vise un résultat ; « ce que tu ferais encore si tout s'arrêtait demain » = vraiment intrinsèque (L12).
 - **4 clés du plaisir** (Lazzaro) : défi = 6 + 2 ; facile, curieux = 3 + 7 ; avec les autres = 5 + 8 ; sérieux = 1 + 4.
 - **Flow** : défi juste au-dessus du niveau ; **le joueur progresse toujours, le défi doit monter aussi**, peu à peu, sans tout donner à la prise en main ; freins : se juger, viser le gain, des règles floues (L11).
-- **Reiss** (16 désirs) : un jeu qu'on aime sans y revenir manque souvent d'un peu d'urgence (L10). **Maslow** (⚪) : sécurité = 4, lien = 5, estime = 2 (L48). **McGonigal** : croire qu'on peut gagner en agissant maintenant (« optimisme urgent ») ; avancer et faire grandir quelque chose ; avec les autres ; une histoire qui a du sens (L4).
+- **Reiss** (16 désirs) : un jeu qu'on aime sans y revenir manque souvent d'un peu d'urgence (L10) ; boîte : une raison d'ouvrir le jeu demain (une suite, un défi choisi), jamais une menace (`conception.md` section 1). **Maslow** (⚪) : sécurité = 4, lien = 5, estime = 2 (L48). **McGonigal** : croire qu'on peut gagner en agissant maintenant (« optimisme urgent ») ; avancer et faire grandir quelque chose ; avec les autres ; une histoire qui a du sens (L4).
 
 ## 7. Analyser un jeu (le sien ou un autre) (L30, L89)
 
 1. Noter chaque moteur (un ressenti, pas une mesure ; rester honnête).
 2. Regarder **la forme**, pas le total : 1 ou 2 moteurs très forts valent mieux qu'un peu de tout ; mais **un peu d'un moteur absent** est souvent un gain facile (un jeu de cartes sans moteur 1 attire d'autres joueurs quand on joue pour une cause).
-3. Ne pas compter un « anti-moteur » (ce qui pousse à partir : culpabilité, ennui).
-4. Pour un jeu où l'on apprend, base conseillée : **progrès (2) + curiosité (7)**, puis les autres et des mises en situation.
-5. **Fêter le moment de la victoire** (une arrivée plate gâche la réussite).
-6. **Chercher les effets non voulus** : un chrono à battre peut pousser à tricher ou à bâcler.
-7. Plus précis : un octogone par phase, puis par type de joueur.
+3. **Ce qui motive le créateur** (sa mission) ne motive pas forcément le joueur : vérifier ce qui le fait bouger, lui (L89).
+4. Ne pas compter un « anti-moteur » (ce qui pousse à partir : culpabilité, ennui).
+5. Pour un jeu où l'on apprend, base conseillée : **progrès (2) + curiosité (7)**, puis les autres et des mises en situation.
+6. **Fêter le moment de la victoire** (une arrivée plate gâche la réussite).
+7. **Chercher les effets non voulus** : un chrono à battre peut pousser à tricher ou à bâcler.
+8. Plus précis : un octogone par phase, puis par type de joueur.
 
 ## 8. Ce que la boîte garde pour un joueur fragile ou un enfant (boîte)
+
+Complète la prudence de `yukai-chou-octalysis.md` section 6 (les techniques du bas, le classement).
 
 - **Fondation** : 3 (créer et voir le résultat), 2 (progrès vrai, jamais bloqué), 5 (avec l'adulte, les autres), 1 (une mission qui a du sens), dans cet ordre.
 - **Assaisonnement léger seulement** : 7 (une petite surprise en plus, jamais une loterie), 6 (un objet rare **gagné en jouant bien**), 4 (personnaliser, collectionner sans fin forcée).
