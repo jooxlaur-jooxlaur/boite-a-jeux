@@ -17,7 +17,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | Fichier | De quoi il parle | Lu à l'étape |
 |---|---|---|
 | `modele-jeu.md` | le modèle de la fiche du jeu (`jeu.md`) | au début |
-| `joueur.md` | l'humain : motivation, attention, mémoire, apprendre, joueur fragile, idées reçues (avec Schell, Hodent et Yu-kai Chou) | 1, puis relu en 3 et 7 |
+| `joueur.md` | l'humain : motivation, attention, mémoire, apprendre les règles, joueur fragile, idées reçues (avec Schell, Hodent et Yu-kai Chou) | 1, puis relu en 3 et 7 |
 | `conception.md` | le jeu lui-même : boucles, phases, choix, difficulté, ennui ; le carrefour de l'étape 3 | 3 |
 | `apprendre.md` | faire apprendre : la notion (à demander), ses étapes, les erreurs, ce que dit la recherche, dys et TDAH | 1 (section 1), 3 (après `conception.md`, si le jeu fait apprendre), relu en 7 |
 | `mecaniques.md` | les règles : verbes, but, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes | 3 (après `conception.md`, et `apprendre.md` s'il est lu), relu en 7 |
