@@ -63,7 +63,6 @@ Quels moteurs en fondation, lesquels en assaisonnement, lesquels refusés : `liv
 - Pour un enfant ou un joueur fragile, la boîte retient : le bas est un **assaisonnement léger** (un peu de suspense), jamais la fondation ; rien qui ressemble à un jeu d'argent ; rien qui punit l'absence. (Choix de la boîte, pas une règle de Yu-kai.)
 - Un classement classique ne motive que les meilleurs (L52) : pour un joueur fragile, plutôt des attributs (L68) ou se battre contre soi.
 
-## 7. Pas encore résumé (à lire quand un jeu en a besoin)
+## 7. Ailleurs
 
-Seule l'idée de départ a été lue pour : les systèmes de niveaux à calculer (L84) et l'économie de jeu, avec ce qui fait entrer et sortir la monnaie (L85) : prévus dans la passe 5 (`ajouter.md`). Les vidéos de la carte pas encore traitées dans les notes (persuasion, économie comportementale) ne sont pas lues.
-Déjà résumé ailleurs : le paradoxe du sens épique (L92), le gratuit et la rareté (L93), Bartle et les types de joueurs (L1, L63), le flow et l'autodétermination (L11, L12), Reiss, Maslow, McGonigal (L10, L48, L4) : `livres/yukai-chou-moteurs.md`.
+Niveaux à calculer (L84), économie de jeu (L85), points, objets, doublons, études de cas : `livres/yukai-chou-economie-cas.md` (règles dans `economie.md`). Paradoxe du sens épique (L92), gratuit et rareté (L93), Bartle et types de joueurs (L1, L63), flow et autodétermination (L11, L12), Reiss, Maslow, McGonigal (L10, L48, L4) : `livres/yukai-chou-moteurs.md`. Pas lu : les vidéos de la carte pas encore traitées dans les notes (persuasion, économie comportementale).

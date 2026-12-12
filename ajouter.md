@@ -10,7 +10,8 @@ Se demander **de quoi elle parle**, pas d'où elle vient (un même livre donne d
 |---|---|
 | la tête du joueur : motivation, attention, mémoire, émotions, apprendre, idées reçues | `joueur.md` |
 | le jeu lui-même : boucles, phases, choix, difficulté, ennui | `conception.md` |
-| les règles : verbes, but, hasard, équilibre, récompenses et punitions, économie, énigmes | `mecaniques.md` |
+| les règles : verbes, but, hasard, équilibre, récompenses et punitions, énigmes | `mecaniques.md` |
+| ce que le joueur gagne : points, niveaux, monnaie, objets | `economie.md` |
 | le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux | `histoire-monde.md` |
 | jouer ensemble : l'adulte à côté, à plusieurs, en groupe, sécurité | `ensemble.md` |
 | travailler avec la personne (comprendre sa demande, proposer une idée) | `SKILL.md` section 1 (quelques lignes seulement) |
@@ -62,7 +63,7 @@ Demande de la personne (12 décembre 2026) : que **tous** les enseignements impo
 | 2 | Schell ch. 15-23 : interface, courbe d'intérêt, histoire, contrôle indirect, monde, personnages, espaces, esthétique | `livres/schell-histoire-monde.md`, `histoire-monde.md`, `style.md` section 0 (interface, esthétique) | fait (12/12/2026) |
 | 3 | Schell ch. 24-35 : jouer à plusieurs, communauté, équipe, essais, technique, jeux qui transforment, responsabilité, client, présentation d'une idée (l'argent : laissé de côté, raison écrite dans la fiche, section 9) | `livres/schell-ensemble-metier.md`, `ensemble.md` ; travailler avec la personne dans `SKILL.md` section 1 ; essais dans `verifier.md` 3 bis ; technique, argent, responsabilité dans `technique.md`, `mecaniques.md` section 5, `joueur.md` section 4 | fait (12/12/2026) |
 | 4 | Yu-kai Chou : les 8 moteurs un par un, quadrants, cultures | `livres/yukai-chou-moteurs.md` | fait (12/12/2026) : règles dans `conception.md` (sections 0, 2), `joueur.md` (sections 1, 4), `mecaniques.md` (5), `histoire-monde.md` (3), `ensemble.md` (3) |
-| 5 | Yu-kai Chou : économie du jeu, études de cas | `livres/yukai-chou-economie-cas.md` (+ `economie.md` si `mecaniques.md` section 5 ne suffit plus) | à faire |
+| 5 | Yu-kai Chou : économie du jeu, études de cas | `livres/yukai-chou-economie-cas.md` et `economie.md` | fait (12/12/2026) : renvois dans `mecaniques.md` (5), `conception.md`, `ensemble.md` (5), `modele-jeu.md`, `SKILL.md` |
 | 6 | Couverture (chaque chapitre ou leçon → où il est rangé, ou pourquoi il est laissé) pour les 3 auteurs ; Hodent ch. 1-13 relu si besoin ; test à froid avec 2 demandes de jeux | `livres/couverture-*.md` | à faire |
 
 Règles de la passe : pages vérifiées sur le texte (le numéro de page d'un PDF est souvent en **bas** de page : le texte qui précède le numéro est sur cette page) ; une idée vit à un seul endroit ; chaque nouveau fichier entre dans le tableau de `SKILL.md` **et** sa liste d'adresses ; ce tableau se met à jour à la fin de chaque passe.

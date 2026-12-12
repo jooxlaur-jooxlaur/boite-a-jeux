@@ -39,6 +39,7 @@ Les 5 raisons de Schell (p439-440) :
 
 - Le temps est compté et le groupe avance au même rythme (p552) ; boîte : **une partie tient dans la séance**, et le jeu se reprend là où il s'est arrêté.
 - Des rendez-vous (un défi de la semaine, p453) plutôt qu'un rappel qui punit l'absence (`conception.md` section 1).
+- Récompenser la participation **par un essai**, pas par un cadeau : chaque bonne participation donne un essai à un petit jeu d'adresse de fin de séance, un essai pour tous d'abord (Yu-kai Chou, `economie.md` section 7).
 - Une case « dis-nous comment améliorer le jeu » donne de très bons retours (p487) ; sans prénom ni donnée du joueur.
 
 ## 6. La sortie

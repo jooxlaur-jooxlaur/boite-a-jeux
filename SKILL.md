@@ -20,6 +20,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
 | `joueur.md` | l'humain : motivation, attention, mémoire, apprendre, joueur fragile, idées reçues (avec Schell, Hodent et Yu-kai Chou) | 1, puis relu en 3 et 7 |
 | `conception.md` | le jeu lui-même : boucles, phases, choix, difficulté, ennui ; le carrefour de l'étape 3 | 3 |
 | `mecaniques.md` | les règles : verbes, but, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes | 3 (après `conception.md`), relu en 7 |
+| `economie.md` | ce que le joueur gagne : points, niveaux, monnaie, objets | 3 (après `mecaniques.md`, si le jeu en a), relu en 7 |
 | `histoire-monde.md` | le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux | 3 (après `mecaniques.md`), relu en 7 |
 | `ensemble.md` | jouer ensemble : l'adulte à côté, à plusieurs, en groupe, sécurité | 3 (après `histoire-monde.md`, si le jeu ne se joue pas seul), relu en 7 |
 | `technique.md` | moteurs de jeu (logiciels), outils, hors ligne | 4 |
@@ -36,6 +37,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/joueur.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/conception.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/mecaniques.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/economie.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/histoire-monde.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/ensemble.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/technique.md
@@ -47,6 +49,7 @@ description: Mode d'emploi pour toute IA qui aide à créer un jeu (navigateur, 
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-octalysis.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-moteurs.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-techniques.md
+  - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/yukai-chou-economie-cas.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-art-of-game-design.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-mecaniques.md
   - https://raw.githubusercontent.com/jooxlaur-jooxlaur/boite-a-jeux/main/livres/schell-histoire-monde.md
@@ -101,11 +104,11 @@ Chaque étape : lire → proposer → la personne dit oui ou corrige → écrire
 |---|---|---|
 | **1. Le joueur et le besoin** | `joueur.md` | qui joue, ce qu'il aime (et pourquoi), ce qu'il rêve d'être ou de faire, quel genre de joueur, ce qu'il doit ressentir (les moteurs de motivation qui le font bouger), ce qui le fait décrocher, où et comment, le but, hors ligne, vie privée, budget |
 | **2. Ça existe déjà ?** | ce fichier (juste en dessous) | les jeux proches trouvés et la décision : tel quel, adapter, s'inspirer, créer |
-| **3. Concevoir le jeu** | `conception.md`, puis `mecaniques.md`, puis `histoire-monde.md`, puis `ensemble.md` (si le jeu ne se joue pas seul), puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), les moteurs de motivation choisis (1 ou 2 forts, par phase), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir ; les règles (verbes, but, hasard, équilibres, récompenses, énigmes) ; la courbe d'intérêt, comment on amène le joueur, histoire, monde, personnages, lieux ; jouer ensemble |
+| **3. Concevoir le jeu** | `conception.md`, puis `mecaniques.md`, puis `economie.md` (si points, niveaux, monnaie ou objets), puis `histoire-monde.md`, puis `ensemble.md` (si le jeu ne se joue pas seul), puis la section « Vérifier une idée » de `joueur.md` | le tableau de bord (5 cases), les moteurs de motivation choisis (1 ou 2 forts, par phase), boucle courte, boucle longue, les 4 phases, les choix du joueur, la difficulté et l'échec, ce qui fait revenir ; les règles (verbes, but, hasard, équilibres, récompenses, énigmes) ; points, niveaux, monnaie, objets ; la courbe d'intérêt, comment on amène le joueur, histoire, monde, personnages, lieux ; jouer ensemble |
 | **4. La technique** | `technique.md` | 2 ou 3 options comparées, le choix et sa raison |
 | **5. Le style et les ressources** | `style.md` | l'interface (gestes, informations, retours, modes, musique de référence), 3 planches, le style choisi, la liste des ressources, `CREDITS.md` |
 | **6. Construire par petits morceaux** | `verifier.md` section 1, `style.md` section 0, puis `lecons.md` (familles utiles) | le journal : ce qui est fait, ce qui reste |
-| **7. Vérifier** | `verifier.md`, puis `joueur.md` (et `mecaniques.md` si le jeu ennuie, frustre ou se « résout » ; `histoire-monde.md` si le joueur s'ennuie à un moment précis ou se perd ; `ensemble.md` si on joue à plusieurs ou avec l'adulte) | ce qui a été vu, les réponses du joueur, a-t-il appris, ce qui est corrigé, ce qui reste |
+| **7. Vérifier** | `verifier.md`, puis `joueur.md` (et `mecaniques.md` si le jeu ennuie, frustre ou se « résout » ; `economie.md` s'il gagne trop vite, trop lentement, ou si ce qu'il gagne ne sert à rien ; `histoire-monde.md` si le joueur s'ennuie à un moment précis ou se perd ; `ensemble.md` si on joue à plusieurs ou avec l'adulte) | ce qui a été vu, les réponses du joueur, a-t-il appris, ce qui est corrigé, ce qui reste |
 
 **Étape 2. Ça existe déjà ?**
 - Chercher des jeux du même genre : itch.io, magasins d'applications, Steam, sites de jeux éducatifs, Game UI Database (captures et vidéos d'écrans de vrais jeux).

@@ -60,6 +60,7 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 | Norme sociale qui se retourne (Cialdini et al., 2006) | 🟢 | Une expérience de terrain (parc national, Arizona) : le panneau « beaucoup de visiteurs ont pris du bois pétrifié » a fait voler plus (7,9 %) que « merci de ne pas en prendre » (1,7 %). Montrer le bon geste des autres, jamais le mauvais. Cité par Yu-kai Chou (`livres/yukai-chou-moteurs.md`). | 12/12/2026 |
 | Effet du prix zéro (Shampanier, Mazar et Ariely, 2007) | 🟢 | Expériences (choix entre 2 chocolats) : quand le moins bon devient gratuit, on le choisit beaucoup plus, même écart de prix. Cité par Yu-kai Chou (L93). | 12/12/2026 |
 | Modèle du comportement de Fogg (2009) | ⚪ / 🟡 | Article de conférence d'un chercheur en persuasion : un geste arrive quand l'envie, la facilité et un déclencheur sont là ensemble. Très utilisé en design ; un modèle, pas un résultat d'étude. Cité par Yu-kai Chou (L93). | 12/12/2026 |
+| Problème de la bougie et récompense (Glucksberg, 1962) | 🟡 | Une étude ancienne : une prime d'argent a ralenti la résolution d'une énigme qui demande de voir un objet autrement, et aidé dans la version facile. Non retrouvée dans un essai de 2014 (Ramm, Tjøtta et Torsvik, document de travail). Très citée (Pink). Cité par Yu-kai Chou (L9). | 12/12/2026 |
 
 ## 2. Sources
 
@@ -120,3 +121,4 @@ Niveaux : 🟢 prouvé par des études sérieuses · 🟡 adopté par les pros, 
 - Norme sociale, bois pétrifié (Cialdini et al., 2006) : https://research.fs.usda.gov/treesearch/45277
 - Prix zéro (Shampanier, Mazar et Ariely, 2007) : https://econpapers.repec.org/RePEc:inm:ormksc:v:26:y:2007:i:6:p:742-757
 - Modèle de Fogg (2009) : https://www.doi.org/10.1145/1541948.1541999
+- Problème de la bougie : https://en.wikipedia.org/wiki/Candle_problem ; essai de 2014 : https://bora.uib.no/handle/1956/6340
