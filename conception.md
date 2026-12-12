@@ -2,7 +2,7 @@
 
 Lu à l'étape 3, **après** l'étape 1 (on conçoit pour un joueur déjà décrit dans `jeu.md`). Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
 
-**Ce fichier est le carrefour de l'étape 3.** Lis-le en entier, puis, **pour tout jeu**, `mecaniques.md` (verbes, but, règles, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes), avant la section 5 ci-dessous.
+**Ce fichier est le carrefour de l'étape 3.** Lis-le en entier, puis, **pour tout jeu**, `mecaniques.md` (verbes, but, espace et temps, règles, hasard, les 12 équilibres, récompenses et échecs, économie, énigmes), avant la section 5 ci-dessous.
 
 ## 0. Commencer par le tableau de bord (avant toute idée)
 

@@ -1,9 +1,9 @@
 # Les mécaniques : règles, buts, hasard, équilibre, récompenses, énigmes
 
-Lu à l'étape 3, **après** `conception.md` (sections 0 à 2), quand on décide les règles du jeu ; relu à l'étape 7 quand un essai montre que le jeu ennuie, frustre ou se « résout ». Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
+Lu à l'étape 3, **après** `conception.md` lu en entier et **avant** sa section 5 (la sortie), quand on décide les règles du jeu ; relu à l'étape 7 quand un essai montre que le jeu ennuie, frustre ou se « résout ». Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
 Sources : Schell (🟡, fiche `livres/schell-mecaniques.md`, pages entre parenthèses), Hodent (🟡, `livres/hodent-engagement.md` et `livres/hodent-gamers-brain.md`), Yu-kai Chou (⚪ / 🟡, `livres/yukai-chou-octalysis.md`). Les règles marquées « boîte » sont des choix de la boîte pour un joueur fragile.
 
-**Comment s'en servir** : pour chaque section, répondre aux questions **dans la partie 3 de `jeu.md`** (une ligne suffit). Une question sans réponse = un trou dans la conception.
+**Comment s'en servir** : pour chaque section, répondre aux questions **dans la partie 3 de `jeu.md`** (une ligne suffit). Une question sans réponse = un trou dans la conception. Une décision qui coince : 3 à 5 lentilles de ce domaine (n° 21 à 58 de `livres/schell-lentilles.md`), jamais toutes.
 
 ## 1. Les verbes et le but (Schell p179-189)
 
@@ -13,6 +13,14 @@ Sources : Schell (🟡, fiche `livres/schell-mecaniques.md`, pages entre parenth
 - **Le but** est concret (le joueur sait le redire), atteignable (il croit pouvoir), gratifiant (il sait avant ce qu'il y gagne) (p188). Des buts proches, moyens et lointains, tous visibles (Hodent, `hodent-engagement.md` section 1).
 - « Quelle action le joueur voudrait faire et ne peut pas ? » (p183) : à demander après chaque essai (aussi dans les 6 questions de `verifier.md`).
 - Dans le jeu : la phrase « Ton but : … » tient en une ligne, et reste à l'écran.
+- **Compétence réelle ≠ compétence virtuelle** (p191-192) : le personnage qui « monte de niveau » sans que le joueur progresse donne une sensation de puissance, creuse si elle remplace l'autre. Jeu éducatif : ce qui grandit à l'écran suit ce que le joueur **sait faire** de plus.
+- Piège (p192) : un jeu qu'on croit « de réflexes » et qui se gagne en fait **par cœur** (savoir d'avance ce qui arrive) : bien plus pénible. Lister toutes les compétences demandées, même cachées (lire vite, tenir l'appareil d'une main…).
+
+## 1 bis. L'espace, le temps, ce qui est caché (Schell p166-179)
+
+- **L'espace** : cases ou continu, zones reliées comment ? Le décor trompe : décrire l'espace tel que la règle le voit (p167-172).
+- **Le temps** : tour par tour ou en continu ? Une limite de temps peut irriter : s'en passer ? plusieurs petites manches plutôt qu'une longue ? (lentille 27, p173-174). **Boîte** : pas de chrono imposé à un joueur fragile (dys, TDAH, anxieux) ; s'il y en a un, il se règle ou se coupe (`verifier.md`, couche 1 : Game Accessibility Guidelines).
+- **Ce qui est caché** : qui sait quoi (tout le monde, un joueur, le jeu seul, personne encore) ? Changer ce qui est caché change tout le jeu ; un secret qui se révèle fait un moment fort (p176-179).
 
 ## 2. Les règles et la façon de les apprendre (Schell p184-190)
 
@@ -35,7 +43,7 @@ Sources : Schell (🟡, fiche `livres/schell-mecaniques.md`, pages entre parenth
 
 Le jeu tient-il ces 12 équilibres ? Pour chacun, une ligne dans `jeu.md` (« sans objet » est une réponse) :
 1. **Équité** : à plusieurs, chacun a-t-il sa chance ? Joueurs de niveaux différents : une aide pour le moins fort, dite à tous (p212-218).
-2. **Défi** : plus dur après chaque réussite, en **vagues** (monter, une récompense qui facilite un moment, remonter : p147-148 ; la courbe en dents de scie de Hodent, `livres/hodent-engagement.md`) ; les parties faciles passent vite pour qui est fort ; **quelques réussites tôt** (p219).
+2. **Défi** : « quel pourcentage des joueurs doit finir ? » ; tester avec des débutants **et** des habitués (p219) ; **couches de défi** : réussir suffit pour passer, mieux réussir est là pour les forts (p218). Plus dur après chaque réussite, en **vagues** (monter, une récompense qui facilite un moment, remonter : p147-148 ; la courbe en dents de scie de Hodent, `livres/hodent-engagement.md`) ; les parties faciles passent vite pour qui est fort ; **quelques réussites tôt** (p219).
 3. **Choix qui comptent** : pas de **stratégie dominante** (une façon toujours meilleure) ; autant de choix que d'envies (p220-222).
 4. **Adresse et hasard** (section 3).
 5. **Tête et mains** : alterner réfléchir et agir ; annoncer le dosage (p225-227).
@@ -47,7 +55,7 @@ Le jeu tient-il ces 12 équilibres ? Pour chacun, une ligne dans `jeu.md` (« sa
 11. **Simple et complexe** : chasser les règles pleines de « sauf » ; chercher la règle simple qui crée la difficulté toute seule (« moins ils sont, plus ils vont vite ») ; **élégance** = chaque élément a plusieurs rôles ; demander « que faut-il enlever ? » (p238-242).
 12. **Détail et imagination** : ne montrer en détail que ce qu'on fait bien ; le reste, l'imagination le fait (p243-245).
 
-**Comment régler** (p245-247) : énoncer le problème d'abord ; **doubler ou diviser par 2** une valeur (pas 10 %) ; écrire son modèle (« je pense que la vitesse compte double ») et le corriger après l'essai ; **mettre les valeurs à régler en un seul endroit du code** (un tableau de réglages), faciles à changer. Schell compte la moitié du temps de création pour équilibrer (p216).
+**Comment régler** (p245-247) : énoncer le problème d'abord ; **doubler ou diviser par 2** une valeur (pas 10 %) ; écrire son modèle (« je pense que la vitesse compte double ») et le corriger après l'essai ; **mettre les valeurs à régler en un seul endroit du code** (un tableau de réglages), faciles à changer. Laisser le joueur tout régler échoue souvent (il veut le défi **et** gagner facilement ; un million de vies ennuie) : des niveaux de difficulté, oui (p247). Schell compte la moitié du temps de création pour équilibrer (p216).
 
 ## 5. Récompenses et punitions (Schell p231-237 ; Hodent ; Yu-kai Chou)
 
@@ -67,10 +75,10 @@ Le jeu tient-il ces 12 équilibres ? Pour chacun, une ligne dans `jeu.md` (« sa
 
 ## 7. Les énigmes (Schell p251-265)
 
-Une énigme = ce qui fait s'arrêter et réfléchir ; une fois résolue, on ne la refait plus avec plaisir : il en faut une **suite** (p252-253). Chaque énigme passe ces 10 points :
+Une énigme = ce qui fait s'arrêter et réfléchir ; une fois résolue, on ne la refait plus avec plaisir (p252-253) : la boîte en tire qu'il en faut une **suite** (ou un tirage de nouvelles énigmes). Chaque énigme passe ces 10 points :
 1. But compris d'un coup d'œil. 2. Facile de commencer : d'abord un **jouet** qu'on a envie de manipuler (Scott Kim). 3. **Progrès visible** (on s'approche pas à pas ; une devinette oui / non est un mur). 4. On sent que c'est faisable. 5. Difficulté qui monte doucement ; le joueur choisit l'ordre. 6. **Plusieurs énigmes en parallèle** : jamais un seul goulot qui bloque tout. 7. Des petites qui mènent à une grande (pyramide). 8. **Des indices**, de plus en plus clairs. 9. **La réponse** si le joueur est vraiment bloqué (le « ah ! » vient aussi en la voyant). 10. Pas d'énigme **à déclic** seule (on voit ou on ne voit pas).
 - Les énigmes sont **dans le monde** du jeu (son but = le but du personnage), pas plaquées (p254).
-- Boîte : les points 8 et 9 sont obligatoires pour un joueur fragile ; « Je ne l'ai pas encore appris » vaut mieux qu'un échec.
+- Boîte : les points 8 et 9 sont obligatoires pour un joueur fragile ; un bouton « Je ne sais pas encore » mène à l'aide et ne compte pas comme un échec.
 
 ## 8. La motivation derrière les règles (Schell p153-163 ; détails : `joueur.md` section 3)
 
@@ -80,4 +88,4 @@ Une énigme = ce qui fait s'arrêter et réfléchir ; une fois résolue, on ne l
 
 ## 9. La sortie
 
-Dans la partie 3 de `jeu.md` : les verbes, le but en une ligne, comment il apprend les règles, la place du hasard, les 12 équilibres (une ligne chacun), récompenses et échecs, l'économie s'il y en a une, les énigmes et leurs indices. Puis retour à `conception.md`, section 5.
+Dans la partie 3 de `jeu.md` : les verbes, le but en une ligne, les compétences demandées, l'espace, le temps (chrono ou non), ce qui est caché, comment il apprend les règles, la place du hasard, les 12 équilibres (une ligne chacun), récompenses et échecs, l'économie s'il y en a une, les énigmes et leurs indices. Puis retour à `conception.md`, section 5.
