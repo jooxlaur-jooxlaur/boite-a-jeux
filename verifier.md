@@ -8,7 +8,7 @@ Lu à l'étape 6 (la section 1) et à l'étape 7 (tout). Vérifié le 12 décemb
 - Un morceau = une chose qu'on peut essayer en 2 minutes (le geste principal d'abord).
 - Le code de « ce qui est juste » (règles, calculs, score) séparé de l'habillage (dessin, sons) : changer de style ne casse pas le jeu.
 - Avant de coder un outil ou un geste, écrire ses **chemins** : et si le joueur bouge, enlève, annule, se trompe, recharge la page, change d'appareil ? Chaque chemin a une réponse et un test.
-- Après chaque morceau : les couches 2 et 6 ci-dessous, en petit, **et le jouer soi-même comme le joueur** (grille « Envie », section 3). Le dire en une ligne à la personne : « Vérifié : … · Trouvé : … · Reste : … ». Elle n'a jamais à demander « vérifie les erreurs, oublis, incohérences ».
+- Après chaque morceau : les couches 2 et 6 ci-dessous, en petit, **et le jouer soi-même comme le joueur** (grille « Envie », section 3). Le dire en une ligne à la personne : « Vérifié : … · Trouvé : … · Reste : … ». Elle n'a jamais à demander « vérifie les erreurs, oublis, incohérences ». Avant « fini » : **une 2e passe faite seul** (relire ce qui a changé, regarder, jouer) ; si elle trouve, une 3e. Une personne qui redemande « vérifie » a appris que la 1re passe laissait des erreurs (`lecons.md` famille 9).
 - **Le test « le tricheur »** (jeu qui fait apprendre, `lecons.md` famille 0) : un robot vise ce que l'œil voit (la sortie, le plus grand espace) ou joue au hasard ; il doit **perdre** dans tout niveau de calcul. Écrit dès le 1er niveau de calcul, relancé à chaque morceau. Le remettre en échec une fois exprès (vérifier qu'il attrape vraiment).
 
 ## 2. Vérifier : les tranches de gruyère (étape 7)

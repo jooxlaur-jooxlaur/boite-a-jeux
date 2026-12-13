@@ -258,6 +258,7 @@ Réussir sans comprendre, le savoir en enrobage, expliquer avant de laisser touc
 - Test : relire chaque citation contre ses messages.
 
 **La personne doit redemander « vérifie les erreurs, oublis, incohérences ».** (11 au 13 décembre 2026, presque à chaque message)
+- La vraie cause (ses mots) : « à chaque fois tu trouvais des erreurs à corriger. Donc à chaque fois je me disais "il doit encore y en avoir cette fois aussi" ». La 1re vérification de l'IA était incomplète, et la personne l'avait appris.
 - Piège : la vérification dépend de sa mémoire, et chaque rappel coûte un message.
-- Parade : l'IA vérifie seule après chaque morceau (`verifier.md`) et le dit en une ligne. La personne garde les questions qu'elle seule peut poser : « joue-le comme [le joueur] : où t'ennuies-tu, où es-tu perdu ? », « peut-on gagner sans le savoir ? », « le squelette est-il faux ? ».
-- Test : chaque compte rendu a sa ligne « Vérifié : … · Trouvé : … · Reste : … ».
+- Parade : l'IA vérifie seule après chaque morceau (`verifier.md`), **puis fait elle-même la 2e passe** avant de dire « fini » (relire ce qui a changé, regarder les captures, jouer) ; si la 2e trouve quelque chose, une 3e. Elle le dit en une ligne, avec ce que la 2e passe a trouvé. La personne garde les questions qu'elle seule peut poser : « joue-le comme [le joueur] : où t'ennuies-tu, où es-tu perdu ? », « peut-on gagner sans le savoir ? », « le squelette est-il faux ? ».
+- Test : chaque compte rendu a sa ligne « Vérifié : … · Trouvé : … · Reste : … », et « Trouvé » dit ce que la 2e passe a ajouté (si elle n'a rien trouvé, le dire).
