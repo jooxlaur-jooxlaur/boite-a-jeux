@@ -1,6 +1,6 @@
 # Le parcours du joueur : courbe d'intérêt, amener sans forcer, histoire, monde, personnages, lieux
 
-Lu à l'étape 3, **après** `mecaniques.md` (et `economie.md` s'il a été lu) et **avant** la section 5 de `conception.md` (la sortie ; si le jeu ne se joue pas seul, `ensemble.md` d'abord), **pour tout jeu** : même sans histoire, la courbe d'intérêt, l'art d'amener sans forcer et les lieux servent. Relu à l'étape 7 quand un essai montre que le joueur s'ennuie à un moment précis, se perd, ou ne va pas où il faut. Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
+Lu à l'étape 3c, **après** `mecaniques.md` (et `economie.md` s'il a été lu) et **avant** la section 5 de `conception.md` (la sortie ; si le jeu ne se joue pas seul, `ensemble.md` d'abord), **pour tout jeu** : même sans histoire, la courbe d'intérêt, l'art d'amener sans forcer et les lieux servent. Relu à l'étape 7 quand un essai montre que le joueur s'ennuie à un moment précis, se perd, ou ne va pas où il faut. Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
 Source : Schell (🟡, fiche `livres/schell-histoire-monde.md`, pages entre parenthèses). Les règles marquées « boîte » sont des choix de la boîte pour un joueur fragile.
 
 **Comment s'en servir** : répondre à chaque section **dans la partie 3 de `jeu.md`** (une ligne suffit ; « pas d'histoire » est une réponse). Une décision qui coince : 3 à 5 lentilles de ce domaine (n° 68 à 94 de `livres/schell-lentilles.md`), jamais toutes.

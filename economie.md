@@ -1,6 +1,6 @@
 # Ce que le joueur gagne : points, niveaux, monnaie, objets
 
-Lu à l'étape 3, **après** `mecaniques.md`, **si le jeu a des points, des niveaux, une monnaie ou des objets à gagner** (étoiles, pièces, expérience, badges, cartes, décorations… : tout ce qui se compte ou se collectionne) ; relu à l'étape 7 si le joueur gagne trop vite, trop lentement, ou si ce qu'il gagne ne lui sert à rien. Vérifié le 12 décembre 2026.
+Lu à l'étape 3c, **après** `mecaniques.md`, **si le jeu a des points, des niveaux, une monnaie ou des objets à gagner** (étoiles, pièces, expérience, badges, cartes, décorations… : tout ce qui se compte ou se collectionne) ; relu à l'étape 7 si le joueur gagne trop vite, trop lentement, ou si ce qu'il gagne ne lui sert à rien. Vérifié le 12 décembre 2026.
 Source : Yu-kai Chou (⚪ / 🟡, fiche `livres/yukai-chou-economie-cas.md`, leçons « L… ») ; Schell pour la boucle gagner / dépenser (`mecaniques.md` section 5). Les règles marquées « boîte » sont des choix de la boîte pour un enfant ou un joueur fragile. Les nombres donnés sont des points de départ, à vérifier en faisant jouer.
 
 ## 1. D'abord : en faut-il ?

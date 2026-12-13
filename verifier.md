@@ -8,7 +8,8 @@ Lu à l'étape 6 (la section 1) et à l'étape 7 (tout). Vérifié le 12 décemb
 - Un morceau = une chose qu'on peut essayer en 2 minutes (le geste principal d'abord).
 - Le code de « ce qui est juste » (règles, calculs, score) séparé de l'habillage (dessin, sons) : changer de style ne casse pas le jeu.
 - Avant de coder un outil ou un geste, écrire ses **chemins** : et si le joueur bouge, enlève, annule, se trompe, recharge la page, change d'appareil ? Chaque chemin a une réponse et un test.
-- Après chaque morceau : les couches 2 et 6 ci-dessous, en petit.
+- Après chaque morceau : les couches 2 et 6 ci-dessous, en petit, **et le jouer soi-même comme le joueur** (grille « Envie », section 3). Le dire en une ligne à la personne : « Vérifié : … · Trouvé : … · Reste : … ». Elle n'a jamais à demander « vérifie les erreurs, oublis, incohérences ».
+- **Le test « le tricheur »** (jeu qui fait apprendre, `lecons.md` famille 0) : un robot vise ce que l'œil voit (la sortie, le plus grand espace) ou joue au hasard ; il doit **perdre** dans tout niveau de calcul. Écrit dès le 1er niveau de calcul, relancé à chaque morceau. Le remettre en échec une fois exprès (vérifier qu'il attrape vraiment).
 
 ## 2. Vérifier : les tranches de gruyère (étape 7)
 
@@ -17,13 +18,13 @@ Aucune couche ne voit tout ; empilées, elles laissent passer très peu. L'IA fa
 | Couche | Ce qu'elle attrape | Comment |
 |---|---|---|
 | 1. Listes d'experts | erreurs connues sur des milliers de jeux | accessibilité : Game Accessibility Guidelines (dont la partie « cognitif »), guides Xbox ; ergonomie : 10 règles de Nielsen et les 7 piliers de Hodent (`livres/hodent-utilisabilite.md`, section 2 : dont **chaque état de chaque élément** se distingue) ; pièges : aucun de la liste de `livres/hodent-methodes-ethique.md`, section 4 ; plaisir et ennui : GameFlow, PLAY (`conception.md`, section 3) ; le joueur : `joueur.md`, section 4 |
-| 2. Tests automatiques | textes coupés ou qui se chevauchent, boutons trop petits, écran qui déborde, hors ligne | l'IA écrit et lance les tests : captures à plusieurs tailles d'écran (petit téléphone, tablette debout et couchée, PC), gestes au doigt simulés |
+| 2. Tests automatiques | textes coupés ou qui se chevauchent, boutons trop petits, écran qui déborde, hors ligne, **le tricheur qui gagne** | l'IA écrit et lance les tests : captures à plusieurs tailles d'écran (petit téléphone, tablette debout et couchée, PC), gestes au doigt simulés |
 | 3. Regard à froid | ce que le créateur ne voit plus | une 2e IA relit sans connaître le projet |
 | 4. Vrais appareils | ce que les tests sur ordinateur ne voient pas (Safari sur iPhone et iPad, vieille tablette, doigt réel) | la personne ouvre le jeu sur les appareils du joueur |
 | 5. Test humain de 2 minutes | ennui, confusion, envie | grille « Envie » (ci-dessous), puis les 6 questions après la partie (section 3) ; comment faire passer le test : section 3 bis |
 | 6. Carnet des leçons | les erreurs déjà faites dans ces projets | `lecons.md` ; toute erreur nouvelle y est ajoutée (`ajouter.md`) |
 
-**Les tests passent ≠ le jeu est bon** : regarder les captures, et les décrire par écrit.
+**Les tests passent ≠ le jeu est bon** (le jeu des angles avait « 0 problème » et ennuyait) : regarder les captures, les décrire par écrit, jouer comme le joueur, et dire au moins une chose qui ne va pas. Un retour de la personne : d'abord « le squelette est-il faux ? » (`SKILL.md` section 3).
 
 ## 3. Grille « Envie » et questions après la partie
 
@@ -65,4 +66,4 @@ Ce qu'ajoute Jesse Schell (🟡, ch. 28 ; fiche `livres/schell-ensemble-metier.m
 
 ## 4. La sortie de l'étape 7
 
-La partie 7 de `jeu.md` : les couches passées, ce qu'elles ont trouvé, ce qui est corrigé, ce qui reste. Un problème de fond (ennui, boucle, but pas clair) renvoie à l'étape 3, pas à une retouche du dessin.
+La partie 7 de `jeu.md` : les couches passées, ce qu'elles ont trouvé, ce qui est corrigé, ce qui reste. Un problème de fond (ennui, boucle, but pas clair, on gagne sans le savoir) renvoie à l'étape 3a ou 3b, pas à une retouche du dessin.

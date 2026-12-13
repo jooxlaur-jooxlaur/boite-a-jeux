@@ -12,9 +12,9 @@ Une IA qui n'ouvre pas les liens : lui coller `SKILL.md`, puis le fichier de cha
 
 | Fichier | Rôle |
 |---|---|
-| `SKILL.md` | le sommaire : règles d'or, 7 étapes, quoi lire et quoi produire à chaque étape |
+| `SKILL.md` | le sommaire : les 9 erreurs à ne pas refaire, règles d'or, 7 étapes (à l'étape 3 : un jouet jouable avant toute conception), quoi lire et quoi produire |
 | `joueur.md`, `conception.md`, `apprendre.md`, `mecaniques.md`, `economie.md`, `histoire-monde.md`, `ensemble.md`, `technique.md`, `style.md`, `verifier.md` | le contenu, un fichier par sujet |
-| `lecons.md` | les erreurs déjà faites, avec leur test |
+| `lecons.md` | les erreurs déjà faites, avec leur test (famille 0 : celles qui ont coûté des semaines) |
 | `grilles.md` | le niveau de preuve de chaque grille |
 | `grilles-sources.md` | le lien de chaque grille |
 | `modele-jeu.md` | la fiche à remplir pour chaque jeu |

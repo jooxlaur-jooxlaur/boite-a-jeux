@@ -1,6 +1,6 @@
 # Jouer ensemble : l'adulte à côté, à plusieurs, en groupe
 
-Lu à l'étape 3, après `histoire-monde.md`, **si le jeu ne se joue pas seul** : un adulte à côté (qui regarde, aide ou joue), 2 joueurs ou plus, une classe. Relu à l'étape 7. Vérifié le 12 décembre 2026. Fiche : `livres/schell-ensemble-metier.md` (Schell ch. 24, 25, 33, 34 : 🟡). Niveaux de preuve : `grilles.md`.
+Lu à l'étape 3c, après `histoire-monde.md`, **si le jeu ne se joue pas seul** : un adulte à côté (qui regarde, aide ou joue), 2 joueurs ou plus, une classe. Relu à l'étape 7. Vérifié le 12 décembre 2026. Fiche : `livres/schell-ensemble-metier.md` (Schell ch. 24, 25, 33, 34 : 🟡). Niveaux de preuve : `grilles.md`.
 
 ## 1. Pourquoi jouer ensemble ici ? (en choisir une, l'écrire)
 

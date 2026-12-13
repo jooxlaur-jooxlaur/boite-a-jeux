@@ -1,6 +1,6 @@
 # Carnet des leçons
 
-Va avec `SKILL.md` (même dossier). Lu à l'étape 6. Commencé le 12 décembre 2026.
+Va avec `SKILL.md` (même dossier). **La famille 0 se lit avant l'étape 3, pour tout jeu** ; les autres familles à l'étape 6 (seulement celles qui touchent ton jeu). Commencé le 12 décembre 2026 ; famille 0 ajoutée le 13 décembre 2026.
 
 ## Comment s'en servir
 - **Ne lis que les familles qui touchent ton jeu** (un jeu sans photo saute « Photo et appareil »).
@@ -10,7 +10,60 @@ Va avec `SKILL.md` (même dossier). Lu à l'étape 6. Commencé le 12 décembre 
 - Chaque leçon : **la situation** (en gras), **le piège**, **la parade**, **le test** qui l'attrape.
 - « Vu » = constaté sur un vrai appareil ou dans un vrai test de ces projets, pas une règle générale prouvée. Une leçon peut vieillir (navigateurs, polices) : la retester si elle date de plus de 12 mois.
 - **Ajouter une leçon** : `ajouter.md`.
-- Le cas réel de chaque leçon : https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/CLAUDE.md (appli) et https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/source/jeu/CLAUDE.md (jeux).
+- Le cas réel de chaque leçon : https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/source/regles-angles.md (appli ; `CLAUDE.md` du même dépôt n'en garde que l'essentiel depuis le 13 décembre 2026) et https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/source/jeu/CLAUDE.md (jeux).
+
+---
+
+## 0. Les erreurs qui ont coûté des semaines (avant l'étape 3, pour tout jeu ; surtout un jeu qui fait apprendre)
+
+Le jeu des angles de 5e (11 au 13 décembre 2026) : 8 versions, puis un « vitrail », jugés « cours déguisé », « ennuyant à souhait », avant une version enfin « stylée » (« 180 », un rider sur des rails). Le temps et les crédits sont partis dans ces 9 erreurs. Chaque erreur a son test : **le faire passer, pas seulement le lire.**
+
+**Partir du contenu, pas du joueur.** (8 versions)
+- Piège : l'ordre du cours devient l'ordre des niveaux ; la leçon s'explique entre 2 gestes. Résultat : un cours déguisé, même joliment dessiné.
+- Parade : d'abord le joueur et son rêve (étape 1), puis **un jouet** : un geste de 2 minutes qui plaît **sans le contenu**. Le contenu vient ensuite, dans ce geste.
+- Test : écrire la phrase du jeu sans le mot de la notion (« un rider fait des virages sur les rails d'une ville la nuit »). Si elle ne donne pas envie, on n'a pas encore de jeu.
+
+**Le contenu en enrobage, ou pas nécessaire.** (Bruckman, 1999 : « le brocoli trempé dans le chocolat »)
+- Piège : la question coupe le jeu ; ou le jeu se gagne sans elle.
+- Parade : la notion **est** le geste (intégration intrinsèque : Habgood et Ainsworth, 2011, 🟢) et elle est **nécessaire pour gagner**.
+- Test, en 2 questions : sans le contenu, le geste amuse-t-il encore ? (il faut **oui** : c'est le jouet) ; sans le contenu, peut-on gagner ? (il faut **non**).
+
+**L'œil résout ce que le calcul doit résoudre.** (13 décembre : « j'ai pu cliquer à la destination sans utiliser le curseur »)
+- Piège : le dessin est juste, donc viser ce qu'on voit suffit ; au hasard, 2 choix, recopier, le décor qui donne la réponse : pareil.
+- Parade : dans chaque niveau de calcul, ce qu'on voit ne donne pas la réponse (sortie cachée, dessin pas à l'échelle et dit tel, donnée seulement en nombre) ; le geste se fait sur l'outil (la flèche du cadran), pas sur la cible.
+- Test automatique « le tricheur » : un robot vise ce que l'œil voit (la sortie, le plus grand espace, au hasard). Il doit **perdre** dans tout niveau de calcul.
+
+**2 nouveautés en même temps, et la règle dite en texte.** (13 décembre : « à partir de "tes yeux mentent", j'ai été perdu »)
+- Piège : un nouvel objet **et** une nouvelle règle au même moment ; la règle écrite dans une bannière, jamais montrée ; le repère qui marchait cesse de marcher sans raison visible.
+- Parade : **une** nouveauté par niveau ; on la **montre** (on la voit arriver, on voit ce qu'elle fait) ; on fait d'abord, le mot vient après. Une bannière : 3 secondes, puis elle part.
+- Test : pour chaque niveau, écrire « ce qui est nouveau ici » : une seule ligne. Couper le texte : comprend-on encore ?
+
+**Corriger les symptômes sur un squelette faux.** (prototype 2 = les défauts du 1, mieux dessinés)
+- Piège : chaque retour devient une retouche (une phrase, une couleur, un bouton) ; le fond ne change pas.
+- Parade : à chaque retour, **d'abord** la question « le squelette est-il faux ? » (le joueur, le geste, la boucle, ce qui fait gagner). Réponse écrite, puis retouche seulement si elle est non.
+- Test : le même reproche revient 2 fois après une correction → c'est le squelette.
+
+**« Les tests passent » pris pour « c'est bien ».**
+- Piège : les tests voient la lisibilité (rien ne déborde, 44 px), pas la clarté ni le plaisir. Des versions « 0 problème » étaient ennuyeuses.
+- Parade : jouer soi-même en entier **comme le joueur** (son âge, ses goûts), grille « Envie » remplie, en cherchant où on serait perdu ; le test « le tricheur » en plus.
+- Test : le compte rendu dit au moins une chose qui ne va pas ; « tout va bien » sans rien d'autre = on n'a pas regardé.
+
+**Un public trop large.** (« pour tous : enfants et adultes »)
+- Piège : un jeu pour tout le monde n'a le goût de personne : fade.
+- Parade : **un** vrai joueur en tête (« l'ado peu motivé qui aime Rocket League »), décrit par ses jeux et **pourquoi** il les aime. Les autres en profitent.
+- Test : on peut nommer 2 jeux qu'il adore et dire ce que le nôtre leur prend.
+
+**Valider des documents au lieu du jouable.**
+- Piège : plans, planches et fiches validés un par un ; rien de jouable avant longtemps ; un plan accepté ne dit rien du plaisir.
+- Parade : l'accord de la personne porte sur **ce qu'elle a joué** (un jouet de 2 minutes, puis chaque morceau). Les documents : un résumé de 5 lignes, on avance.
+- Test : avant le 1er « oui » sur un document de conception, y a-t-il eu un prototype joué ? Sinon, en faire un.
+
+**Trop de consignes empilées.**
+- Piège : des dizaines de règles (mots, tailles, couleurs, procédures) ; l'IA satisfait les règles au lieu du joueur. La « carte blanche » du 13 décembre a débloqué le jeu.
+- Parade : peu de règles, chacune avec sa raison ; une règle qui ne sert plus le joueur s'enlève. Quand elles se contredisent, le joueur gagne.
+- Test : pour chaque consigne du projet, « quel joueur sert-elle ? » ; pas de réponse = on l'enlève.
+
+**Ce qui a aussi aidé à débloquer** (à garder) : le geste pris par l'outil, jamais par la cible (on attrape la flèche du cadran) ; le nombre **fabriqué** (pas de 10, puis de 5, puis de 1) au lieu d'un choix ; « montrer, puis faire avec, puis seul » (concreteness fading) ; un pont explicite vers l'exercice papier, car le transfert ne se fait pas tout seul (Barnett et Ceci, 2002 ; `apprendre.md`).
 
 ---
 
@@ -165,27 +218,12 @@ Va avec `SKILL.md` (même dossier). Lu à l'étape 6. Commencé le 12 décembre 
 
 ## 8. Conception (ennui, apprentissage)
 
-Liste complète : les 22 pièges de https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/source/jeu/methode.md (section 2, avec la question qui attrape chacun). Les plus fréquents ici :
+Réussir sans comprendre, le savoir en enrobage, expliquer avant de laisser toucher : **famille 0** (avec leur test). Liste complète : les 22 pièges de https://raw.githubusercontent.com/jooxlaur-jooxlaur/atelier-angles/main/source/jeu/methode.md (section 2, avec la question qui attrape chacun). Les plus fréquents ici :
 
 **La même scène et les mêmes actions, tout le jeu.** (Angleshot, 10 et 11 décembre 2026 : « grave répétitif »)
 - Piège : le « waw » des 2 premières fois s'use ; ensuite, plus de raison de jouer ni de revenir.
 - Parade : une boucle longue (ce qui change d'une partie à l'autre) ; ce qui reste = ce qu'on apprend, tout le reste varie (Marton, théorie de la variation).
 - Test : jouer 15 minutes ; noter quand l'envie baisse (grille « Envie »).
-
-**On peut réussir sans comprendre.**
-- Piège : 2 choix (une chance sur 2), viser à l'œil, recopier, le décor qui donne la réponse.
-- Parade : la réussite demande la notion ; plusieurs façons justes, aucune au hasard.
-- Test : jouer en tapant au hasard : on ne doit pas gagner.
-
-**Le savoir en enrobage.**
-- Piège : la question coupe le jeu (« le brocoli trempé dans le chocolat », Bruckman, 1999).
-- Parade : la notion est le geste du jeu lui-même (intégration intrinsèque : Habgood et Ainsworth, 2011).
-- Test : enlever la notion : reste-t-il un jeu ? (si oui, elle est en enrobage).
-
-**Expliquer avant de laisser toucher ; murs de texte.**
-- Piège : personne ne lit ; le joueur s'ennuie avant d'avoir joué.
-- Parade : il touche d'abord ; une bulle courte au bon moment.
-- Test : est-ce que ça marche si personne ne lit ?
 
 **Chercher « une meilleure phrase » quand le jeu manque d'âme.** (11 décembre 2026)
 - Piège : ajouter des répliques ne change rien.
@@ -218,3 +256,8 @@ Liste complète : les 22 pièges de https://raw.githubusercontent.com/jooxlaur-j
 - Piège : elle ne s'y reconnaît pas, la confiance baisse.
 - Parade : ses mots entre guillemets, exacts ; « mon interprétation : » devant le reste.
 - Test : relire chaque citation contre ses messages.
+
+**La personne doit redemander « vérifie les erreurs, oublis, incohérences ».** (11 au 13 décembre 2026, presque à chaque message)
+- Piège : la vérification dépend de sa mémoire, et chaque rappel coûte un message.
+- Parade : l'IA vérifie seule après chaque morceau (`verifier.md`) et le dit en une ligne. La personne garde les questions qu'elle seule peut poser : « joue-le comme [le joueur] : où t'ennuies-tu, où es-tu perdu ? », « peut-on gagner sans le savoir ? », « le squelette est-il faux ? ».
+- Test : chaque compte rendu a sa ligne « Vérifié : … · Trouvé : … · Reste : … ».

@@ -1,6 +1,6 @@
 # Le joueur : ce qui se passe dans sa tête
 
-Lu à l'étape 1 (comprendre le joueur), relu à l'étape 3 (section « Vérifier une idée ») et à l'étape 7. Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
+Lu à l'étape 1 (comprendre le joueur), relu à l'étape 3c (section « Vérifier une idée ») et à l'étape 7. Vérifié le 12 décembre 2026. Niveaux de preuve : `grilles.md`.
 
 ## 1. Les questions de l'étape 1
 

@@ -1,6 +1,6 @@
 # Apprendre dans un jeu
 
-Lu quand le jeu doit **faire apprendre** quelque chose (école, langue, musique, code, geste de métier… à tout âge) : la section 1 à l'étape 1 ; tout le fichier à l'étape 3, juste après `conception.md` ; les sections 4 à 6 relues à l'étape 7. Vérifié le 12 décembre 2026. Niveaux de preuve et liens : `grilles.md`.
+Lu quand le jeu doit **faire apprendre** quelque chose (école, langue, musique, code, geste de métier… à tout âge) : la section 1 à l'étape 1 ; tout le fichier à l'étape 3b (le contenu mis dans le jouet de 3a) ; les sections 4 à 6 relues à l'étape 7. Vérifié le 12 décembre 2026. Niveaux de preuve et liens : `grilles.md`.
 
 ## 1. La notion : la demander, jamais l'inventer (étape 1)
 
@@ -21,7 +21,7 @@ L'IA ne sait pas comment **ce** joueur apprend **cette** notion (mots de la clas
 - La forme du tableau : le plan d'apprentissage de Hodent (`conception.md` section 1) ; une ligne par étape.
 - **Une langue** (⚪ / 🟡, pratique : Cymes et Olicard, astuce 11, `livres/cymes-olicard-memoire-2.md` section 7) : les mots **les plus utiles** d'abord ; **parler** tout de suite, même mal ; le texte écrit **avec** sa voix.
 - **Chaque erreur typique** (section 1, point 4 ; souvent un indice voyant qu'il faut ignorer : la rangée la plus longue n'a pas plus de billes, « 5 **de plus** » demande une soustraction, un angle aux côtés plus longs n'est pas plus grand ; Dehaene ch. 7) a : la situation du jeu où elle se voit (elle mène à un résultat visible, pas seulement à « faux »), et le retour qui l'explique (section 4).
-- On ne réussit pas sans comprendre : ni au hasard, ni à l'œil, ni en recopiant (`lecons.md` famille 8, avec le test qui l'attrape).
+- On ne réussit pas sans comprendre : ni au hasard, ni à l'œil, ni en recopiant (`lecons.md` famille 0 ; le test « le tricheur » : `conception.md` section 0 bis).
 
 ## 3. Ce que la recherche dit (tous âges)
 
@@ -83,5 +83,5 @@ Ce sont des **réglages et des choix de conception**, jamais une étiquette sur 
 ## 7. La sortie
 
 - Étape 1, partie 1 de `jeu.md`, ligne « La notion » : les réponses de la section 1 (ou « à confirmer »).
-- Étape 3, partie 3, ligne « Si éducatif » : les étapes de la notion, ce qu'il doit regarder à chaque étape, les erreurs typiques et leur retour, ce qu'il devine avant de voir, essayer d'abord ou exemple d'abord, ce qui revient et quand (rappel, espacement, mélange, boîtes de Leitner, dans les 2 sens), ce qui se sait par cœur et l'aide de mémoire choisie, quand il revoit ses erreurs, la phrase dite avant l'effort, exemple puis aide qui s'efface, le moment où il réfléchit avec l'adulte après la partie, les adaptations (section 5), comment on saura qu'il a appris.
+- Étape 3b, partie 3b ; puis étape 3c, partie 3c, ligne « Si éducatif » : les étapes de la notion, ce qu'il doit regarder à chaque étape, les erreurs typiques et leur retour, ce qu'il devine avant de voir, essayer d'abord ou exemple d'abord, ce qui revient et quand (rappel, espacement, mélange, boîtes de Leitner, dans les 2 sens), ce qui se sait par cœur et l'aide de mémoire choisie, quand il revoit ses erreurs, la phrase dite avant l'effort, exemple puis aide qui s'efface, le moment où il réfléchit avec l'adulte après la partie, les adaptations (section 5), comment on saura qu'il a appris.
 - Ensuite : `mecaniques.md`.
