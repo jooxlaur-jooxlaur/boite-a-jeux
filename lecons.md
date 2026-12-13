@@ -94,6 +94,11 @@ Le jeu des angles de 5e (11 au 13 décembre 2026) : 8 versions, puis un « vitra
 - Parade : recadrer seulement au repos (aucun outil en cours, 0,9 s après le dernier toucher).
 - Test : faire un geste en 2 touchers pendant que l'écran change de taille.
 
+**Le doigt et la main cachent le nombre qu'on règle.** (jeu des angles « 180 », 13 décembre 2026)
+- Piège : pendant un glissé au doigt, l'étiquette (la mesure, le tag) reste à côté de la poignée : le doigt la couvre, et la main, qui descend sous le doigt, couvre ce qui est en dessous. Pareil pour un cadran opaque posé sur les infos d'après. Le test à la souris ne le voit pas.
+- Parade : le jeu connaît la place du doigt pendant le glissé (`pointerType === "touch"`) ; chaque étiquette utile évite une zone sous le doigt et une zone plus bas (la main) ; ce qui sert plus tard est dessiné par-dessus le cadran ; ce qui ne sert pas maintenant peut s'estomper.
+- Test : au dernier pas d'un vrai glissé au doigt (doigt encore posé), aucun texte à moins de 30 px du doigt ni à moins de 44 px d'un point 75 px plus bas.
+
 ## 2. Textes et consignes
 
 **Une consigne parle d'un objet loin d'elle.** (9 décembre 2026 : « Tire la barre : mais quelle barre ??? »)
